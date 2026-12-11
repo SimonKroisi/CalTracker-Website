@@ -23,6 +23,13 @@
       document.head.appendChild(ga);
       gtag('js', new Date());
       gtag('config', 'G-7SY51HPJCG');
+      gtag('config', 'AW-18100339835');
+      // Google Tag Manager (Container GTM-MSJ3876W), wie GA4 erst nach Zustimmung
+      window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+      var gtmScript = document.createElement('script');
+      gtmScript.async = true;
+      gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MSJ3876W';
+      document.head.appendChild(gtmScript);
     }
     function grantTrackingConsent() {
       if (window.ttq) ttq.grantConsent();
@@ -213,7 +220,7 @@
   <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie-Zustimmung" hidden>
     <div class="cc-inner">
       <p class="cc-text">
-        Wir nutzen Cookies für Statistik (Google Analytics) und Marketing (TikTok), um unsere Werbung zu verbessern. Details in der <a href="/privacy-policy.html">Datenschutzerklärung</a>.
+        Wir nutzen Cookies für Statistik (Google Analytics) und Marketing (TikTok, Google Ads), um unsere Werbung zu verbessern. Details in der <a href="/privacy-policy.html">Datenschutzerklärung</a>.
       </p>
       <div class="cc-actions">
         <button type="button" class="cc-btn cc-decline" id="cc-decline">Ablehnen</button>
