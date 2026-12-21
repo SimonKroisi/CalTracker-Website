@@ -425,29 +425,17 @@ CalTracker has no offline food database, but core logging and history work witho
 - **Web Search** mode for AI scanner included (every tier gets this)
 - All core tracking features included (calories, macros, water, weight, history, activity/steps)
 
-### ⭐ Plus — €2.49/month or €19.99/year
-- **AI Calls:** 10 per day
-- **AI Model:** Basic (GPT-5.4-mini)
-- **Cloud Sync:** Auto-sync + unlimited manual sync
-- **Daily Evaluation:** 3 per day (with detailed insights)
-- Strengths, improvements, and goal advice included
-- **Intermittent Fasting** (setup, timer, history, reminders)
-
-### 👑 Pro — €7.99/month or €59.99/year
-- **AI Calls:** 25 per day
-- **AI Model:** Pro (GPT-5.4)
-- **Cloud Sync:** Auto-sync + unlimited manual sync
-- **Daily Evaluation:** 10 per day (full detailed analysis)
+### 👑 Pro — €4.99/month or €39.99/year (from 2026-12-30)
+- **AI:** scans under a fair use limit (never call it "unlimited")
+- **Cloud Sync:** Auto-sync + manual sync
+- **Daily Evaluation:** full detailed analysis
 - Food swap tips, category breakdowns, food quality scoring
-- **Intermittent Fasting** (setup, timer, history, reminders)
-- **Micronutrient tracking & estimation** (Pro exclusive)
-- Priority access to new features
-
-> Note: Web Search is available to every tier at the code level (it just spends one normal AI call). Fasting is currently usable by every tier at the code level too, even though it's marketed as a Plus/Pro perk — see internal `FEATURES.md` in the app repo for the up-to-date enforcement status before treating either as a hard paywall gate.
+- **Intermittent Fasting**, **Micronutrient tracking & estimation**
+- There is no Plus tier anymore; existing Plus subscribers have Pro.
+- Sections above and below that still mention Plus are outdated.
 
 ### 💰 Yearly Savings
-- Plus yearly: ~33% savings vs. monthly
-- Pro yearly: ~37% savings vs. monthly
+- Pro yearly: ~33% savings vs. monthly
 
 ### 🔄 Manage Subscription
 - Subscribe, upgrade, or cancel anytime

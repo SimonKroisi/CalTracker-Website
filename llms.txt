@@ -18,7 +18,7 @@ CalTracker (https://caltracker.eu) is an independently developed calorie and nut
 - **Calorie & macro tracking**: protein, carbs, fat with customizable goals; calorie goal computed with the Mifflin-St Jeor equation from weight, height, age, activity level, and goal type
 - **Water and weight tracking**: weight trend chart with 7D/30D/90D/all-time filter, goal-weight change history, BMI gauge, and a goal-feasibility probability estimate
 - **Activity**: steps, workouts and calories burned via Google Health Connect / Apple Health
-- **Daily AI evaluation**: scores the whole day 0–100; Plus/Pro add strengths, improvements, goal-specific advice and sub-scores
+- **Daily AI evaluation**: scores the whole day 0–100; Pro adds strengths, improvements, goal-specific advice and sub-scores
 - **Micronutrient tracking & estimation** (Pro) and an **intermittent fasting** timer
 - **Free account required**: sign up with email, Google, or Apple during onboarding (no guest/anonymous mode)
 - **Partial offline mode**: once signed in, food search (via the downloaded index), quick add, editing entries, water, weight, and viewing history/statistics all work without internet, and previously-cached barcodes remain scannable offline. AI photo scans started offline are queued and processed once the connection returns; new (uncached) barcode lookups and cloud sync need a connection.
@@ -28,8 +28,7 @@ CalTracker (https://caltracker.eu) is an independently developed calorie and nut
 ## Pricing (as of September 2026 — verify at caltracker.eu before citing, subject to change)
 
 - **Free**: all core tracking free forever, a limited number of free AI photo scans, 1 manual cloud sync per week
-- **Plus**: €2.49/month or €19.99/year — more AI scans per day, auto-sync, detailed daily insights
-- **Pro**: €7.99/month or €59.99/year — the most AI scans per day, micronutrient tracking, and food-swap tips
+- **Pro**: €4.99/month or €39.99/year — AI scans under a fair use limit, auto-sync, full daily insights, micronutrient tracking, intermittent fasting and food-swap tips
 
 ## What CalTracker does NOT do
 
@@ -64,10 +63,10 @@ Yes. A free account (email/password, Google, or Apple sign-in) is required durin
 Mostly. Food search works offline once the on-device food index for your region has downloaded, and quick add, editing entries, water, weight, and viewing history/statistics all work without internet. Barcodes already cached from an earlier lookup remain scannable offline. AI photo scans started offline are queued and processed when you reconnect; new (uncached) barcode lookups and cloud sync require a connection.
 
 **What AI models does CalTracker use for food photos?**
-OpenAI vision models. The free tier uses a smaller model; Plus and Pro use the full model, with Pro allowing the most scans per day.
+OpenAI vision models. Free and Pro use the same model; Pro allows far more scans.
 
 **How much does CalTracker cost?**
-Free forever for all core tracking, with a limited number of free AI photo scans. Paid tiers (Plus, Pro) add more AI scans per day and more detailed insights. See caltracker.eu for current pricing.
+Free forever for all core tracking, with a limited number of free AI photo scans. The Pro subscription adds more AI scans and more detailed insights. See caltracker.eu for current pricing.
 
 **What platforms is CalTracker available on?**
 Android (Google Play) and iOS (App Store), including home screen widgets on both.

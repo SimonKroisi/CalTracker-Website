@@ -42,8 +42,8 @@
 ## Differentiators to lead with (all true, all verifiable)
 
 1. **Partial offline logging** once signed in: quick add, editing existing entries, water, weight, history/statistics all work without internet. Barcode scanning works offline only for barcodes already cached from an earlier lookup — there is no offline food database, so fresh barcode lookups, database search, and AI photo scanning all require a connection. Real but modest edge — don't oversell as "fully offline."
-2. **Cheap**: Plus **€2.49/mo or €19.99/yr**; Pro **€7.99/mo or €59.99/yr**. Undercuts MyFitnessPal Premium (~$19.99/mo), Cal AI (~$9.99/mo), Cronometer Gold (~$10.99/mo). Free tier is genuinely usable (all core tracking free forever).
-3. **Choice of AI models** for photo scanning (speed vs accuracy) instead of one black box.
+2. **Cheap**: one paid plan, Pro **€4.99/mo or €39.99/yr** (from 2026-12-30). Undercuts MyFitnessPal Premium (~$19.99/mo), Cal AI (~$9.99/mo), Cronometer Gold (~$10.99/mo). Free tier is genuinely usable (all core tracking free forever).
+3. **Editable before analysis**: add or correct a description before the AI reads the photo.
 4. **Daily AI evaluation** — scores the whole day, not just individual meals.
 5. **Privacy-friendly**: EU developer, GDPR-conscious, data deletion available on request.
 
@@ -52,8 +52,7 @@
 | Tier | Price | Key limits |
 |------|-------|-----------|
 | Free | €0 forever | All core tracking; limited AI scans; basic daily score; 1 manual sync/week |
-| Plus | €2.49/mo · €19.99/yr | 5 AI calls/day, auto-sync, detailed daily insights |
-| Pro | €7.99/mo · €59.99/yr | 25 AI calls/day, best AI models, web-search scan mode, food-swap tips |
+| Pro | €4.99/mo · €39.99/yr | AI under fair use (no "unlimited"), auto-sync, full daily insights, micronutrients, fasting, food-swap tips |
 
 > ⚠️ Do **not** publish an exact free-tier AI-scan quota without checking the current app version; it has changed before. Say "a limited number of free AI scans" if unverified.
 
