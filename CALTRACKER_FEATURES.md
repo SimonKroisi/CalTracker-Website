@@ -418,7 +418,7 @@ CalTracker has no offline food database, but core logging and history work witho
 
 ### 🆓 Free
 - **Price:** Free forever
-- **AI Calls:** 20 lifetime total
+- **AI Calls:** 10 lifetime total
 - **AI Model:** Basic (GPT-5.4-mini)
 - **Cloud Sync:** 1x manual sync per week
 - **Daily Evaluation:** 1 per day (basic score only)
