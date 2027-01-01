@@ -1,0 +1,34 @@
+
+    /* Ergänzungen für die Seiten aus scripts/site */
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .nav-right .lang-link { margin-left: 8px; }
+    @media (max-width: 400px) { .nav-right { gap: 10px; } .nav-cta { padding: 9px 14px; font-size: 0.85rem; } }
+    .lang-link:hover { color: var(--text); }
+    .crumbs { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 18px; }
+    .crumbs a { color: var(--text-secondary); text-decoration: none; font-weight: 500; }
+    .crumbs a:hover { color: var(--text); }
+    .more { margin-top: 44px; }
+    .more h2 { font-size: 1.15rem; font-weight: 800; margin: 0 0 12px; }
+    .more-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 560px) { .more-grid { grid-template-columns: 1fr; } }
+    .more-grid a { display: block; padding: 13px 16px; border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.94rem; line-height: 1.4; }
+    .more-grid a:hover { border-color: var(--text-muted); }
+    .sources { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
+    .sources li { font-size: 0.88rem !important; }
+    #results table { border-collapse: collapse; width: 100%; font-size: 0.92rem; background: var(--bg); }
+    #results th, #results td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+    #results tr:last-child td { border-bottom: none; }
+    #results th { font-weight: 700; font-size: 0.82rem; color: var(--text-secondary); }
+    #results tr.on td { font-weight: 800; }
+    .panel { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 14px; }
+    .panel h3 { font-size: 0.95rem; font-weight: 800; margin-bottom: 10px; }
+    .panel svg { display: block; width: 100%; height: auto; }
+    .hint { font-size: 0.8rem; color: var(--text-secondary); margin-top: 6px; line-height: 1.45; }
+    .stack { display: flex; height: 14px; border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+    .drinks { display: grid; gap: 8px; }
+    .drink { display: grid; grid-template-columns: 1fr 104px 38px; gap: 8px; }
+    .drink select, .drink input { width: 100%; padding: 10px 11px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: inherit; font-size: 0.95rem; }
+    .drink button, .add-btn { border: 1px solid var(--border); background: var(--bg); color: var(--text); border-radius: var(--radius-sm); font-family: inherit; font-weight: 600; font-size: 0.92rem; cursor: pointer; }
+    .add-btn { padding: 10px 14px; margin-top: 8px; }
+    .field input[type="time"], .field input[type="date"] { width: 100%; padding: 10px 13px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: inherit; font-size: 1rem; }
+    [data-theme="dark"] input, [data-theme="dark"] select { color-scheme: dark; }

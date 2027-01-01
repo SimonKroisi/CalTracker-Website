@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<!-- Erzeugt von scripts/site/build.mjs. Nicht hier bearbeiten, sondern in scripts/site/, dann neu bauen. -->
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- Analytics & Marketing – TikTok mit Consent-Hold, GA4 erst nach Zustimmung (DSGVO) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+      ttq.holdConsent();
+      ttq.load('D99I9VBC77U7PB56OJI0');
+      ttq.page();
+    }(window, document, 'ttq');
+    function loadGoogleAnalytics() {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-7SY51HPJCG';
+      document.head.appendChild(ga);
+      gtag('js', new Date());
+      gtag('config', 'G-7SY51HPJCG');
+      gtag('config', 'AW-18100339835');
+      // Google Tag Manager (Container GTM-MSJ3876W), wie GA4 erst nach Zustimmung
+      window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+      var gtmScript = document.createElement('script');
+      gtmScript.async = true;
+      gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MSJ3876W';
+      document.head.appendChild(gtmScript);
+    }
+    function grantTrackingConsent() {
+      if (window.ttq) ttq.grantConsent();
+      loadGoogleAnalytics();
+    }
+    function revokeTrackingConsent() {
+      if (window.ttq) ttq.revokeConsent();
+    }
+  </script>
+
+  <title>Kalorien in österreichischem Essen: die große Tabelle</title>
+  <meta name="description" content="Wie viele Kalorien haben Schnitzel, Leberkäsesemmel, Knödel, Döner und Kaiserschmarrn? Tabelle mit 33 österreichischen Klassikern, Portionen und Makros.">
+  <meta name="author" content="CalTracker">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="apple-itunes-app" content="app-id=6760666203">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+
+  <link rel="canonical" href="https://caltracker.eu/de/blog/kalorien-oesterreichisches-essen/">
+
+  <meta property="og:title" content="Kalorien in österreichischem Essen: die große Tabelle">
+  <meta property="og:description" content="Wie viele Kalorien haben Schnitzel, Leberkäsesemmel, Knödel, Döner und Kaiserschmarrn? Tabelle mit 33 österreichischen Klassikern, Portionen und Makros.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://caltracker.eu/de/blog/kalorien-oesterreichisches-essen/">
+  <meta property="og:site_name" content="CalTracker">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:image" content="https://caltracker.eu/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CalTracker – Foto machen, Kalorien kennen. KI-Kalorienzähler und Makro-Tracker.">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta property="article:modified_time" content="2027-01-01">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kalorien in österreichischem Essen: die große Tabelle">
+  <meta name="twitter:description" content="Wie viele Kalorien haben Schnitzel, Leberkäsesemmel, Knödel, Döner und Kaiserschmarrn? Tabelle mit 33 österreichischen Klassikern, Portionen und Makros.">
+  <meta name="twitter:image" content="https://caltracker.eu/img/og-card.png">
+
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/img/icon-180.png">
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Kalorien in österreichischem Essen: Tabelle mit 33 Klassikern",
+  "description": "Wie viele Kalorien haben Schnitzel, Leberkäsesemmel, Knödel, Döner und Kaiserschmarrn? Tabelle mit 33 österreichischen Klassikern, Portionen und Makros.",
+  "inLanguage": "de",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "author": {
+    "@type": "Organization",
+    "name": "CalTracker",
+    "url": "https://caltracker.eu/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://caltracker.eu/caltracker_icon.png"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CalTracker",
+    "url": "https://caltracker.eu/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://caltracker.eu/caltracker_icon.png"
+    }
+  },
+  "mainEntityOfPage": "https://caltracker.eu/de/blog/kalorien-oesterreichisches-essen/",
+  "image": "https://caltracker.eu/img/og-card.png"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CalTracker",
+      "item": "https://caltracker.eu/de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://caltracker.eu/de/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kalorien in österreichischem Essen",
+      "item": "https://caltracker.eu/de/blog/kalorien-oesterreichisches-essen/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie viele Kalorien hat ein Wiener Schnitzel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ein Schnitzel mit 150 g hat rund 357 kcal und 41 g Eiweiß. Mit Pommes sind es etwa 660 kcal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie viele Kalorien hat eine Leberkäsesemmel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rund 450 kcal mit 100 g Leberkäse, rund 600 kcal mit einer dicken Scheibe von 150 g."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie viele Kalorien hat ein Döner?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ein Döner mit 350 g hat im Schnitt 620 kcal, mit Huhn rund 700 kcal. Viel Soße kann weitere 100 bis 150 kcal bringen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie viele Kalorien hat ein Semmelknödel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ein Semmelknödel mit 100 g hat 179 kcal. Ein Erdäpfelknödel mit 90 g hat nur etwa 90 kcal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie viele Kalorien hat ein Kaiserschmarrn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Eine Hauptspeise mit 300 g hat rund 750 kcal. Zwetschkenröster kommt noch dazu, je nach Zucker etwa 100 kcal."
+      }
+    }
+  ]
+}
+  </script>
+
+  <style>    /* Inter, self-hosted (SIL OFL, see fonts/OFL.txt). Variable font, latin subset: covers German/English incl. umlauts and the euro sign. */
+    @font-face {
+      font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: swap;
+      src: url(/fonts/inter-latin-wght-normal.woff2) format('woff2');
+      unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #ffffff; --bg-soft: #f7f8fa; --bg-muted: #f0f1f3;
+      --text: #1a1a1a; --text-secondary: #6b7280; --text-muted: #9ca3af;
+      --border: #e5e7eb; --border-light: #f3f4f6;
+      --green: #4CAF50; --green-light: #81C784; --orange: #FF9800; --red: #ef4444; --blue: #42A5F5;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.04); --shadow-md: 0 4px 16px rgba(0,0,0,0.06);
+      --radius-sm: 12px; --radius-md: 16px; --radius-lg: 24px;
+    }
+    [data-theme="dark"] {
+      --bg: #111111; --bg-soft: #1a1a1a; --bg-muted: #222222;
+      --text: #f5f5f5; --text-secondary: #a0a0a0; --text-muted: #666666;
+      --border: #2a2a2a; --border-light: #1f1f1f;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.2); --shadow-md: 0 4px 16px rgba(0,0,0,0.25);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
+
+    .navbar { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 24px; background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-light); box-shadow: var(--shadow-sm); }
+    [data-theme="dark"] .navbar { background: rgba(17,17,17,0.85); border-color: var(--border); }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 1.1rem; }
+    .nav-logo img { width: 32px; height: 32px; border-radius: 8px; }
+    .nav-links { display: flex; gap: 24px; }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
+    .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--text); }
+    .nav-right { display: flex; align-items: center; gap: 14px; }
+    .theme-toggle { cursor: pointer; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--bg-muted); }
+    .theme-toggle svg { width: 18px; height: 18px; fill: none; stroke: var(--text); }
+    .theme-toggle .moon { display: none; }
+    [data-theme="dark"] .theme-toggle .sun { display: none; }
+    [data-theme="dark"] .theme-toggle .moon { display: block; }
+    .nav-cta { background: var(--text); color: var(--bg); padding: 9px 18px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    @media (max-width: 640px) { .nav-links { display: none; } }
+
+    .post { max-width: 760px; margin: 0 auto; padding: 48px 20px 32px; }
+    .post-tag { display: inline-block; background: var(--green); color: #fff; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; margin-bottom: 16px; }
+    .post h1 { font-size: clamp(1.7rem, 4.5vw, 2.5rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 14px; }
+    .post-meta { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 36px; }
+    .post h2 { font-size: 1.45rem; font-weight: 800; margin: 40px 0 14px; letter-spacing: -0.01em; }
+    .post h3 { font-size: 1.15rem; font-weight: 700; margin: 28px 0 10px; }
+    .post p, .post li { font-size: 1.02rem; line-height: 1.75; color: var(--text); }
+    .post p { margin-bottom: 16px; }
+    .post ul, .post ol { margin: 0 0 16px 22px; }
+    .post li { margin-bottom: 6px; }
+    .post a { color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+    .post strong { font-weight: 700; }
+    .table-wrap { overflow-x: auto; margin: 20px 0; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+    .post table { border-collapse: collapse; width: 100%; font-size: 0.92rem; min-width: 560px; }
+    .post th { background: var(--bg-soft); text-align: left; font-weight: 700; }
+    .post th, .post td { padding: 11px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .post tr:last-child td { border-bottom: none; }
+    .tldr { background: var(--bg-soft); border: 1px solid var(--border); border-left: 4px solid var(--green); border-radius: var(--radius-sm); padding: 18px 20px; margin: 0 0 28px; }
+    .tldr p:last-child { margin-bottom: 0; }
+    .note { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 16px 18px; margin: 20px 0; font-size: 0.95rem; color: var(--text-secondary); }
+    .faq h3 { margin-top: 22px; }
+    .disclaimer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--border); margin-top: 40px; padding-top: 16px; }
+
+    .cta-box { background: linear-gradient(180deg, var(--bg-soft), var(--bg)); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 36px 28px; margin: 44px 0 8px; text-align: center; box-shadow: var(--shadow-md); }
+    .cta-box img { width: 60px; height: 60px; border-radius: 16px; margin-bottom: 14px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); }
+    .cta-box h2 { font-size: 1.35rem; font-weight: 800; margin: 0 0 8px; }
+    .cta-box p { color: var(--text-secondary); font-size: 0.98rem; margin: 0 auto 24px; max-width: 420px; }
+    .cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .store-btn { display: inline-flex; align-items: center; gap: 11px; background: var(--text); color: var(--bg); padding: 11px 20px 11px 16px; border-radius: 14px; text-decoration: none; box-shadow: 0 3px 10px rgba(0,0,0,0.14); transition: transform 0.18s ease, box-shadow 0.18s ease; }
+    .post a.store-btn { color: var(--bg); text-decoration: none; }
+    .store-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(0,0,0,0.2); }
+    .store-btn:active { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(0,0,0,0.16); }
+    .store-btn svg { width: 26px; height: 26px; flex-shrink: 0; fill: currentColor; }
+    .store-btn small { display: block; font-size: 0.62rem; font-weight: 500; opacity: 0.75; text-align: left; letter-spacing: 0.02em; }
+    .store-btn strong { display: block; font-size: 0.98rem; font-weight: 700; line-height: 1.15; text-align: left; }
+
+    footer { border-top: 1px solid var(--border); margin-top: 56px; padding: 40px 24px 24px; }
+    .footer-content { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; }
+    .footer-logo { display: flex; align-items: center; gap: 10px; font-weight: 800; margin-bottom: 10px; }
+    .footer-logo img { width: 28px; height: 28px; border-radius: 7px; }
+    .footer-brand p { color: var(--text-secondary); font-size: 0.9rem; max-width: 280px; }
+    .footer-links h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 12px; }
+    .footer-links a { display: block; color: var(--text-secondary); text-decoration: none; font-size: 0.92rem; margin-bottom: 8px; }
+    .footer-links a:hover { color: var(--text); }
+    .footer-bottom { max-width: 1000px; margin: 28px auto 0; padding-top: 18px; border-top: 1px solid var(--border-light); color: var(--text-muted); font-size: 0.85rem; }
+
+    .cc-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999; background: var(--bg-soft); border-top: 1px solid var(--border);
+      box-shadow: 0 -8px 30px rgba(0,0,0,0.12); padding: 16px 20px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+    .cc-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
+    .cc-text { font-size: 0.85rem; line-height: 1.5; margin: 0; flex: 1 1 320px; color: var(--text-secondary); }
+    .cc-text a { color: var(--text); text-decoration: underline; }
+    .cc-actions { display: flex; gap: 10px; flex-shrink: 0; }
+    .cc-btn { font-family: inherit; font-size: 0.85rem; font-weight: 600; padding: 10px 20px; border-radius: 10px; cursor: pointer; border: 1px solid var(--border); transition: opacity 0.2s; }
+    .cc-btn:hover { opacity: 0.85; }
+    .cc-decline { background: transparent; color: var(--text-secondary); }
+    .cc-accept { background: var(--text); color: var(--bg-soft); border-color: var(--text); }
+    @media (max-width: 640px) { .cc-text { flex: none; } .cc-inner { flex-direction: column; align-items: stretch; } .cc-actions { justify-content: stretch; } .cc-btn { flex: 1; } }
+
+    /* Ergänzungen für die Seiten aus scripts/site */
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .nav-right .lang-link { margin-left: 8px; }
+    @media (max-width: 400px) { .nav-right { gap: 10px; } .nav-cta { padding: 9px 14px; font-size: 0.85rem; } }
+    .lang-link:hover { color: var(--text); }
+    .crumbs { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 18px; }
+    .crumbs a { color: var(--text-secondary); text-decoration: none; font-weight: 500; }
+    .crumbs a:hover { color: var(--text); }
+    .more { margin-top: 44px; }
+    .more h2 { font-size: 1.15rem; font-weight: 800; margin: 0 0 12px; }
+    .more-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 560px) { .more-grid { grid-template-columns: 1fr; } }
+    .more-grid a { display: block; padding: 13px 16px; border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.94rem; line-height: 1.4; }
+    .more-grid a:hover { border-color: var(--text-muted); }
+    .sources { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
+    .sources li { font-size: 0.88rem !important; }
+    #results table { border-collapse: collapse; width: 100%; font-size: 0.92rem; background: var(--bg); }
+    #results th, #results td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+    #results tr:last-child td { border-bottom: none; }
+    #results th { font-weight: 700; font-size: 0.82rem; color: var(--text-secondary); }
+    #results tr.on td { font-weight: 800; }
+    .panel { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 14px; }
+    .panel h3 { font-size: 0.95rem; font-weight: 800; margin-bottom: 10px; }
+    .panel svg { display: block; width: 100%; height: auto; }
+    .hint { font-size: 0.8rem; color: var(--text-secondary); margin-top: 6px; line-height: 1.45; }
+    .stack { display: flex; height: 14px; border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+    .drinks { display: grid; gap: 8px; }
+    .drink { display: grid; grid-template-columns: 1fr 104px 38px; gap: 8px; }
+    .drink select, .drink input { width: 100%; padding: 10px 11px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: inherit; font-size: 0.95rem; }
+    .drink button, .add-btn { border: 1px solid var(--border); background: var(--bg); color: var(--text); border-radius: var(--radius-sm); font-family: inherit; font-weight: 600; font-size: 0.92rem; cursor: pointer; }
+    .add-btn { padding: 10px 14px; margin-top: 8px; }
+    .field input[type="time"], .field input[type="date"] { width: 100%; padding: 10px 13px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: inherit; font-size: 1rem; }
+    [data-theme="dark"] input, [data-theme="dark"] select { color-scheme: dark; }
+</style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="/de/" class="nav-logo"><img src="/img/icon-96.webp" alt="CalTracker" width="36" height="36"><span>CalTracker</span></a>
+    <div class="nav-links">
+      <a href="/de/#features">Funktionen</a>
+      <a href="/de/blog/" aria-current="page">Blog</a>
+      <a href="/de/tools/">Gratis-Rechner</a>
+    </div>
+    <div class="nav-right">
+      <a class="lang-link" href="/" hreflang="en" title="English version">EN</a>
+      <div class="theme-toggle" onclick="toggleTheme()" role="button" aria-label="Hell oder dunkel">
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2"/></svg>
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <a href="/de/#download" class="nav-cta">App holen</a>
+    </div>
+  </nav>
+
+  <main class="post">
+    <span class="post-tag">Ratgeber</span>
+    <h1>Kalorien in österreichischem Essen: Tabelle mit 33 Klassikern</h1>
+    <p class="post-meta">Vom CalTracker-Team · Aktualisiert am <time datetime="2027-01-01">1. Jänner 2027</time> · 4 Min. Lesezeit</p>
+
+    <div class="tldr">
+      <p><strong>Kurz gesagt:</strong> Eine <strong>Leberkäsesemmel</strong> hat rund 449 kcal, ein <strong>Wiener Schnitzel</strong> ohne Beilage 357, ein <strong>Semmelknödel</strong> 179, ein <strong>Döner</strong> 620 und eine Portion <strong>Kaiserschmarrn</strong> 750 kcal. Entscheidend sind meist Beilage, Fett und Getränk.</p>
+    </div>
+
+    <p>Die meisten Kalorientabellen im Netz kennen Cheeseburger und Bagels, aber keine Schinkenfleckerl. Hier findest du, was in Österreich tatsächlich auf den Teller kommt, gerechnet auf normale Portionen.</p>
+    <p>Die Nährwerte stammen aus dem deutschen Bundeslebensmittelschlüssel (beim Schnitzel aus der US-Datenbank USDA). Es sind Durchschnittswerte. Dein Wirtshaus kocht vielleicht üppiger, rechne dort ruhig 20 % dazu.</p>
+    <h2>Würstelstand und Imbiss</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Gericht</th><th>Portion</th><th>Kalorien</th><th>Eiweiß</th><th>Kohlenhydrate</th><th>Fett</th></tr>
+        <tr><td>Leberkäse</td><td>1 Scheibe, 100 g</td><td><strong>295 kcal</strong></td><td>12 g</td><td>0 g</td><td>27 g</td></tr>
+        <tr><td>Debreziner</td><td>1 Stück, 50 g</td><td><strong>165 kcal</strong></td><td>12 g</td><td>0 g</td><td>13 g</td></tr>
+        <tr><td>Döner</td><td>1 Stück, 350 g</td><td><strong>620 kcal</strong></td><td>39 g</td><td>70 g</td><td>19 g</td></tr>
+        <tr><td>Hühnerdöner</td><td>1 Stück, 350 g</td><td><strong>697 kcal</strong></td><td>46 g</td><td>63 g</td><td>28 g</td></tr>
+      </table></div>
+    <h3>Wie viele Kalorien hat eine Leberkäsesemmel?</h3>
+    <p>Rund <strong>449 kcal</strong>: 295 kcal für 100 g Leberkäse und 154 kcal für die Semmel. Süßer Senf bringt etwa 15 kcal dazu. Oft ist die Scheibe aber dicker. Mit 150 g Leberkäse sind es schon rund 600 kcal.</p>
+    <h2>Hauptspeisen</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Gericht</th><th>Portion</th><th>Kalorien</th><th>Eiweiß</th><th>Kohlenhydrate</th><th>Fett</th></tr>
+        <tr><td>Wiener Schnitzel</td><td>150 g</td><td><strong>357 kcal</strong></td><td>41 g</td><td>15 g</td><td>14 g</td></tr>
+        <tr><td>Cordon bleu</td><td>180 g</td><td><strong>412 kcal</strong></td><td>39 g</td><td>15 g</td><td>21 g</td></tr>
+        <tr><td>Backhendl</td><td>150 g</td><td><strong>287 kcal</strong></td><td>35 g</td><td>9 g</td><td>12 g</td></tr>
+        <tr><td>Schweinsbraten</td><td>150 g, ohne Saft</td><td><strong>396 kcal</strong></td><td>41 g</td><td>0 g</td><td>26 g</td></tr>
+        <tr><td>Tafelspitz</td><td>150 g</td><td><strong>272 kcal</strong></td><td>45 g</td><td>0 g</td><td>10 g</td></tr>
+        <tr><td>Gulasch</td><td>300 g</td><td><strong>399 kcal</strong></td><td>40 g</td><td>9 g</td><td>23 g</td></tr>
+        <tr><td>Fleischlaibchen</td><td>2 Stück, 140 g</td><td><strong>416 kcal</strong></td><td>24 g</td><td>12 g</td><td>30 g</td></tr>
+        <tr><td>Käsespätzle</td><td>350 g</td><td><strong>543 kcal</strong></td><td>28 g</td><td>58 g</td><td>20 g</td></tr>
+        <tr><td>Schinkenfleckerl</td><td>300 g</td><td><strong>612 kcal</strong></td><td>35 g</td><td>58 g</td><td>26 g</td></tr>
+      </table></div>
+    <h3>Schnitzel: Die Beilage entscheidet</h3>
+    <p>Das Schnitzel selbst hat 357 kcal und 41 g Eiweiß. Mit Pommes kommst du auf rund 660 kcal, mit einem grünen Salat bleibst du bei etwa 400. Im Wirtshaus liegen oft zwei Stück oder 250 g auf dem Teller, dann verdoppelt sich die Rechnung fast.</p>
+    <h2>Beilagen und Suppen</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Gericht</th><th>Portion</th><th>Kalorien</th><th>Eiweiß</th><th>Kohlenhydrate</th><th>Fett</th></tr>
+        <tr><td>Semmelknödel</td><td>1 Stück, 100 g</td><td><strong>179 kcal</strong></td><td>8 g</td><td>22 g</td><td>7 g</td></tr>
+        <tr><td>Erdäpfelknödel</td><td>1 Stück, 90 g</td><td><strong>88 kcal</strong></td><td>3 g</td><td>16 g</td><td>1 g</td></tr>
+        <tr><td>Speckknödel</td><td>1 Stück, 120 g</td><td><strong>241 kcal</strong></td><td>9 g</td><td>26 g</td><td>11 g</td></tr>
+        <tr><td>Erdäpfelsalat mit Mayonnaise</td><td>200 g</td><td><strong>308 kcal</strong></td><td>3 g</td><td>20 g</td><td>23 g</td></tr>
+        <tr><td>Geröstete Erdäpfel</td><td>200 g</td><td><strong>442 kcal</strong></td><td>6 g</td><td>45 g</td><td>25 g</td></tr>
+        <tr><td>Pommes frites</td><td>150 g</td><td><strong>305 kcal</strong></td><td>4 g</td><td>39 g</td><td>14 g</td></tr>
+        <tr><td>Semmel</td><td>1 Stück, 55 g</td><td><strong>154 kcal</strong></td><td>6 g</td><td>30 g</td><td>1 g</td></tr>
+        <tr><td>Frittatensuppe</td><td>1 Teller, 300 g</td><td><strong>162 kcal</strong></td><td>6 g</td><td>15 g</td><td>8 g</td></tr>
+        <tr><td>Leberknödelsuppe</td><td>1 Teller, 300 g</td><td><strong>207 kcal</strong></td><td>14 g</td><td>12 g</td><td>11 g</td></tr>
+      </table></div>
+    <p>Der Erdäpfelsalat nach Wiener Art mit Suppe statt Mayonnaise hat deutlich weniger Kalorien als in der Tabelle, je nach Ölmenge etwa die Hälfte bis zwei Drittel.</p>
+    <h2>Mehlspeisen</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Gericht</th><th>Portion</th><th>Kalorien</th><th>Eiweiß</th><th>Kohlenhydrate</th><th>Fett</th></tr>
+        <tr><td>Kaiserschmarrn</td><td>300 g</td><td><strong>750 kcal</strong></td><td>24 g</td><td>70 g</td><td>40 g</td></tr>
+        <tr><td>Germknödel</td><td>1 Stück, 200 g</td><td><strong>574 kcal</strong></td><td>14 g</td><td>82 g</td><td>19 g</td></tr>
+        <tr><td>Topfenstrudel</td><td>1 Stück, 150 g</td><td><strong>450 kcal</strong></td><td>17 g</td><td>51 g</td><td>19 g</td></tr>
+        <tr><td>Apfelstrudel</td><td>1 Stück, 150 g</td><td><strong>398 kcal</strong></td><td>6 g</td><td>52 g</td><td>17 g</td></tr>
+        <tr><td>Marmeladepalatschinke</td><td>1 Stück, 90 g</td><td><strong>237 kcal</strong></td><td>7 g</td><td>30 g</td><td>10 g</td></tr>
+        <tr><td>Schokoladetorte (Sacher-Art)</td><td>1 Stück, 100 g</td><td><strong>432 kcal</strong></td><td>8 g</td><td>48 g</td><td>23 g</td></tr>
+        <tr><td>Krapfen</td><td>1 Stück, 60 g</td><td><strong>202 kcal</strong></td><td>4 g</td><td>25 g</td><td>9 g</td></tr>
+        <tr><td>Vanillekipferl</td><td>1 Stück, 6 g</td><td><strong>33 kcal</strong></td><td>1 g</td><td>3 g</td><td>2 g</td></tr>
+      </table></div>
+    <p>Kaiserschmarrn und Germknödel sind eine ganze Mahlzeit und kein Nachtisch. Ein Vanillekipferl klingt mit 33 kcal harmlos, nur isst niemand eines. Zehn Stück sind 326 kcal.</p>
+    <h2>Getränke</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Getränk</th><th>Menge</th><th>Kalorien</th></tr>
+        <tr><td>Bier</td><td>1 Krügerl, 0,5 l</td><td><strong>190 kcal</strong></td></tr>
+        <tr><td>Radler</td><td>0,5 l</td><td><strong>190 kcal</strong></td></tr>
+        <tr><td>Weißer Spritzer</td><td>0,25 l</td><td><strong>83 kcal</strong></td></tr>
+      </table></div>
+    <p>Drei Krügerl an einem Abend sind 570 kcal, also so viel wie eine Mahlzeit. Alkohol macht außerdem hungrig, und der Würstelstand liegt am Heimweg.</p>
+    <h2>So passt das Wirtshaus in dein Ziel</h2>
+    <ul>
+      <li><strong>Plane von hinten.</strong> Weißt du, dass es am Abend Schweinsbraten gibt, iss mittags leichter und mit viel Eiweiß.</li>
+      <li><strong>Tausch eine Sache.</strong> Salat statt Pommes oder Spritzer statt Bier spart 100 bis 250 kcal, und das Schnitzel bleibt.</li>
+      <li><strong>Nimm die halbe Portion.</strong> Viele Gasthäuser bieten kleine Portionen an, auch wenn es nicht auf der Karte steht.</li>
+      <li><strong>Zähl die Woche.</strong> Ein Abend mit 800 kcal zu viel verteilt sich auf sieben Tage. Wie viel Spielraum du hast, zeigt der <a href="/de/tools/kalorienrechner/">Kalorienrechner</a>.</li>
+    </ul>
+    <section class="faq">
+      <h2 id="faq">Häufige Fragen</h2>
+      <h3>Wie viele Kalorien hat ein Wiener Schnitzel?</h3>
+      <p>Ein Schnitzel mit 150 g hat rund 357 kcal und 41 g Eiweiß. Mit Pommes sind es etwa 660 kcal.</p>
+      <h3>Wie viele Kalorien hat eine Leberkäsesemmel?</h3>
+      <p>Rund 450 kcal mit 100 g Leberkäse, rund 600 kcal mit einer dicken Scheibe von 150 g.</p>
+      <h3>Wie viele Kalorien hat ein Döner?</h3>
+      <p>Ein Döner mit 350 g hat im Schnitt 620 kcal, mit Huhn rund 700 kcal. Viel Soße kann weitere 100 bis 150 kcal bringen.</p>
+      <h3>Wie viele Kalorien hat ein Semmelknödel?</h3>
+      <p>Ein Semmelknödel mit 100 g hat 179 kcal. Ein Erdäpfelknödel mit 90 g hat nur etwa 90 kcal.</p>
+      <h3>Wie viele Kalorien hat ein Kaiserschmarrn?</h3>
+      <p>Eine Hauptspeise mit 300 g hat rund 750 kcal. Zwetschkenröster kommt noch dazu, je nach Zucker etwa 100 kcal.</p>
+    </section>
+
+      <h2>Quellen</h2>
+      <ul class="sources">
+        <li><a href="https://blsdb.de/" target="_blank" rel="noopener">Max Rubner-Institut: Bundeslebensmittelschlüssel (BLS) 4.0, CC BY 4.0</a></li>
+        <li><a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener">USDA FoodData Central</a></li>
+      </ul>
+    <p class="disclaimer">Dieser Artikel ist allgemeine Information und keine medizinische Beratung oder Ernährungsberatung. Sprich vor einer Diät mit einer Ärztin, einem Arzt oder einer Ernährungsfachkraft, vor allem bei Erkrankungen oder wenn du eine Essstörung hattest.</p>
+
+    <div class="cta-box">
+      <img src="/img/icon-192.png" alt="App-Icon von CalTracker" width="60" height="60" loading="lazy">
+      <h2>Topfen, Semmel und Erdäpfel schon drin</h2>
+      <p>CalTracker kennt österreichische Lebensmittel und Gerichte und findet Grundnahrungsmittel auch ohne Internet. Suche und Barcode-Scanner sind gratis.</p>
+      <div class="cta-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.trackerapp.caltracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dblog%26utm_campaign%3Dkalorien-oesterreichisches-essen" target="_blank" rel="noopener noreferrer" class="store-btn">
+          <svg viewBox="0 0 24 24"><path d="M4 3.5c0-.83.94-1.31 1.6-.82l13 9.5c.53.39.53 1.17 0 1.56l-13 9.5c-.66.49-1.6.01-1.6-.82V3.5z"/></svg>
+          <span><small>Jetzt bei</small><strong>Google Play</strong></span>
+        </a>
+        <a href="https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203" target="_blank" rel="noopener noreferrer" class="store-btn">
+          <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          <span><small>Laden im</small><strong>App Store</strong></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="more">
+      <h2>Weiterlesen</h2>
+      <div class="more-grid">
+        <a href="/de/blog/kalorienzaehler-mit-foto-ki/">Kalorien zählen per Foto: Was die KI kann</a>
+        <a href="/de/blog/kalorienzaehler-app-kostenlos-ohne-abo/">Kalorienzähler-App kostenlos und ohne Abo</a>
+        <a href="/de/blog/yazio-alternative/">YAZIO-Alternativen im Vergleich</a>
+      </div>
+    </div>
+    <div class="more">
+      <h2>Weitere Gratis-Rechner</h2>
+      <div class="more-grid">
+        <a href="/de/tools/kalorienrechner/">Kalorienrechner</a>
+        <a href="/de/tools/kaloriendefizit-rechner/">Kaloriendefizit-Rechner</a>
+        <a href="/de/tools/roh-gekocht-rechner/">Roh-gekocht-Rechner</a>
+        <a href="/de/tools/abnehm-rechner/">Abnehm-Rechner mit Zieldatum</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo"><img src="/img/icon-96.webp" alt="CalTracker" width="32" height="32"><span>CalTracker</span></div>
+        <p>Kalorien und Nährwerte mit KI tracken. Für Gewohnheiten, die bleiben.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Produkt</h4>
+        <a href="/de/#features">Funktionen</a>
+        <a href="/de/blog/">Blog</a>
+        <a href="/de/tools/">Gratis-Rechner</a>
+      </div>
+      <div class="footer-links">
+        <h4>Beliebte Rechner</h4>
+        <a href="/de/tools/kalorienrechner/">Kalorienrechner</a>
+        <a href="/de/tools/kaloriendefizit-rechner/">Kaloriendefizit-Rechner</a>
+        <a href="/de/tools/abnehm-rechner/">Abnehm-Rechner mit Zieldatum</a>
+        <a href="/de/tools/makro-rechner/">Makro-Rechner</a>
+        <a href="/de/tools/eiweissbedarf-rechner/">Eiweißbedarf-Rechner</a>
+      </div>
+      <div class="footer-links">
+        <h4>Rechtliches</h4>
+        <a href="/privacy-policy.html">Datenschutz (Englisch)</a>
+        <a href="/terms-of-service.html">Nutzungsbedingungen (Englisch)</a>
+        <a href="/delete-account.html">Konto löschen</a>
+        <a href="/data-deletion.html">Datenlöschung</a>
+        <a href="/impressum.html">Impressum</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2027 CalTracker. Alle Rechte vorbehalten.</p></div>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      if (html.getAttribute('data-theme') === 'dark') { html.removeAttribute('data-theme'); localStorage.setItem('theme', 'light'); }
+      else { html.setAttribute('data-theme', 'dark'); localStorage.setItem('theme', 'dark'); }
+    }
+    if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+
+
+    // Download / Conversion Tracking (TikTok Pixel + GA4)
+    (function () {
+      var storeLinks = document.querySelectorAll('a[href*="play.google.com"], a[href*="apps.apple.com"]');
+      storeLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          var isIOS = link.href.indexOf('apps.apple.com') !== -1;
+          var platform = isIOS ? 'ios_app_store' : 'android_google_play';
+          if (window.ttq) {
+            ttq.track('ClickButton', {
+              contents: [{ content_id: 'caltracker_app', content_name: 'CalTracker App Download' }],
+              content_type: 'product',
+              description: platform
+            });
+          }
+          if (typeof gtag === 'function') {
+            gtag('event', 'download_click', { app_platform: platform, link_url: link.href });
+            // Google Ads Conversion-Label aus Google Ads > Conversions eintragen; leer = keine Conversion
+            var awLabel = 'B8t2COyun6McEPuI9bZD';
+            if (awLabel) gtag('event', 'conversion', { send_to: 'AW-18100339835/' + awLabel });
+          }
+        });
+      });
+    })();
+  </script>
+
+  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie-Zustimmung" hidden>
+    <div class="cc-inner">
+      <p class="cc-text">
+        Wir nutzen Cookies für Statistik (Google Analytics) und Marketing (TikTok, Google Ads), um unsere Werbung zu verbessern. Details in der <a href="/privacy-policy.html">Datenschutzerklärung</a>.
+      </p>
+      <div class="cc-actions">
+        <button type="button" class="cc-btn cc-decline" id="cc-decline">Ablehnen</button>
+        <button type="button" class="cc-btn cc-accept" id="cc-accept">Akzeptieren</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var KEY = 'cc_consent';
+      var banner = document.getElementById('cc-banner');
+      var choice = null;
+      try { choice = localStorage.getItem(KEY); } catch (e) {}
+      if (choice === 'granted') { grantTrackingConsent(); }
+      else if (choice === 'denied') { revokeTrackingConsent(); }
+      else { banner.hidden = false; }
+      document.getElementById('cc-accept').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'granted'); } catch (e) {}
+        banner.hidden = true; grantTrackingConsent();
+      });
+      document.getElementById('cc-decline').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'denied'); } catch (e) {}
+        banner.hidden = true; revokeTrackingConsent();
+      });
+    })();
+  </script>
+
+</body>
+</html>

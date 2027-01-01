@@ -3,6 +3,13 @@
 > One dated line per title/meta change, page launch, or structural change. Newest first.
 > Purpose: attribute ranking movement to specific changes (rule 1: never two title/meta changes on the same page within 7 days).
 
+- 2027-01-01 — LAUNCH + STRUCTURAL (Simon: "all in" on free tools and blog posts):
+  - Finding: Google knows only 8 pages. 5 of 6 posts and /blog/ were never discovered, Search Console shows the sitemap as "could not be fetched" (last try 2026-10-05). Rule 2 was broken on purpose for this batch: the blocker is discovery, not content. After the push: resubmit the sitemap, request indexing, then no new batch until these URLs are indexed.
+  - New: 8 English calculators, 4 English posts, German area /de/ (homepage, 9 calculators, 4 posts, 2 index pages). Sitemap now has 43 URLs with hreflang.
+  - Title, H1 and description: /tools/calorie-calculator/ → "TDEE & Calorie Calculator: Maintenance, Deficit, Macros" (2,779 impressions at position 11.8). Description only: /tools/ and /blog/best-ai-calorie-counter-apps/ (was 166 characters). Do not touch these three before 2027-01-08.
+  - Corrections: choice of AI model (how-accurate, eating-out), offline search, micronutrients and fasting (best-ai), "cheaper than both" (myfitnesspal-vs-yazio), "Free – Daily AI usage" and "New in 1.4" on the homepage. CSV export removed from product-context.md, llms.txt and CALTRACKER_FEATURES.md, it is not in the app.
+  - Site-wide: cookie banner in English on English pages and without the empty area on phones, store links without /us/, Smart App Banner, Play install referrer on tool and blog pages, calculators and guides in the homepage footer.
+
 - 2026-11-21 — STRUCTURAL (site performance pass; no title/meta text changed): (1) mobile.html retired — the homepage was only reachable on phones via a JS user-agent redirect to a separately maintained copy; index.html is responsive (no overflow 320–768 px), so the redirect and the `rel=alternate media` link are removed and mobile.html is now a 0 s meta-refresh/`location.replace` stub to `/` with canonical `/` (old URLs/bookmarks keep working, query and hash are preserved). (2) og:image/twitter:image now `img/og-card.png` (1200×630) instead of the square icon, twitter:card → summary_large_image site-wide. (3) Inter self-hosted (/fonts/), Google Fonts links removed. (4) Screenshots/icon as right-sized WebP/PNG in /img/; app screenshots replaced with the Oct 2026 UI. Measured with Lighthouse mobile before/after — see commit messages.
 
 - 2026-07-15 — LAUNCH (2 comparison posts, same ezscreenshots-modeled batch, per Simon "write a couple more"):

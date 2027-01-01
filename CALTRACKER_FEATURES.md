@@ -2,6 +2,8 @@
 
 > **Purpose:** This document describes every feature of the CalTracker app, organized by section, with interactive demo suggestions for each. Use this as a reference to build website sections, feature showcases, and interactive animations.
 
+> **Partly outdated (2027-01-01):** AI model tiers, Plus and the offline section no longer match the app. For published claims only `seo/product-context.md` counts.
+
 > **App Info:** CalTracker is a calorie & nutrition tracking app available on Android and iOS. Website: caltracker-app.eu | Contact: caltracker.app@gmail.com
 
 ---
@@ -492,15 +494,7 @@ CalTracker has no offline food database, but core logging and history work witho
 
 ## 16. Export Your Data
 
-### 📤 CSV Export
-- Export your tracking data as a standard **CSV file**
-- Choose time range: **7 days, 30 days, or 365 days**
-- Exported data includes:
-  - Daily summaries (calories, macros, water, weight)
-  - Individual meal entries (name, calories, macros, time, category)
-- Share via email, cloud storage, or any app on your device
-
-**Interactive Demo Idea:** A button that says "Export Data" with a download icon. On tap, a time range selector appears (7 / 30 / 365 days). After selection, a file icon animates being created and a share sheet slides up from the bottom.
+> Removed 2027-01-01: the app has no CSV export. Do not claim it.
 
 ---
 
@@ -604,7 +598,6 @@ CalTracker has no offline food database, but core logging and history work witho
 ### 🔗 Integration Features
 - Google Health Connect & Apple Health
 - Cloud sync with Firebase
-- CSV data export
 - RevenueCat subscription management
 - Referral program (share a code, both sides get bonus AI scans)
 

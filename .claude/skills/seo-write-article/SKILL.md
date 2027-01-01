@@ -32,7 +32,7 @@ Output: `blog/<slug>/index.html` built from [seo/templates/post-template.html](.
 
 ## Bookkeeping (same commit)
 
-12. Add the post card to `blog/index.html` (newest first).
-13. Add URL to `sitemap.xml` with today's `lastmod`; also bump the blog index `lastmod`.
+12. Write new pages in `scripts/site/pages/*.mjs` and run `node scripts/site/build.mjs`, then `node scripts/site/check.mjs` (rules 19 to 21). The build adds the card to `blog/index.html`.
+13. The build writes `sitemap.xml` too; set `TODAY` in `build.mjs` first.
 14. Update the backlog row → `published <date> → /blog/<slug>/` and add a LAUNCH line to [seo/change-log.md](../../../seo/change-log.md).
 15. Remind the user: `git push origin main` deploys; then request indexing in Search Console for the new URL.

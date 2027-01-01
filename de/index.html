@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<!-- Erzeugt von scripts/site/build.mjs aus index.html und scripts/site/home-de.mjs. Nicht hier bearbeiten. -->
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+
+    // TikTok Pixel: Basiscode läuft sofort (nötig für die Pixel-Verifizierung),
+    // aber der Consent wird zurückgehalten -> es werden keine Events gesendet und
+    // keine Cookies gesetzt, bis der Nutzer im Banner zustimmt.
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+      ttq.holdConsent();
+      ttq.load('D99I9VBC77U7PB56OJI0');
+      ttq.page();
+    }(window, document, 'ttq');
+
+    // Google Analytics (GA4) wird erst nach Zustimmung geladen.
+    function loadGoogleAnalytics() {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-7SY51HPJCG';
+      document.head.appendChild(ga);
+      gtag('js', new Date());
+      gtag('config', 'G-7SY51HPJCG');
+      gtag('config', 'AW-18100339835');
+      // Google Tag Manager (Container GTM-MSJ3876W), wie GA4 erst nach Zustimmung
+      window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+      var gtmScript = document.createElement('script');
+      gtmScript.async = true;
+      gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MSJ3876W';
+      document.head.appendChild(gtmScript);
+    }
+
+    // Vom Cookie-Banner aufgerufen:
+    function grantTrackingConsent() {
+      if (window.ttq) ttq.grantConsent();   // TikTok: zurückgehaltene Events freigeben
+      loadGoogleAnalytics();                // GA4 nachladen
+    }
+    function revokeTrackingConsent() {
+      if (window.ttq) ttq.revokeConsent();  // TikTok: Consent widerrufen
+    }
+  </script>
+
+  <title>KI Kalorienzähler mit Foto: Kalorien zählen | CalTracker</title>
+  <meta name="description" content="Kalorien zählen per Foto: CalTracker schätzt Kalorien und Makros, scannt Barcodes und trackt Gewicht und Wasser. Gratis für iPhone und Android.">
+  <meta name="author" content="CalTracker">
+  <meta name="apple-itunes-app" content="app-id=6760666203">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+
+  <link rel="canonical" href="https://caltracker.eu/de/">
+  <link rel="alternate" hreflang="en" href="https://caltracker.eu/">
+  <link rel="alternate" hreflang="de" href="https://caltracker.eu/de/">
+  <link rel="alternate" hreflang="x-default" href="https://caltracker.eu/">
+
+    <meta property="og:title" content="KI Kalorienzähler mit Foto: Kalorien zählen | CalTracker">
+  <meta property="og:description" content="Kalorien zählen per Foto: CalTracker schätzt Kalorien und Makros, scannt Barcodes und trackt Gewicht und Wasser. Gratis für iPhone und Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://caltracker.eu/de/">
+  <meta property="og:site_name" content="CalTracker">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:image" content="https://caltracker.eu/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CalTracker – Foto machen, Kalorien kennen. KI-Kalorienzähler und Makro-Tracker.">
+
+    <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KI Kalorienzähler mit Foto: Kalorien zählen | CalTracker">
+  <meta name="twitter:description" content="Kalorien zählen per Foto: CalTracker schätzt Kalorien und Makros, scannt Barcodes und trackt Gewicht und Wasser. Gratis für iPhone und Android.">
+  <meta name="twitter:image" content="https://caltracker.eu/img/og-card.png">
+
+    <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/img/icon-180.png">
+
+    <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <style>
+    /* Inter, self-hosted (SIL OFL, see fonts/OFL.txt). Variable font, latin subset: covers German/English incl. umlauts and the euro sign. */
+    @font-face {
+      font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: swap;
+      src: url(/fonts/inter-latin-wght-normal.woff2) format('woff2');
+      unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --white: #ffffff;
+      --bg: #ffffff;
+      --bg-soft: #f7f8fa;
+      --bg-muted: #f0f1f3;
+      --text: #1a1a1a;
+      --text-secondary: #6b7280;
+      --text-muted: #9ca3af;
+      --border: #e5e7eb;
+      --border-light: #f3f4f6;
+      --green: #4CAF50;
+      --green-light: #81C784;
+      --orange: #FF9800;
+      --orange-light: #FFB74D;
+      --red: #ef4444;
+      --blue: #42A5F5;
+      --pink: #EC407A;
+      --purple: #7c3aed;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.06);
+      --shadow-lg: 0 12px 40px rgba(0,0,0,0.08);
+      --shadow-xl: 0 20px 60px rgba(0,0,0,0.1);
+      --radius-sm: 12px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-xl: 32px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #111111;
+      --bg-soft: #1a1a1a;
+      --bg-muted: #222222;
+      --text: #f5f5f5;
+      --text-secondary: #a0a0a0;
+      --text-muted: #666666;
+      --border: #2a2a2a;
+      --border-light: #1f1f1f;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.2);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.25);
+      --shadow-lg: 0 12px 40px rgba(0,0,0,0.3);
+      --shadow-xl: 0 20px 60px rgba(0,0,0,0.35);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ==================== ANIMATIONS ==================== */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .animate-on-scroll {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .animate-on-scroll.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==================== NAVBAR ==================== */
+    .navbar {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 48px);
+      max-width: 1100px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 24px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      z-index: 1000;
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      box-shadow: var(--shadow-md);
+      transition: all 0.3s;
+    }
+
+    [data-theme="dark"] .navbar {
+      background: rgba(17, 17, 17, 0.85);
+      border-color: var(--border);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .nav-logo img { width: 36px; height: 36px; border-radius: 10px; }
+    .nav-logo span { font-size: 1.15rem; font-weight: 800; letter-spacing: -0.02em; }
+
+    .nav-links { display: flex; align-items: center; gap: 32px; }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+
+    .nav-right { display: flex; align-items: center; gap: 12px; }
+
+    .theme-toggle {
+      width: 40px; height: 40px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--bg-soft);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: all 0.2s;
+    }
+    .theme-toggle:hover { border-color: var(--text-muted); }
+    .theme-toggle svg { width: 18px; height: 18px; stroke: var(--text-secondary); fill: none; stroke-width: 2; }
+    .theme-toggle .moon { display: none; }
+    [data-theme="dark"] .theme-toggle .sun { display: none; }
+    [data-theme="dark"] .theme-toggle .moon { display: block; }
+
+    .nav-cta {
+      background: var(--text); color: var(--bg);
+      padding: 10px 22px; border-radius: 12px;
+      text-decoration: none; font-weight: 600; font-size: 0.875rem;
+      transition: all 0.2s;
+    }
+    .nav-cta:hover { opacity: 0.85; transform: translateY(-1px); }
+
+    /* ==================== HERO ==================== */
+    .hero {
+      min-height: 100vh; display: flex; align-items: center;
+      justify-content: center; padding: 120px 40px 60px;
+      position: relative; overflow: hidden;
+    }
+
+    .hero-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 60px; align-items: center;
+    }
+
+    .hero-text { animation: fadeUp 0.8s ease-out; }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--bg-soft); border: 1px solid var(--border);
+      padding: 6px 14px; border-radius: 50px;
+      font-size: 0.8rem; color: var(--text-secondary); font-weight: 500;
+      margin-bottom: 24px;
+    }
+    .hero-badge .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
+
+    .hero-title {
+      font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 900;
+      line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 20px;
+    }
+    .hero-title .accent {
+      background: linear-gradient(135deg, var(--orange), var(--orange-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+
+    .hero-subtitle {
+      font-size: 1.125rem; color: var(--text-secondary);
+      line-height: 1.7; margin-bottom: 36px; max-width: 480px;
+    }
+
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    .btn {
+      padding: 14px 28px; border-radius: var(--radius-sm);
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+      display: inline-flex; align-items: center; gap: 8px;
+      transition: all 0.2s; cursor: pointer; border: none;
+    }
+    .btn svg { width: 18px; height: 18px; }
+    .btn-primary { background: var(--text); color: var(--bg); }
+    .btn-primary:hover { opacity: 0.85; transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+    .btn-outline { background: transparent; color: var(--text); border: 1.5px solid var(--border); }
+    .btn-outline:hover { border-color: var(--text); transform: translateY(-2px); }
+
+    .hero-store-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 10px 18px; border-radius: var(--radius-sm);
+      background: var(--text); color: var(--bg);
+      text-decoration: none; transition: all 0.2s;
+    }
+    .hero-store-btn:hover { opacity: 0.85; transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+    .hero-store-btn svg { width: 22px; height: 22px; fill: currentColor; }
+    .hero-store-text { text-align: left; line-height: 1.15; }
+    .hero-store-text small { font-size: 0.62rem; display: block; opacity: 0.8; }
+    .hero-store-text strong { font-size: 0.9rem; font-weight: 700; }
+
+    /* Phone frames — NO border */
+    .hero-phone { display: flex; justify-content: center; animation: fadeUp 0.8s ease-out 0.2s both; }
+    .hero-phone .fan-phone img { filter: drop-shadow(0 16px 20px rgba(0, 0, 0, 0.2)); }
+    [data-theme="dark"] .hero-phone .fan-phone img { filter: drop-shadow(0 16px 26px rgba(0, 0, 0, 0.65)); }
+
+    .phone-frame {
+      position: relative; width: 280px;
+      border-radius: 32px; overflow: hidden;
+      box-shadow: var(--shadow-xl);
+      background: var(--bg-soft);
+    }
+
+    .phone-frame img { width: 100%; height: auto; display: block; border-radius: 32px; }
+
+
+    @media (min-width: 1025px) {
+      .hero-phone .fan-stage {
+        flex: none; width: 100%; max-width: 400px; translate: 5% 0;
+        --side-x: 68%; --side-r: 10deg; --spread-x: 10%; --spread-r: 3deg;
+      }
+    }
+
+    /* ==================== STATS BAR ==================== */
+    .stats-bar {
+      padding: 40px; background: var(--bg-soft);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .stats-container {
+      max-width: 900px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+    }
+
+    .stat-item { text-align: center; padding: 16px; }
+    .stat-number { font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; }
+    .stat-label { font-size: 0.85rem; color: var(--text-secondary); font-weight: 500; }
+
+    /* ==================== SECTIONS ==================== */
+    section { padding: 100px 40px; }
+
+    .section-header { text-align: center; max-width: 600px; margin: 0 auto 64px; }
+    .section-tag {
+      display: inline-block; font-size: 0.75rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 1.5px;
+      color: var(--text-muted); margin-bottom: 16px;
+    }
+    .section-title {
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem); font-weight: 800;
+      letter-spacing: -0.02em; margin-bottom: 16px; line-height: 1.15;
+    }
+    .section-subtitle { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.7; }
+
+    /* ==================== APP SHOWCASE ==================== */
+    .showcase-section { background: var(--bg-soft); overflow: hidden; }
+
+    .showcase-scroll {
+      max-width: 1400px; margin: 0 auto;
+      display: flex; gap: 48px; justify-content: center; flex-wrap: wrap;
+    }
+
+    .showcase-item {
+      display: flex; flex-direction: column; align-items: center;
+      gap: 20px; transition: transform 0.4s ease;
+    }
+    .showcase-item:hover { transform: translateY(-8px); }
+
+    .showcase-label { font-size: 1.1rem; font-weight: 700; letter-spacing: -0.01em; }
+
+    .showcase-phone {
+      width: 220px; border-radius: 28px; overflow: hidden;
+      box-shadow: var(--shadow-lg); background: var(--bg-soft);
+    }
+    .showcase-phone img { width: 100%; height: auto; display: block; border-radius: 28px; }
+
+    /* ==================== FEATURES (RICH CARDS) ==================== */
+    .features-section { background: var(--bg); }
+
+    .features-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    }
+
+    .fcard {
+      background: var(--bg-soft); border-radius: var(--radius-lg);
+      border: 1px solid var(--border-light); overflow: hidden;
+      transition: all 0.4s cubic-bezier(0.16,1,0.3,1);
+    }
+
+    .fcard:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--border);
+    }
+
+    .fcard.span-2 { grid-column: span 2; }
+    .fcard.span-full { grid-column: 1 / -1; }
+
+    .fcard-body { padding: 28px 24px; }
+    .fcard-body h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 6px; letter-spacing: -0.01em; }
+    .fcard-body p { color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6; }
+
+    .fcard-demo {
+      padding: 20px 24px 24px;
+      background: var(--bg);
+      border-top: 1px solid var(--border-light);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* --- Calorie Ring Demo --- */
+    .cal-demo { display: flex; align-items: center; gap: 20px; }
+    .cal-ring-wrap { position: relative; width: 110px; height: 110px; flex-shrink: 0; }
+    .cal-ring-svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    .cal-ring-bg { fill: none; stroke: var(--border); stroke-width: 10; }
+    .cal-ring-fill {
+      fill: none; stroke-width: 10; stroke-linecap: round;
+      transition: stroke-dashoffset 1.5s cubic-bezier(0.16,1,0.3,1), stroke 0.5s;
+      stroke-dasharray: 282.74;
+      stroke-dashoffset: 282.74;
+    }
+    .visible .cal-ring-fill { stroke-dashoffset: 84.82; }
+    .cal-ring-center {
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%,-50%); text-align: center;
+    }
+    .cal-ring-num { font-size: 1.4rem; font-weight: 800; line-height: 1; }
+    .cal-ring-lbl { font-size: 0.65rem; color: var(--text-muted); margin-top: 2px; }
+    .cal-stats { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+    .cal-stat-row { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-secondary); padding: 4px 0; border-bottom: 1px solid var(--border-light); }
+    .cal-stat-row:last-child { border-bottom: none; }
+    .cal-stat-row span:last-child { font-weight: 700; color: var(--text); }
+
+    /* --- Macro Bars Demo --- */
+    .macro-demo { display: flex; flex-direction: column; gap: 12px; }
+    .macro-row { display: flex; align-items: center; gap: 10px; }
+    .macro-label { font-size: 0.78rem; font-weight: 600; width: 52px; color: var(--text-secondary); }
+    .macro-track { flex: 1; height: 10px; background: var(--border-light); border-radius: 5px; overflow: hidden; }
+    .macro-fill {
+      height: 100%; border-radius: 5px;
+      transition: width 1.5s cubic-bezier(0.16,1,0.3,1);
+      width: 0;
+    }
+    .visible .macro-fill.protein { width: 78%; }
+    .visible .macro-fill.carbs { width: 46%; }
+    .visible .macro-fill.fat { width: 55%; }
+    .macro-fill.protein { background: linear-gradient(90deg, var(--blue), #90CAF9); }
+    .macro-fill.carbs { background: linear-gradient(90deg, var(--orange), var(--orange-light)); }
+    .macro-fill.fat { background: linear-gradient(90deg, var(--pink), #F48FB1); }
+    .macro-val { font-size: 0.78rem; font-weight: 700; width: 55px; text-align: right; }
+    .macro-cats { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+    .macro-cat {
+      font-size: 0.68rem; padding: 3px 8px; border-radius: 6px;
+      background: var(--bg-soft); border: 1px solid var(--border-light);
+      color: var(--text-muted); display: flex; align-items: center; gap: 4px;
+    }
+    .macro-cat .cdot { width: 6px; height: 6px; border-radius: 50%; }
+
+    /* --- AI Score Demo --- */
+    .score-demo { display: flex; align-items: center; gap: 18px; }
+    .score-ring { position: relative; width: 90px; height: 90px; flex-shrink: 0; }
+    .score-svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    .score-bg { fill: none; stroke: var(--border); stroke-width: 8; }
+    .score-fill {
+      fill: none; stroke-width: 8; stroke-linecap: round;
+      transition: stroke-dashoffset 1.8s cubic-bezier(0.16,1,0.3,1);
+      stroke-dasharray: 226.19;
+      stroke-dashoffset: 226.19;
+    }
+    .visible .score-fill { stroke-dashoffset: 117.62; }
+    .score-center {
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%,-50%); text-align: center;
+    }
+    .score-center strong { font-size: 1.4rem; font-weight: 800; display: block; line-height: 1; }
+    .score-center small { font-size: 0.62rem; color: var(--orange); font-weight: 700; text-transform: uppercase; }
+    .score-insights { flex: 1; display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+    .score-insight {
+      font-size: 0.78rem; padding: 6px 10px; border-radius: 8px;
+      background: var(--bg-soft); border: 1px solid var(--border-light);
+      color: var(--text-secondary);
+    }
+    .score-insight.good { border-left: 3px solid var(--green); }
+    .score-insight.warn { border-left: 3px solid var(--orange); }
+
+    /* --- Weekly Chart Demo --- */
+    .week-demo { display: flex; flex-direction: column; gap: 8px; }
+    .week-bars { display: flex; align-items: flex-end; gap: 6px; height: 80px; }
+    .week-col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; }
+    .week-bar-outer { flex: 1; width: 100%; display: flex; align-items: flex-end; }
+    .week-bar-inner {
+      width: 100%; border-radius: 4px 4px 0 0;
+      transition: height 1.2s cubic-bezier(0.16,1,0.3,1);
+      height: 0;
+    }
+    .visible .wb-1 { height: 75%; }
+    .visible .wb-2 { height: 55%; }
+    .visible .wb-3 { height: 88%; }
+    .visible .wb-4 { height: 95%; }
+    .visible .wb-5 { height: 68%; }
+    .visible .wb-6 { height: 42%; }
+    .visible .wb-7 { height: 82%; }
+    .week-bar-inner.ok { background: linear-gradient(180deg, var(--green), var(--green-light)); }
+    .week-bar-inner.under { background: linear-gradient(180deg, var(--blue), #90CAF9); }
+    .week-bar-inner.over { background: linear-gradient(180deg, var(--orange), var(--orange-light)); }
+    .week-day { font-size: 0.62rem; color: var(--text-muted); font-weight: 600; }
+    .week-legend { display: flex; gap: 14px; font-size: 0.68rem; color: var(--text-muted); }
+    .week-legend span { display: flex; align-items: center; gap: 4px; }
+    .week-legend .ldot { width: 6px; height: 6px; border-radius: 50%; }
+
+    /* --- Water Demo --- */
+    .water-demo { display: flex; align-items: flex-end; gap: 16px; }
+    .water-bottle {
+      width: 50px; height: 80px; border-radius: 0 0 12px 12px;
+      border: 2.5px solid var(--blue); border-top: none;
+      position: relative; overflow: hidden; background: var(--bg-soft);
+      flex-shrink: 0;
+    }
+    .water-level {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      background: linear-gradient(180deg, rgba(66,165,245,0.3), rgba(66,165,245,0.65));
+      border-radius: 0 0 9px 9px;
+      transition: height 1.5s cubic-bezier(0.16,1,0.3,1);
+      height: 0;
+    }
+    .visible .water-level { height: 62%; }
+    .water-info { flex: 1; }
+    .water-val { font-size: 1.2rem; font-weight: 800; }
+    .water-val span { font-size: 0.75rem; font-weight: 400; color: var(--text-muted); }
+    .water-pct { font-size: 0.75rem; color: var(--text-muted); margin: 2px 0 6px; }
+    .water-track { width: 100%; height: 8px; background: var(--border-light); border-radius: 4px; overflow: hidden; }
+    .water-track-fill {
+      height: 100%; border-radius: 4px;
+      background: linear-gradient(90deg, var(--blue), #90CAF9);
+      transition: width 1.5s cubic-bezier(0.16,1,0.3,1);
+      width: 0;
+    }
+    .visible .water-track-fill { width: 62%; }
+    .water-btns { display: flex; gap: 4px; margin-top: 8px; }
+    .water-btn {
+      font-size: 0.68rem; font-weight: 600; padding: 4px 8px;
+      border-radius: 6px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text-secondary);
+      cursor: pointer; transition: all 0.2s;
+    }
+    .water-btn:hover { border-color: var(--blue); color: var(--blue); }
+
+    /* --- Weight Chart Demo --- */
+    .weight-demo {}
+    .weight-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+    .weight-val { font-size: 1.5rem; font-weight: 800; }
+    .weight-val span { font-size: 0.8rem; font-weight: 400; color: var(--text-muted); }
+    .weight-trend { font-size: 0.78rem; font-weight: 600; color: var(--green); }
+    .weight-chart-svg {
+      width: 100%; height: 60px; display: block;
+    }
+    .weight-line {
+      fill: none; stroke: var(--text); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+      stroke-dasharray: 400;
+      stroke-dashoffset: 400;
+      transition: stroke-dashoffset 2s cubic-bezier(0.16,1,0.3,1);
+    }
+    .visible .weight-line { stroke-dashoffset: 0; }
+    .weight-area {
+      opacity: 0;
+      transition: opacity 1.5s ease 0.5s;
+    }
+    .visible .weight-area { opacity: 0.08; }
+    .weight-bmi { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+    .bmi-bar {
+      flex: 1; height: 6px; border-radius: 3px;
+      background: linear-gradient(90deg, var(--blue) 0%, var(--green) 30%, var(--orange) 65%, var(--red) 100%);
+      position: relative;
+    }
+    .bmi-dot {
+      width: 10px; height: 10px; border-radius: 50%;
+      background: var(--text); border: 2px solid var(--bg);
+      position: absolute; top: -2px;
+      transition: left 1.5s cubic-bezier(0.16,1,0.3,1);
+      left: 0;
+    }
+    .visible .bmi-dot { left: 38%; }
+    .bmi-label { font-size: 0.68rem; color: var(--text-muted); font-weight: 600; white-space: nowrap; }
+
+    /* --- Streak Demo --- */
+    .streak-demo { text-align: center; }
+    .streak-fire { font-size: 2rem; line-height: 1; margin-bottom: 2px; }
+    .streak-num { font-size: 1.8rem; font-weight: 800; }
+    .streak-lbl { font-size: 0.72rem; color: var(--text-muted); margin-bottom: 10px; }
+    .streak-dots { display: flex; gap: 4px; justify-content: center; }
+    .streak-dot {
+      width: 28px; height: 28px; border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.6rem; font-weight: 700;
+      border: 1px solid var(--border-light); background: var(--bg-soft);
+      color: var(--text-muted); transition: all 0.3s;
+    }
+    .streak-dot.done {
+      background: var(--text); color: var(--bg); border-color: transparent;
+    }
+
+    @keyframes fireGlow {
+      0%, 100% { transform: scale(1); filter: brightness(1); }
+      50% { transform: scale(1.1); filter: brightness(1.2); }
+    }
+    .streak-fire { animation: fireGlow 2s ease-in-out infinite; }
+
+    /* --- Sync Demo --- */
+    .sync-demo { text-align: center; }
+    .sync-icon { font-size: 2rem; margin-bottom: 4px; }
+    .sync-status { font-size: 0.88rem; font-weight: 700; margin-bottom: 2px; }
+    .sync-sub { font-size: 0.75rem; color: var(--text-muted); margin-bottom: 10px; }
+    .sync-badges { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
+    .sync-badge {
+      font-size: 0.65rem; font-weight: 600; padding: 3px 8px;
+      border-radius: 6px; background: var(--bg-soft); border: 1px solid var(--border-light);
+      color: var(--text-muted);
+    }
+    .sync-badge.on { background: rgba(76,175,80,0.1); color: var(--green); border-color: rgba(76,175,80,0.2); }
+
+    /* --- Steps Demo --- */
+    .steps-demo { display: flex; align-items: center; gap: 16px; }
+    .step-circle-wrap { position: relative; width: 70px; height: 70px; flex-shrink: 0; }
+    .step-circle-svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    .step-circle-bg { fill: none; stroke: var(--border); stroke-width: 6; }
+    .step-circle-fill {
+      fill: none; stroke: var(--text); stroke-width: 6; stroke-linecap: round;
+      stroke-dasharray: 175.93;
+      stroke-dashoffset: 175.93;
+      transition: stroke-dashoffset 1.5s cubic-bezier(0.16,1,0.3,1);
+    }
+    .visible .step-circle-fill { stroke-dashoffset: 145.95; }
+    .step-center {
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%,-50%); text-align: center;
+    }
+    .step-center strong { font-size: 0.9rem; font-weight: 800; display: block; }
+    .step-center small { font-size: 0.55rem; color: var(--text-muted); }
+    .steps-info { flex: 1; }
+    .steps-info-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 5px 0; border-bottom: 1px solid var(--border-light);
+      font-size: 0.78rem;
+    }
+    .steps-info-row:last-child { border-bottom: none; }
+    .steps-info-row .label { color: var(--text-secondary); }
+    .steps-info-row .value { font-weight: 700; }
+    .steps-info-row .value.cal { color: var(--orange); }
+
+    /* --- AI Scanner Demo --- */
+    .scanner-demo {}
+    .scanner-results { display: flex; flex-direction: column; gap: 6px; }
+    .scanner-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 8px 10px; border-radius: 10px;
+      background: var(--bg-soft); border: 1px solid var(--border-light);
+      opacity: 0; transform: translateX(-10px);
+      transition: all 0.5s cubic-bezier(0.16,1,0.3,1);
+    }
+    .visible .scanner-item:nth-child(1) { opacity: 1; transform: translateX(0); transition-delay: 0.2s; }
+    .visible .scanner-item:nth-child(2) { opacity: 1; transform: translateX(0); transition-delay: 0.4s; }
+    .visible .scanner-item:nth-child(3) { opacity: 1; transform: translateX(0); transition-delay: 0.6s; }
+    .scanner-check {
+      width: 22px; height: 22px; border-radius: 6px;
+      background: var(--green); display: flex;
+      align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .scanner-check svg { width: 12px; height: 12px; stroke: white; fill: none; stroke-width: 3; }
+    .scanner-name { flex: 1; font-size: 0.8rem; font-weight: 600; }
+    .scanner-conf {
+      font-size: 0.65rem; font-weight: 700; padding: 2px 6px;
+      border-radius: 4px; background: rgba(76,175,80,0.1); color: var(--green);
+    }
+    .scanner-kcal { font-size: 0.8rem; font-weight: 700; }
+    .scanner-total {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 8px 10px; margin-top: 6px;
+      border-radius: 10px; background: var(--text); color: var(--bg);
+      font-size: 0.8rem; font-weight: 700;
+      opacity: 0; transform: translateY(8px);
+      transition: all 0.5s cubic-bezier(0.16,1,0.3,1) 0.8s;
+    }
+    .visible .scanner-total { opacity: 1; transform: translateY(0); }
+
+    /* ==================== FEATURE SHOWCASE (alternating) ==================== */
+    .feature-showcase { background: var(--bg); }
+
+    .showcase-row {
+      max-width: 1100px; margin: 0 auto 100px;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: center;
+    }
+    .showcase-row:last-child { margin-bottom: 0; }
+    .showcase-row.reverse { direction: rtl; }
+    .showcase-row.reverse > * { direction: ltr; }
+
+    .showcase-row-text h3 { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 16px; line-height: 1.2; }
+    .showcase-row-text p { color: var(--text-secondary); font-size: 1rem; line-height: 1.7; margin-bottom: 20px; }
+    .showcase-row-text ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .showcase-row-text ul li { display: flex; align-items: center; gap: 10px; font-size: 0.95rem; color: var(--text-secondary); }
+    .showcase-row-text ul li .check {
+      width: 20px; height: 20px; border-radius: 6px;
+      background: var(--bg-soft); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .showcase-row-text ul li .check svg { width: 12px; height: 12px; stroke: var(--green); fill: none; stroke-width: 3; }
+
+    .showcase-row-img { display: flex; justify-content: center; }
+    .showcase-row-img .phone-frame { width: 260px; }
+
+    /* ==================== NEW IN 1.4 ==================== */
+    .new-section { background: var(--bg); padding-bottom: 40px; }
+    .new-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .new-card {
+      background: var(--bg-soft); border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg); padding: 28px 26px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .new-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .new-icon {
+      width: 44px; height: 44px; border-radius: 12px; margin-bottom: 18px;
+      background: var(--text); color: var(--bg);
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .new-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .new-card h3 { font-size: 1.1rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 8px; }
+    .new-card p { color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6; }
+
+    /* ==================== PRICING ==================== */
+    .pricing-section { background: var(--bg-soft); }
+
+    .pricing-toggle-wrap {
+      display: flex; align-items: center; justify-content: center;
+      gap: 12px; margin-bottom: 48px;
+    }
+    .pricing-toggle-label { font-size: 0.9rem; font-weight: 600; color: var(--text-muted); transition: color 0.2s; }
+    .pricing-toggle-label.active { color: var(--text); }
+
+    .toggle-switch {
+      width: 48px; height: 28px; border-radius: 14px;
+      background: var(--border); position: relative; cursor: pointer;
+      transition: background 0.3s;
+    }
+    .toggle-switch.on { background: var(--text); }
+    .toggle-knob {
+      width: 22px; height: 22px; border-radius: 50%; background: white;
+      position: absolute; top: 3px; left: 3px;
+      transition: transform 0.3s; box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+    }
+    .toggle-switch.on .toggle-knob { transform: translateX(20px); }
+    .save-badge { font-size: 0.7rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; background: rgba(76,175,80,0.1); color: var(--green); }
+
+    .pricing-cards {
+      max-width: 1000px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    }
+    .pricing-card {
+      background: var(--bg); border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg); padding: 32px 28px;
+      text-align: center; transition: all 0.3s; position: relative;
+    }
+    .pricing-card.featured { border-color: var(--text); box-shadow: var(--shadow-md); }
+    .pricing-card.featured::before {
+      content: 'Popular'; position: absolute; top: -12px; left: 50%;
+      transform: translateX(-50%); background: var(--text); color: var(--bg);
+      font-size: 0.7rem; font-weight: 700; padding: 4px 14px; border-radius: 8px;
+    }
+    .pricing-tier { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 8px; }
+    .pricing-price { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 4px; }
+    .pricing-period { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 28px; }
+    .pricing-features { list-style: none; text-align: left; }
+    .pricing-features li { font-size: 0.85rem; padding: 8px 0; color: var(--text-secondary); display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--border-light); }
+    .pricing-features li:last-child { border-bottom: none; }
+    .pricing-features li .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); flex-shrink: 0; }
+    .pricing-features li.disabled { opacity: 0.4; }
+    .pricing-features li.disabled .dot { background: var(--border); }
+    .pricing-tax { font-size: 0.8rem; color: var(--text-muted); text-align: center; margin-top: 24px; }
+
+    /* ==================== HOW IT WORKS ==================== */
+    .how-section { background: var(--bg); }
+    .steps-container { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .step-card { text-align: center; padding: 40px 24px; background: var(--bg-soft); border-radius: var(--radius-lg); border: 1px solid var(--border-light); transition: all 0.3s; }
+    .step-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .step-num { width: 48px; height: 48px; border-radius: 14px; background: var(--text); color: var(--bg); display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem; font-weight: 800; margin-bottom: 20px; }
+    .step-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; }
+    .step-card p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; }
+
+    /* ==================== TESTIMONIALS ==================== */
+    .testimonials-section { background: var(--bg-soft); }
+    .testimonials-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .testimonial-card { background: var(--bg); padding: 32px; border-radius: var(--radius-lg); border: 1px solid var(--border-light); transition: all 0.3s; }
+    .testimonial-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .testimonial-stars { display: flex; gap: 2px; margin-bottom: 16px; }
+    .testimonial-stars svg { width: 16px; height: 16px; fill: #fbbf24; }
+    .testimonial-text { font-size: 0.95rem; line-height: 1.7; color: var(--text); margin-bottom: 20px; }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .testimonial-avatar { width: 40px; height: 40px; border-radius: 12px; background: var(--bg-muted); display: flex; align-items: center; justify-content: center; font-size: 0.9rem; font-weight: 700; color: var(--text-secondary); }
+    .testimonial-info h4 { font-size: 0.9rem; font-weight: 600; margin-bottom: 2px; }
+    .testimonial-info span { font-size: 0.78rem; color: var(--text-muted); }
+
+    /* ==================== PLATFORMS ==================== */
+    .platforms-section { background: var(--bg); text-align: center; }
+    .platform-buttons { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .platform-btn { display: flex; align-items: center; gap: 14px; padding: 16px 32px; border-radius: var(--radius-md); border: 1.5px solid var(--border); background: var(--bg); text-decoration: none; color: var(--text); transition: all 0.2s; }
+    .platform-btn:hover { border-color: var(--text); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .platform-btn svg { width: 28px; height: 28px; fill: currentColor; }
+    .platform-btn-text { text-align: left; }
+    .platform-btn-text small { font-size: 0.7rem; color: var(--text-muted); display: block; }
+    .platform-btn-text strong { font-size: 1rem; font-weight: 700; }
+
+    /* ==================== FOOTER ==================== */
+    footer { background: var(--bg-soft); padding: 60px 40px 30px; border-top: 1px solid var(--border-light); }
+    .footer-content { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr 0.8fr 1.3fr 1.7fr 0.9fr; gap: 32px; margin-bottom: 40px; }
+    .footer-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .footer-logo img { width: 32px; height: 32px; border-radius: 8px; }
+    .footer-logo span { font-size: 1rem; font-weight: 700; }
+    .footer-brand p { color: var(--text-secondary); font-size: 0.85rem; line-height: 1.6; }
+    .footer-links h4 { font-size: 0.85rem; font-weight: 700; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-muted); }
+    .footer-links a { display: block; color: var(--text-secondary); text-decoration: none; margin-bottom: 12px; font-size: 0.9rem; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--text); }
+    .footer-bottom { text-align: center; padding-top: 30px; border-top: 1px solid var(--border-light); color: var(--text-muted); font-size: 0.8rem; }
+
+    /* ==================== RESPONSIVE ==================== */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; text-align: center; gap: 40px; }
+      .fan-stage { max-width: 340px; }
+      .hero-subtitle { margin-left: auto; margin-right: auto; }
+      .hero-actions { justify-content: center; }
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+      .fcard.span-2 { grid-column: span 2; }
+      .fcard.span-full { grid-column: 1 / -1; }
+      .showcase-row { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+      .showcase-row.reverse { direction: ltr; }
+      .showcase-row-text ul { align-items: center; }
+      .new-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+      .footer-content { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .navbar { padding: 8px 16px; width: calc(100% - 24px); }
+      .nav-links { display: none; }
+      section { padding: 60px 20px; }
+      .hero { padding: 100px 20px 40px; min-height: auto; }
+      .features-grid { grid-template-columns: 1fr; }
+      .fcard.span-2, .fcard.span-full { grid-column: 1; }
+      .pricing-cards { grid-template-columns: 1fr; max-width: 400px; }
+      .steps-container { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+      .new-grid { grid-template-columns: 1fr; max-width: 480px; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .stats-container { grid-template-columns: repeat(2, 1fr); }
+      .showcase-scroll { gap: 24px; }
+      .showcase-phone { width: 180px; }
+      .footer-content { grid-template-columns: 1fr; gap: 30px; }
+      .phone-frame { width: 240px; }
+      .fan-stage { max-width: 300px; }
+      .hero-phone { margin-left: -20px; margin-right: -20px; }
+    }
+
+    @media (max-width: 480px) {
+      .navbar { width: calc(100% - 16px); top: 8px; padding: 6px 12px; }
+      .nav-logo img { width: 28px; height: 28px; }
+      .nav-logo span { font-size: 0.95rem; }
+      .hero { padding: 80px 16px 32px; }
+      .hero-title { font-size: 2rem; }
+      section { padding: 48px 16px; }
+      .showcase-phone { width: 150px; border-radius: 20px; }
+      .showcase-phone img { border-radius: 20px; }
+      .phone-frame { width: 200px; border-radius: 26px; }
+      .phone-frame img { border-radius: 26px; }
+      .hero-phone { margin-left: -16px; margin-right: -16px; }
+      .fan-stage {
+        flex: none; width: 90%; max-width: none; margin: 0 auto; aspect-ratio: 1 / 1.2;
+        --cw: 54%; --sw: 45%; --st: 19%; --side-x: 74%; --spread-x: 10%; --spread-r: 4deg;
+      }
+      .cal-demo { flex-direction: column; }
+      .score-demo { flex-direction: column; }
+      .steps-demo { flex-direction: column; }
+      .water-demo { flex-direction: column; align-items: stretch; }
+    }
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .lang-link:hover { color: var(--text); }
+  </style>
+  <link rel="stylesheet" href="/hero-fan.css">
+
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "CalTracker: KI Kalorienzähler",
+        "alternateName": ["CalTracker", "Cal Tracker"],
+        "operatingSystem": "ANDROID, iOS",
+        "applicationCategory": "HealthApplication",
+        "applicationSubCategory": "Calorie Counter",
+        "description": "Kalorienzähler und Makro-Tracker mit KI. Foto vom Essen machen und Kalorien, Eiweiß, Kohlenhydrate und Fett eintragen, dazu Gewicht, Wasser und Schritte tracken und Mahlzeiten bewerten lassen.",
+        "url": "https://caltracker.eu/",
+        "image": "https://caltracker.eu/caltracker_icon.png",
+        "screenshot": [
+          "https://caltracker.eu/img/phone-home-780.webp",
+          "https://caltracker.eu/img/phone-scan-780.webp",
+          "https://caltracker.eu/img/phone-activity-780.webp",
+          "https://caltracker.eu/img/phone-eval-780.webp",
+          "https://caltracker.eu/img/phone-history-780.webp",
+          "https://caltracker.eu/img/phone-weight-780.webp"
+        ],
+        "downloadUrl": [
+          "https://play.google.com/store/apps/details?id=com.trackerapp.caltracker",
+          "https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        "publisher": { "@id": "https://caltracker.eu/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://caltracker.eu/#organization",
+        "name": "CalTracker",
+        "url": "https://caltracker.eu/",
+        "logo": "https://caltracker.eu/caltracker_icon.png",
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.trackerapp.caltracker",
+          "https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://caltracker.eu/#website",
+        "name": "CalTracker",
+        "alternateName": ["Cal Tracker", "caltracker.eu"],
+        "url": "https://caltracker.eu/",
+        "publisher": { "@id": "https://caltracker.eu/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "inLanguage": "de",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Ist CalTracker kostenlos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Der Download ist gratis, und Kalorien, Makros, Barcode-Scanner, Wasser und Gewicht bleiben dauerhaft kostenlos. Dazu bekommst du insgesamt 10 KI-Scans. Mit dem freiwilligen Pro-Abo kommen mehr KI-Funktionen dazu, etwa die volle Tagesbewertung und Vitamine und Mineralstoffe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie funktioniert das Kalorienzählen per Foto?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Du fotografierst deine Mahlzeit. Die KI erkennt die Lebensmittel und schätzt Kalorien, Eiweiß, Kohlenhydrate und Fett. Du prüfst das Ergebnis kurz und trägst es ein, ohne zu suchen oder alles abzuwiegen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie genau ist ein KI-Kalorienzähler?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Er liefert schnelle Schätzungen, die meist 10 bis 25 % vom echten Wert abweichen. Fürs Abnehmen und für Trends reicht das. In CalTracker kannst du jeden Eintrag prüfen und anpassen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was kann ich mit CalTracker tracken?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kalorien, Eiweiß, Kohlenhydrate und Fett, Gewicht, Wasser, Schritte und Workouts, deinen Streak und eine Wochenübersicht. Die KI bewertet auf Wunsch deinen Tag und sagt, was du verbessern kannst."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gibt es CalTracker für iPhone und Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja, im App Store fürs iPhone und bei Google Play für Android. Deine Daten werden automatisch abgeglichen und sind auf jedem Gerät aktuell."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+    <nav class="navbar">
+    <a href="#" class="nav-logo">
+      <img src="/img/icon-96.webp" alt="CalTracker" width="36" height="36">
+      <span>CalTracker</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features">Funktionen</a>
+      <a href="#screenshots">Screenshots</a>
+            <a href="/de/blog/">Blog</a>
+      <a href="/de/tools/">Gratis-Rechner</a>
+    </div>
+    <div class="nav-right">
+      <a class="lang-link" href="/" hreflang="en" title="English version">EN</a>
+      <div class="theme-toggle" onclick="toggleTheme()" role="button" aria-label="Hell oder dunkel">
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2"/></svg>
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <a href="#download" class="nav-cta">App holen</a>
+    </div>
+  </nav>
+
+    <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge"><span class="dot"></span>Für Android &amp; iOS</div>
+        <h1 class="hero-title">Kalorien zählen.<br>Ohne <span class="accent">Rechnen.</span></h1>
+        <p class="hero-subtitle">Der KI-Kalorienzähler mit Foto: Mahlzeit fotografieren, Kalorien und Makros sehen. Gewicht, Wasser und Schritte sind in derselben übersichtlichen App dabei.</p>
+        <div class="hero-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.trackerapp.caltracker" target="_blank" rel="noopener noreferrer" class="hero-store-btn">
+            <svg viewBox="0 0 24 24"><path fill="#00A0FF" d="M3.2 1.6v20.8L13.6 12z"/><path fill="#00D26A" d="M3.2 1.6 13.6 12l3.2-2.63z"/><path fill="#FF3A44" d="M3.2 22.4l13.6-7.77L13.6 12z"/><path fill="#FFC700" d="M16.8 9.37 21.4 12l-4.6 2.63L13.6 12z"/></svg>
+            <span class="hero-store-text"><small>Jetzt bei</small><strong>Google Play</strong></span>
+          </a>
+          <a href="https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203" target="_blank" rel="noopener noreferrer" class="hero-store-btn">
+            <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" fill="currentColor"/></svg>
+            <span class="hero-store-text"><small>Laden im</small><strong>App Store</strong></span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-phone">
+        <div class="fan-stage" data-fan>
+          <div class="fan-tilt">
+            <figure class="fan-phone fan-side fan-left"><div class="fan-float"><img src="/hero-phone-scan.webp" alt="KI-Scanner von CalTracker erkennt Lebensmittel auf einem Foto" width="640" height="1312" loading="eager"></div></figure>
+            <figure class="fan-phone fan-side fan-right"><div class="fan-float"><img src="/hero-phone-progress.webp" alt="Fortschritt in CalTracker mit verbrannten Kalorien, Schritten, Workouts und Gewicht" width="640" height="1312" loading="eager"></div></figure>
+            <figure class="fan-phone fan-center"><div class="fan-float"><img src="/hero-phone-home.webp" alt="Startbildschirm des Kalorienzählers CalTracker mit Kalorien und Makros des Tages" width="640" height="1312" loading="eager" fetchpriority="high"></div></figure>
+          </div>
+        </div>
+        <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.currentScript.previousElementSibling.classList.add('fan-ready');</script>
+        <script src="/hero-fan.js" defer></script>
+      </div>
+    </div>
+  </section>
+
+    <div class="stats-bar">
+    <div class="stats-container animate-on-scroll">
+      <div class="stat-item"><div class="stat-number">5</div><div class="stat-label">Wege zum Eintragen</div></div>
+      <div class="stat-item"><div class="stat-number">KI</div><div class="stat-label">Fotoerkennung</div></div>
+      <div class="stat-item"><div class="stat-number">Offline</div><div class="stat-label">Suche, Schnelleintrag &amp; Verlauf</div></div>
+      <div class="stat-item"><div class="stat-number">Gratis</div><div class="stat-label">Suche &amp; Barcode-Scanner</div></div>
+    </div>
+  </div>
+
+    <section class="showcase-section" id="screenshots">
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">App-Vorschau</div>
+      <h2 class="section-title">So sieht CalTracker aus</h2>
+      <p class="section-subtitle">Übersichtlich und einfach, damit das Eintragen nicht zur Arbeit wird.</p>
+    </div>
+    <div class="showcase-scroll animate-on-scroll">
+      <div class="showcase-item">
+        <div class="showcase-phone"><img src="/img/phone-home-780.webp" srcset="/img/phone-home-390.webp 390w, /img/phone-home-780.webp 780w" sizes="(max-width: 640px) 160px, 220px" alt="Startbildschirm von CalTracker mit Kalorien und Makros" width="780" height="1478" loading="lazy" decoding="async"></div>
+        <div class="showcase-label">Startbildschirm</div>
+      </div>
+      <div class="showcase-item">
+        <div class="showcase-phone"><img src="/img/phone-scan-780.webp" srcset="/img/phone-scan-390.webp 390w, /img/phone-scan-780.webp 780w" sizes="(max-width: 640px) 160px, 220px" alt="KI-Scanner erkennt eine Mahlzeit und schätzt die Kalorien" width="780" height="1478" loading="lazy" decoding="async"></div>
+        <div class="showcase-label">KI-Scanner</div>
+      </div>
+      <div class="showcase-item">
+        <div class="showcase-phone"><img src="/img/phone-activity-780.webp" srcset="/img/phone-activity-390.webp 390w, /img/phone-activity-780.webp 780w" sizes="(max-width: 640px) 160px, 220px" alt="Wochenstatistik mit Kalorien, Makros und Verlauf" width="780" height="1478" loading="lazy" decoding="async"></div>
+        <div class="showcase-label">Statistik</div>
+      </div>
+      <div class="showcase-item">
+        <div class="showcase-phone"><img src="/img/phone-eval-780.webp" srcset="/img/phone-eval-390.webp 390w, /img/phone-eval-780.webp 780w" sizes="(max-width: 640px) 160px, 220px" alt="Tagesbewertung der Mahlzeiten durch die KI" width="780" height="1478" loading="lazy" decoding="async"></div>
+        <div class="showcase-label">KI-Bewertung</div>
+      </div>
+      <div class="showcase-item">
+        <div class="showcase-phone"><img src="/img/phone-history-780.webp" srcset="/img/phone-history-390.webp 390w, /img/phone-history-780.webp 780w" sizes="(max-width: 640px) 160px, 220px" alt="Verlauf der eingetragenen Mahlzeiten mit Kalorien und Makros" width="780" height="1478" loading="lazy" decoding="async"></div>
+        <div class="showcase-label">Verlauf</div>
+      </div>
+      <div class="showcase-item">
+        <div class="showcase-phone"><img src="/img/phone-weight-780.webp" srcset="/img/phone-weight-390.webp 390w, /img/phone-weight-780.webp 780w" sizes="(max-width: 640px) 160px, 220px" alt="Gewichtsverlauf mit BMI und Ziel" width="780" height="1478" loading="lazy" decoding="async"></div>
+        <div class="showcase-label">Gewicht</div>
+      </div>
+    </div>
+  </section>
+
+
+    <section class="new-section" id="features">
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">Funktionen</div>
+      <h2 class="section-title">Gemacht für jeden Tag</h2>
+      <p class="section-subtitle">Schneller eintragen, besser scannen und den Fortschritt im Blick behalten.</p>
+    </div>
+    <div class="new-grid animate-on-scroll">
+      <article class="new-card">
+        <div class="new-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div>
+        <h3>Widgets für den Startbildschirm</h3>
+        <p>Kalorien, Makros, Aktivität, Wasser, Gewicht, Streak und Schnellzugriffe direkt am Startbildschirm, auf iOS und Android.</p>
+      </article>
+      <article class="new-card">
+        <div class="new-icon"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+        <h3>Scans laufen im Hintergrund</h3>
+        <p>Foto machen und Handy weglegen. Die KI rechnet im Hintergrund fertig und meldet sich, wenn das Ergebnis da ist.</p>
+      </article>
+      <article class="new-card">
+        <div class="new-icon"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/></svg></div>
+        <h3>Details einsprechen</h3>
+        <p>Sprich Zusätze wie „halbe Portion, ohne Soße“ direkt in den KI-Scanner. Das Ergebnis wird genauer.</p>
+      </article>
+      <article class="new-card">
+        <div class="new-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="11" x2="12" y2="16"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></div>
+        <h3>Nährwerte zu jedem Lebensmittel</h3>
+        <p>Tippe auf ein erkanntes Lebensmittel und sieh alle Nährwerte, wie sicher die KI ist und woher die Werte kommen.</p>
+      </article>
+      <article class="new-card">
+        <div class="new-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></div>
+        <h3>Sofort-Suche, auch offline</h3>
+        <p>Treffer erscheinen schon beim Tippen, aus einem Verzeichnis für deine Region direkt am Handy. Das klappt auch ohne Internet.</p>
+      </article>
+      <article class="new-card">
+        <div class="new-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+        <h3>Gewichtsverlauf nach Wahl</h3>
+        <p>Zeig dein Gewicht über 7, 30 oder 90 Tage oder den ganzen Zeitraum, mit jeder Änderung deines Zielgewichts am richtigen Tag.</p>
+      </article>
+    </div>
+  </section>
+
+    <section class="feature-showcase">
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">Im Detail</div>
+      <h2 class="section-title">Einfach gehalten</h2>
+    </div>
+
+        <div class="showcase-row animate-on-scroll">
+      <div class="showcase-row-text">
+        <h3>Einfach fotografieren</h3>
+        <p>Halt die Kamera auf deine Mahlzeit. Die KI von CalTracker erkennt die einzelnen Lebensmittel, schätzt die Mengen und berechnet Kalorien und Makros.</p>
+        <ul>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Erkennt mehrere Lebensmittel auf einem Foto</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Zeigt, wie sicher die Erkennung ist</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Alle Makros: Eiweiß, Kohlenhydrate, Fett</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Lebensmittel vor dem Eintragen an- und abwählen</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Rechnet im Hintergrund weiter</li>
+        </ul>
+      </div>
+      <div class="showcase-row-img">
+        <div class="phone-frame"><img src="/img/phone-scan-780.webp" srcset="/img/phone-scan-390.webp 390w, /img/phone-scan-780.webp 780w" sizes="(max-width: 640px) 240px, 280px" alt="KI-Scanner schätzt Kalorien aus einem Foto" width="780" height="1478" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+
+        <div class="showcase-row reverse animate-on-scroll">
+      <div class="showcase-row-text">
+        <h3>Sieh deinen Fortschritt</h3>
+        <p>Deine Aktivität auf einen Blick: verbrannte Kalorien aus Schritten und Workouts, Schritte mit Tagesziel und dein Gewichtsverlauf.</p>
+        <ul>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Verbrannte Kalorien aus Schritten und Workouts</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Schrittzähler mit Tagesziel</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Gewicht über 7, 30, 90 Tage oder insgesamt</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Verbindung mit Health Connect und Apple Health</li>
+        </ul>
+      </div>
+      <div class="showcase-row-img">
+        <div class="phone-frame"><img src="/img/phone-activity-780.webp" srcset="/img/phone-activity-390.webp 390w, /img/phone-activity-780.webp 780w" sizes="(max-width: 640px) 240px, 280px" alt="Statistik zu Kalorien, Makros und Fortschritt" width="780" height="1478" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+
+        <div class="showcase-row animate-on-scroll">
+      <div class="showcase-row-text">
+        <h3>Lass deinen Tag bewerten</h3>
+        <p>Die KI gibt deinem Tag eine Note von 0 bis 100. Du siehst deine Energiebilanz, Noten für einzelne Mahlzeiten und die Gründe dahinter.</p>
+        <ul>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Gesamtnote mit Erklärung</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Energiebilanz (gegessen − verbrannt = netto)</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Noten für einzelne Mahlzeiten</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Makros, Zeitpunkt und Qualität im Detail</li>
+        </ul>
+      </div>
+      <div class="showcase-row-img">
+        <div class="phone-frame"><img src="/img/phone-eval-780.webp" srcset="/img/phone-eval-390.webp 390w, /img/phone-eval-780.webp 780w" sizes="(max-width: 640px) 240px, 280px" alt="KI-Bewertung mit Tagesnote" width="780" height="1478" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+
+        <div class="showcase-row reverse animate-on-scroll">
+      <div class="showcase-row-text">
+        <h3>Vergleiche deine Tage</h3>
+        <p>Blättere durch deinen Verlauf mit Zusammenfassung pro Tag: Durchschnitt, Tage im Ziel, Mahlzeiten und Makros im Vergleich.</p>
+        <ul>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Durchschnittliche Kalorien pro Tag</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Tage im Ziel</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>KI-Note für jeden Tag</li>
+          <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Kalorien farbig markiert</li>
+        </ul>
+      </div>
+      <div class="showcase-row-img">
+        <div class="phone-frame"><img src="/img/phone-history-780.webp" srcset="/img/phone-history-390.webp 390w, /img/phone-history-780.webp 780w" sizes="(max-width: 640px) 240px, 280px" alt="Verlauf mit früheren Mahlzeiten und Kalorien" width="780" height="1478" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+    <section class="how-section" id="how">
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">So geht es los</div>
+      <h2 class="section-title">Startklar in 3 Schritten</h2>
+    </div>
+    <div class="steps-container animate-on-scroll">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h3>Laden</h3>
+        <p>Hol dir CalTracker gratis für Android oder iOS. Kurz anmelden, dann geht es los.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h3>Ziel festlegen</h3>
+        <p>Gib Gewicht, Ziel und Aktivität ein. CalTracker berechnet deine Werte für jeden Tag.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h3>Eintragen</h3>
+        <p>Trag Mahlzeiten per Foto, Barcode oder Suche ein, dazu Wasser und Gewicht, und sieh zu, wie du vorankommst.</p>
+      </div>
+    </div>
+  </section>
+  </section>
+
+
+
+    <section class="faq-section" id="faq">
+    <style>
+      .faq-section { max-width: 780px; margin: 0 auto; padding: 80px 24px; }
+      .faq-list { margin-top: 40px; display: flex; flex-direction: column; gap: 14px; }
+      .faq-item {
+        background: var(--bg-soft); border: 1px solid var(--border);
+        border-radius: var(--radius-md); overflow: hidden; transition: border-color .2s;
+      }
+      .faq-item[open] { border-color: var(--green); }
+      .faq-item summary {
+        list-style: none; cursor: pointer; padding: 20px 24px;
+        display: flex; justify-content: space-between; align-items: center; gap: 16px;
+        font-weight: 600; font-size: 1.05rem; color: var(--text);
+      }
+      .faq-item summary::-webkit-details-marker { display: none; }
+      .faq-item summary::after {
+        content: "+"; font-size: 1.5rem; font-weight: 400; color: var(--text-secondary);
+        transition: transform .2s; flex-shrink: 0;
+      }
+      .faq-item[open] summary::after { transform: rotate(45deg); }
+      .faq-answer { padding: 0 24px 22px; color: var(--text-secondary); line-height: 1.65; }
+    </style>
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">Häufige Fragen</h2>
+      <p class="section-subtitle">Alles Wichtige über den KI-Kalorienzähler.</p>
+    </div>
+    <div class="faq-list animate-on-scroll">
+      <details class="faq-item">
+        <summary>Ist CalTracker kostenlos?</summary>
+        <div class="faq-answer">Ja. Der Download ist gratis, und Kalorien, Makros, Barcode-Scanner, Wasser und Gewicht bleiben dauerhaft kostenlos. Dazu bekommst du insgesamt 10 KI-Scans. Mit dem freiwilligen Pro-Abo kommen mehr KI-Funktionen dazu, etwa die volle Tagesbewertung und Vitamine und Mineralstoffe.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Wie funktioniert das Kalorienzählen per Foto?</summary>
+        <div class="faq-answer">Du fotografierst deine Mahlzeit. Die KI erkennt die Lebensmittel und schätzt Kalorien, Eiweiß, Kohlenhydrate und Fett. Du prüfst das Ergebnis kurz und trägst es ein, ohne zu suchen oder alles abzuwiegen.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Wie genau ist ein KI-Kalorienzähler?</summary>
+        <div class="faq-answer">Er liefert schnelle Schätzungen, die meist 10 bis 25 % vom echten Wert abweichen. Fürs Abnehmen und für Trends reicht das. In CalTracker kannst du jeden Eintrag prüfen und anpassen.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Was kann ich mit CalTracker tracken?</summary>
+        <div class="faq-answer">Kalorien, Eiweiß, Kohlenhydrate und Fett, Gewicht, Wasser, Schritte und Workouts, deinen Streak und eine Wochenübersicht. Die KI bewertet auf Wunsch deinen Tag und sagt, was du verbessern kannst.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Gibt es CalTracker für iPhone und Android?</summary>
+        <div class="faq-answer">Ja, im App Store fürs iPhone und bei Google Play für Android. Deine Daten werden automatisch abgeglichen und sind auf jedem Gerät aktuell.</div>
+      </details>
+    </div>
+  </section>
+
+    <section class="platforms-section" id="download">
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">Download</div>
+      <h2 class="section-title">Hol dir CalTracker</h2>
+      <p class="section-subtitle">Für Android und iOS.</p>
+    </div>
+    <div class="platform-buttons animate-on-scroll">
+      <a href="https://play.google.com/store/apps/details?id=com.trackerapp.caltracker" target="_blank" rel="noopener noreferrer" class="platform-btn">
+        <svg viewBox="0 0 24 24"><path fill="#00A0FF" d="M3.2 1.6v20.8L13.6 12z"/><path fill="#00D26A" d="M3.2 1.6 13.6 12l3.2-2.63z"/><path fill="#FF3A44" d="M3.2 22.4l13.6-7.77L13.6 12z"/><path fill="#FFC700" d="M16.8 9.37 21.4 12l-4.6 2.63L13.6 12z"/></svg>
+        <div class="platform-btn-text"><small>Jetzt bei</small><strong>Google Play</strong></div>
+      </a>
+      <a href="https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203" target="_blank" rel="noopener noreferrer" class="platform-btn">
+        <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" fill="currentColor"/></svg>
+        <div class="platform-btn-text"><small>Laden im</small><strong>App Store</strong></div>
+      </a>
+    </div>
+  </section>
+
+    <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo"><img src="/img/icon-96.webp" alt="CalTracker" width="32" height="32"><span>CalTracker</span></div>
+        <p>Kalorien und Nährwerte mit KI tracken. Für Gewohnheiten, die bleiben.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Produkt</h4>
+        <a href="#features">Funktionen</a>
+        <a href="#screenshots">Screenshots</a>
+                <a href="/de/blog/">Blog</a>
+        <a href="/de/tools/">Gratis-Rechner</a>
+      </div>
+      <div class="footer-links">
+        <h4>Gratis-Rechner</h4>
+        <a href="/de/tools/kalorienrechner/">Kalorienrechner</a>
+        <a href="/de/tools/kaloriendefizit-rechner/">Kaloriendefizit-Rechner</a>
+        <a href="/de/tools/abnehm-rechner/">Abnehm-Rechner mit Zieldatum</a>
+        <a href="/de/tools/makro-rechner/">Makro-Rechner</a>
+        <a href="/de/tools/eiweissbedarf-rechner/">Eiweißbedarf-Rechner</a>
+        <a href="/de/tools/schritte-kalorien-rechner/">Schritte-Kalorien-Rechner</a>
+        <a href="/de/tools/koffein-rechner/">Koffein-Rechner</a>
+        <a href="/de/tools/intervallfasten-rechner/">Intervallfasten-Rechner</a>
+        <a href="/de/tools/roh-gekocht-rechner/">Roh-gekocht-Rechner</a>
+      </div>
+      <div class="footer-links">
+        <h4>Ratgeber</h4>
+        <a href="/de/blog/kalorien-oesterreichisches-essen/">Kalorien in österreichischem Essen</a>
+        <a href="/de/blog/kalorienzaehler-mit-foto-ki/">Kalorien zählen per Foto: Was die KI kann</a>
+        <a href="/de/blog/kalorienzaehler-app-kostenlos-ohne-abo/">Kalorienzähler-App kostenlos und ohne Abo</a>
+        <a href="/de/blog/yazio-alternative/">YAZIO-Alternativen im Vergleich</a>
+      </div>
+      <div class="footer-links">
+        <h4>Rechtliches</h4>
+        <a href="/privacy-policy.html">Datenschutz (Englisch)</a>
+        <a href="/terms-of-service.html">Nutzungsbedingungen (Englisch)</a>
+        <a href="/delete-account.html">Konto löschen</a>
+        <a href="/data-deletion.html">Datenlöschung</a>
+        <a href="/impressum.html">Impressum</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2027 CalTracker. Alle Rechte vorbehalten.</p></div>
+  </footer>
+
+  <script>
+    // Theme
+    function toggleTheme() {
+      const html = document.documentElement;
+      if (html.getAttribute('data-theme') === 'dark') {
+        html.removeAttribute('data-theme');
+        localStorage.setItem('theme', 'light');
+      } else {
+        html.setAttribute('data-theme', 'dark');
+        localStorage.setItem('theme', 'dark');
+      }
+    }
+    if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+    // Pricing toggle
+    const billingToggle = document.getElementById('billing-toggle');
+    if (billingToggle) {
+      const monthlyLbl = document.querySelector('[data-billing="monthly"]');
+      const yearlyLbl = document.querySelector('[data-billing="yearly"]');
+      billingToggle.addEventListener('click', () => {
+        billingToggle.classList.toggle('on');
+        const yearly = billingToggle.classList.contains('on');
+        billingToggle.setAttribute('aria-checked', yearly);
+        if (monthlyLbl) monthlyLbl.classList.toggle('active', !yearly);
+        if (yearlyLbl) yearlyLbl.classList.toggle('active', yearly);
+        const key = yearly ? 'yearly' : 'monthly';
+        document.querySelectorAll('.pricing-price[data-monthly]').forEach(el => el.textContent = el.dataset[key]);
+        document.querySelectorAll('.pricing-period[data-monthly]').forEach(el => el.textContent = el.dataset[key]);
+      });
+    }
+
+    // Navbar shadow on scroll
+    window.addEventListener('scroll', () => {
+      const navbar = document.querySelector('.navbar');
+      navbar.style.boxShadow = window.pageYOffset > 50 ? 'var(--shadow-md)' : 'var(--shadow-sm)';
+    });
+
+    // Interactive water buttons
+    (() => {
+      let water = 1550;
+      const goal = 2500;
+      const val = document.querySelector('.water-val');
+      const pct = document.querySelector('.water-pct');
+      const fill = document.querySelector('.water-track-fill');
+      const level = document.querySelector('.water-level');
+
+      function render() {
+        const p = Math.min(100, Math.round((water / goal) * 100));
+        if (val) val.innerHTML = water + ' <span>/ ' + goal + ' ml</span>';
+        if (pct) pct.textContent = p + '% of daily goal';
+        if (fill) fill.style.width = p + '%';
+        if (level) level.style.height = p + '%';
+      }
+
+      document.querySelectorAll('.water-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const ml = parseInt(btn.textContent.replace(/[^0-9]/g, ''));
+          water = Math.min(goal, water + ml);
+          render();
+        });
+      });
+    })();
+  </script>
+
+    <script>
+    (function () {
+      // Reicht die Kampagnen-Herkunft (utm_source/medium/campaign aus der
+      // Ad-Klick-URL, z.B. von TikToks URL-Suffix) als Play-Install-Referrer
+      // an den Play-Store-Link weiter. Google Play liefert diesen Referrer
+      // beim ersten App-Start an Firebase zurück, das ihn automatisch in
+      // firstUserSource/firstUserMedium/firstUserCampaignName aufschlüsselt —
+      // dieselben Felder, die admin_dashboard schon unter "Neue Nutzer nach
+      // Quelle (GA4)" anzeigt. Ohne das landet jeder Android-Install als
+      // organisch/"google-play", egal welche Anzeige den Klick ausgelöst hat.
+      // iOS hat keine vergleichbare Referrer-Mechanik (Apple erlaubt das aus
+      // Datenschutzgründen nicht ohne SKAdNetwork-Setup), daher betrifft das
+      // nur die Play-Store-Links.
+      function appendPlayReferrer(href) {
+        var params = new URLSearchParams(window.location.search);
+        var ttclid = params.get('ttclid'); // TikToks eigener Klick-Identifier
+        // Fällt auf 'tiktok' zurück, wenn nur ttclid ankommt ohne utm_source
+        // (z.B. weil in TikTok Ads nur Auto-Tracking statt eines eigenen
+        // URL-Suffix aktiv ist) — sonst würde Firebase die Quelle verwerfen.
+        var utmSource = params.get('utm_source') || (ttclid ? 'tiktok' : null);
+        if (!utmSource) return href; // kein Kampagnen-Kontext -> Link unverändert lassen
+
+        var referrerParts = [];
+        if (utmSource) referrerParts.push('utm_source=' + utmSource);
+        referrerParts.push('utm_medium=' + (params.get('utm_medium') || 'cpc'));
+        if (params.get('utm_campaign')) referrerParts.push('utm_campaign=' + params.get('utm_campaign'));
+        if (ttclid) referrerParts.push('ttclid=' + ttclid);
+
+        var separator = href.indexOf('?') === -1 ? '?' : '&';
+        return href + separator + 'referrer=' + encodeURIComponent(referrerParts.join('&'));
+      }
+
+      // Google Ads Conversion-Label (aus Google Ads > Conversions > Tag-Setup); leer = keine Conversion
+      var AW_DOWNLOAD_LABEL = 'B8t2COyun6McEPuI9bZD';
+
+      // Alle Google-Play- und App-Store-Links auf der Seite
+      var storeLinks = document.querySelectorAll('a[href*="play.google.com"], a[href*="apps.apple.com"]');
+      storeLinks.forEach(function (link) {
+        if (link.href.indexOf('play.google.com') !== -1) {
+          link.href = appendPlayReferrer(link.href);
+        }
+        link.addEventListener('click', function () {
+          var isIOS = link.href.indexOf('apps.apple.com') !== -1;
+          var platform = isIOS ? 'ios_app_store' : 'android_google_play';
+
+          // --- TikTok Pixel: meldet die Conversion an TikTok Ads Manager ---
+          if (window.ttq) {
+            ttq.track('ClickButton', {
+              contents: [{ content_id: 'caltracker_app', content_name: 'CalTracker App Download' }],
+              content_type: 'product',
+              description: platform
+            });
+          }
+
+          // --- Google Analytics (GA4): sichtbar in deinen GA4-Events ---
+          if (typeof gtag === 'function') {
+            gtag('event', 'download_click', {
+              app_platform: platform,
+              link_url: link.href
+            });
+          }
+          // --- Google Ads Conversion: nur wenn AW_DOWNLOAD_LABEL gesetzt ist ---
+          if (typeof gtag === 'function' && AW_DOWNLOAD_LABEL) {
+            gtag('event', 'conversion', { send_to: 'AW-18100339835/' + AW_DOWNLOAD_LABEL });
+          }
+        });
+      });
+    })();
+  </script>
+
+    <style>
+    .cc-banner {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999;
+      background: var(--bg-soft, #ffffff);
+      border-top: 1px solid var(--border, #e5e7eb);
+      box-shadow: 0 -8px 30px rgba(0,0,0,0.12);
+      padding: 16px 20px;
+      padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    }
+    .cc-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .cc-text {
+      font-size: 0.85rem; line-height: 1.5; margin: 0; flex: 1 1 320px;
+      color: var(--text-secondary, #4b5563);
+    }
+    .cc-text a { color: var(--text, #111827); text-decoration: underline; }
+    .cc-actions { display: flex; gap: 10px; flex-shrink: 0; }
+    .cc-btn {
+      font-family: inherit; font-size: 0.85rem; font-weight: 600;
+      padding: 10px 20px; border-radius: 10px; cursor: pointer;
+      border: 1px solid var(--border, #e5e7eb); transition: opacity 0.2s;
+    }
+    .cc-btn:hover { opacity: 0.85; }
+    .cc-decline { background: transparent; color: var(--text-secondary, #4b5563); }
+    .cc-accept {
+      background: var(--text, #111827); color: var(--bg-soft, #ffffff);
+      border-color: var(--text, #111827);
+    }
+    @media (max-width: 640px) {
+      .cc-inner { flex-direction: column; align-items: stretch; } .cc-text { flex: none; }
+      .cc-actions { justify-content: stretch; }
+      .cc-btn { flex: 1; }
+    }
+  </style>
+  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie-Zustimmung" hidden>
+    <div class="cc-inner">
+      <p class="cc-text">
+        Wir nutzen Cookies für Statistik (Google Analytics) und Marketing (TikTok, Google Ads), um unsere Werbung zu verbessern. Details in der <a href="/privacy-policy.html">Datenschutzerklärung</a>.
+      </p>
+      <div class="cc-actions">
+        <button type="button" class="cc-btn cc-decline" id="cc-decline">Ablehnen</button>
+        <button type="button" class="cc-btn cc-accept" id="cc-accept">Akzeptieren</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var KEY = 'cc_consent';
+      var banner = document.getElementById('cc-banner');
+      var choice = null;
+      try { choice = localStorage.getItem(KEY); } catch (e) {}
+
+      if (choice === 'granted') {
+        grantTrackingConsent();          // Zustimmung liegt vor
+      } else if (choice === 'denied') {
+        revokeTrackingConsent();         // Ablehnung liegt vor
+      } else {
+        banner.hidden = false;           // Noch keine Entscheidung -> Banner zeigen
+      }
+
+      document.getElementById('cc-accept').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'granted'); } catch (e) {}
+        banner.hidden = true;
+        grantTrackingConsent();
+      });
+      document.getElementById('cc-decline').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'denied'); } catch (e) {}
+        banner.hidden = true;
+        revokeTrackingConsent();
+      });
+    })();
+  </script>
+
+</body>
+</html>

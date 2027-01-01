@@ -43,6 +43,7 @@
   <title>Cal AI vs MyFitnessPal (2026): Which One Wins?</title>
   <meta name="description" content="Cal AI vs MyFitnessPal — and one owns the other now. We compare photo AI against the biggest food database on price, free tiers, and accuracy, plus who each is for.">
   <meta name="author" content="CalTracker">
+  <meta name="apple-itunes-app" content="app-id=6760666203">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
@@ -193,7 +194,7 @@
     .cta-box p { color: var(--text-secondary); font-size: 0.98rem; margin: 0 auto 24px; max-width: 420px; }
     .cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
     .store-btn { display: inline-flex; align-items: center; gap: 11px; background: var(--text); color: var(--bg); padding: 11px 20px 11px 16px; border-radius: 14px; text-decoration: none; box-shadow: 0 3px 10px rgba(0,0,0,0.14); transition: transform 0.18s ease, box-shadow 0.18s ease; }
-    .post a.store-btn { color: var(--bg); }
+    .post a.store-btn { color: var(--bg); text-decoration: none; }
     .store-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(0,0,0,0.2); }
     .store-btn:active { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(0,0,0,0.16); }
     .store-btn svg { width: 26px; height: 26px; flex-shrink: 0; fill: currentColor; }
@@ -220,7 +221,15 @@
     .cc-btn:hover { opacity: 0.85; }
     .cc-decline { background: transparent; color: var(--text-secondary); }
     .cc-accept { background: var(--text); color: var(--bg-soft); border-color: var(--text); }
-    @media (max-width: 640px) { .cc-inner { flex-direction: column; align-items: stretch; } .cc-actions { justify-content: stretch; } .cc-btn { flex: 1; } }
+    @media (max-width: 640px) { .cc-text { flex: none; } .cc-inner { flex-direction: column; align-items: stretch; } .cc-actions { justify-content: stretch; } .cc-btn { flex: 1; } }
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .lang-link:hover { color: var(--text); }
+    .more { margin-top: 44px; }
+    .more h2 { font-size: 1.15rem; font-weight: 800; margin: 0 0 12px; }
+    .more-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 560px) { .more-grid { grid-template-columns: 1fr; } }
+    .more-grid a { display: block; padding: 13px 16px; border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.94rem; line-height: 1.4; }
+    .more-grid a:hover { border-color: var(--text-muted); }
   </style>
 </head>
 <body>
@@ -233,6 +242,7 @@
       <a href="/tools/">Free Tools</a>
     </div>
     <div class="nav-right">
+      <a class="lang-link" href="/de/" hreflang="de" title="Deutsche Version">DE</a>
       <div class="theme-toggle" onclick="toggleTheme()" role="button" aria-label="Toggle theme">
         <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2"/></svg>
         <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2"/></svg>
@@ -323,16 +333,36 @@
       <h2>Want photo AI without the $99/year?</h2>
       <p>CalTracker does photo, barcode, and search — free with limited scans, or Pro from €4.99/month. Logs offline too.</p>
       <div class="cta-actions">
-        <a href="https://play.google.com/store/apps/details?id=com.trackerapp.caltracker" target="_blank" rel="noopener noreferrer" class="store-btn">
+        <a href="https://play.google.com/store/apps/details?id=com.trackerapp.caltracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dblog%26utm_campaign%3Dcal-ai-vs-myfitnesspal" target="_blank" rel="noopener noreferrer" class="store-btn">
           <svg viewBox="0 0 24 24"><path d="M4 3.5c0-.83.94-1.31 1.6-.82l13 9.5c.53.39.53 1.17 0 1.56l-13 9.5c-.66.49-1.6.01-1.6-.82V3.5z"/></svg>
           <span><small>Get it on</small><strong>Google Play</strong></span>
         </a>
-        <a href="https://apps.apple.com/us/app/caltracker-ai-calorie-counter/id6760666203" target="_blank" rel="noopener noreferrer" class="store-btn">
+        <a href="https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203" target="_blank" rel="noopener noreferrer" class="store-btn">
           <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
           <span><small>Download on</small><strong>App Store</strong></span>
         </a>
       </div>
     </div>
+    <!-- site:more -->
+    <div class="more">
+      <h2>More free calculators</h2>
+      <div class="more-grid">
+        <a href="/tools/calorie-calculator/">Calorie &amp; TDEE Calculator</a>
+        <a href="/tools/calorie-deficit-calculator/">Calorie Deficit Calculator</a>
+        <a href="/tools/weight-loss-date-calculator/">Weight Loss Date Calculator</a>
+        <a href="/tools/macro-calculator/">Macro Calculator</a>
+      </div>
+    </div>
+    <div class="more">
+      <h2>Keep reading</h2>
+      <div class="more-grid">
+        <a href="/blog/myfitnesspal-alternatives/">MyFitnessPal alternatives, compared</a>
+        <a href="/blog/how-to-count-calories-without-a-scale/">How to count calories without a scale</a>
+        <a href="/blog/calorie-tracker-without-subscription/">Calorie trackers without a subscription</a>
+        <a href="/blog/weigh-food-raw-or-cooked/">Should you weigh food raw or cooked?</a>
+      </div>
+    </div>
+    <!-- /site:more -->
   </main>
 
   <footer>
@@ -356,7 +386,7 @@
         <a href="/impressum.html">Impressum</a>
       </div>
     </div>
-    <div class="footer-bottom"><p>&copy; 2026 CalTracker. All rights reserved.</p></div>
+    <div class="footer-bottom"><p>&copy; 2027 CalTracker. All rights reserved.</p></div>
   </footer>
 
   <script>
@@ -392,14 +422,14 @@
     })();
   </script>
 
-  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie-Zustimmung" hidden>
+  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie consent" hidden>
     <div class="cc-inner">
       <p class="cc-text">
-        Wir nutzen Cookies für Statistik (Google Analytics) und Marketing (TikTok, Google Ads), um unsere Werbung zu verbessern. Details in der <a href="/privacy-policy.html">Datenschutzerklärung</a>.
+        We use cookies for statistics (Google Analytics) and marketing (TikTok, Google Ads) to improve our advertising. Details in the <a href="/privacy-policy.html">privacy policy</a>.
       </p>
       <div class="cc-actions">
-        <button type="button" class="cc-btn cc-decline" id="cc-decline">Ablehnen</button>
-        <button type="button" class="cc-btn cc-accept" id="cc-accept">Akzeptieren</button>
+        <button type="button" class="cc-btn cc-decline" id="cc-decline">Decline</button>
+        <button type="button" class="cc-btn cc-accept" id="cc-accept">Accept</button>
       </div>
     </div>
   </div>

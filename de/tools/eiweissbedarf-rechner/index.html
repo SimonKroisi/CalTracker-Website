@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<!-- Erzeugt von scripts/site/build.mjs. Nicht hier bearbeiten, sondern in scripts/site/, dann neu bauen. -->
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- Analytics & Marketing – TikTok mit Consent-Hold, GA4 erst nach Zustimmung (DSGVO) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+      ttq.holdConsent();
+      ttq.load('D99I9VBC77U7PB56OJI0');
+      ttq.page();
+    }(window, document, 'ttq');
+    function loadGoogleAnalytics() {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-7SY51HPJCG';
+      document.head.appendChild(ga);
+      gtag('js', new Date());
+      gtag('config', 'G-7SY51HPJCG');
+      gtag('config', 'AW-18100339835');
+      // Google Tag Manager (Container GTM-MSJ3876W), wie GA4 erst nach Zustimmung
+      window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+      var gtmScript = document.createElement('script');
+      gtmScript.async = true;
+      gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MSJ3876W';
+      document.head.appendChild(gtmScript);
+    }
+    function grantTrackingConsent() {
+      if (window.ttq) ttq.grantConsent();
+      loadGoogleAnalytics();
+    }
+    function revokeTrackingConsent() {
+      if (window.ttq) ttq.revokeConsent();
+    }
+  </script>
+
+  <title>Eiweißbedarf berechnen: Wie viel Eiweiß am Tag?</title>
+  <meta name="description" content="Eiweißbedarf-Rechner nach Körpergewicht und Ziel: Gramm pro Tag für Gesundheit, Muskelaufbau oder Abnehmen, aufgeteilt auf Mahlzeiten und Lebensmittel.">
+  <meta name="author" content="CalTracker">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="apple-itunes-app" content="app-id=6760666203">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+
+  <link rel="canonical" href="https://caltracker.eu/de/tools/eiweissbedarf-rechner/">
+  <link rel="alternate" hreflang="de" href="https://caltracker.eu/de/tools/eiweissbedarf-rechner/">
+  <link rel="alternate" hreflang="en" href="https://caltracker.eu/tools/protein-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://caltracker.eu/tools/protein-calculator/">
+
+  <meta property="og:title" content="Eiweißbedarf berechnen: Wie viel Eiweiß am Tag?">
+  <meta property="og:description" content="Eiweißbedarf-Rechner nach Körpergewicht und Ziel: Gramm pro Tag für Gesundheit, Muskelaufbau oder Abnehmen, aufgeteilt auf Mahlzeiten und Lebensmittel.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://caltracker.eu/de/tools/eiweissbedarf-rechner/">
+  <meta property="og:site_name" content="CalTracker">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:image" content="https://caltracker.eu/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CalTracker – Foto machen, Kalorien kennen. KI-Kalorienzähler und Makro-Tracker.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Eiweißbedarf berechnen: Wie viel Eiweiß am Tag?">
+  <meta name="twitter:description" content="Eiweißbedarf-Rechner nach Körpergewicht und Ziel: Gramm pro Tag für Gesundheit, Muskelaufbau oder Abnehmen, aufgeteilt auf Mahlzeiten und Lebensmittel.">
+  <meta name="twitter:image" content="https://caltracker.eu/img/og-card.png">
+
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/img/icon-180.png">
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Eiweißbedarf-Rechner",
+  "url": "https://caltracker.eu/de/tools/eiweissbedarf-rechner/",
+  "inLanguage": "de",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "description": "Eiweißbedarf-Rechner nach Körpergewicht und Ziel: Gramm pro Tag für Gesundheit, Muskelaufbau oder Abnehmen, aufgeteilt auf Mahlzeiten und Lebensmittel.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "CalTracker",
+    "url": "https://caltracker.eu/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://caltracker.eu/caltracker_icon.png"
+    }
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CalTracker",
+      "item": "https://caltracker.eu/de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Gratis-Rechner",
+      "item": "https://caltracker.eu/de/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Eiweißbedarf-Rechner",
+      "item": "https://caltracker.eu/de/tools/eiweissbedarf-rechner/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie viel Eiweiß brauche ich für den Muskelaufbau?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Etwa 1,6 bis 2,2 g pro Kilo Körpergewicht am Tag, zusammen mit Krafttraining. Bei 80 kg sind das 128 bis 176 g."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Zählt mein aktuelles Gewicht oder mein Zielgewicht?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bei normalem Gewicht das aktuelle. Mit viel Körperfett liefert das Zielgewicht einen realistischeren Wert."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann der Körper nur 30 g Eiweiß auf einmal aufnehmen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Auch größere Mengen werden verwertet, es dauert nur länger. 20 bis 40 g pro Mahlzeit sind eine praktische Richtschnur und keine Grenze."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Brauche ich Eiweißpulver?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Es ist bequem, wenn eine Mahlzeit zu wenig liefert. Mit normalem Essen klappt es genauso."
+      }
+    }
+  ]
+}
+  </script>
+
+  <style>    /* Inter, self-hosted (SIL OFL, see fonts/OFL.txt). Variable font, latin subset: covers German/English incl. umlauts and the euro sign. */
+    @font-face {
+      font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: swap;
+      src: url(/fonts/inter-latin-wght-normal.woff2) format('woff2');
+      unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #ffffff; --bg-soft: #f7f8fa; --bg-muted: #f0f1f3;
+      --text: #1a1a1a; --text-secondary: #6b7280; --text-muted: #9ca3af;
+      --border: #e5e7eb; --border-light: #f3f4f6;
+      --green: #4CAF50; --green-light: #81C784; --orange: #FF9800; --blue: #42A5F5;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.04); --shadow-md: 0 4px 16px rgba(0,0,0,0.06);
+      --radius-sm: 12px; --radius-md: 16px; --radius-lg: 24px;
+    }
+    [data-theme="dark"] {
+      --bg: #111111; --bg-soft: #1a1a1a; --bg-muted: #222222;
+      --text: #f5f5f5; --text-secondary: #a0a0a0; --text-muted: #666666;
+      --border: #2a2a2a; --border-light: #1f1f1f;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.2); --shadow-md: 0 4px 16px rgba(0,0,0,0.25);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
+
+    .navbar { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 24px; background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-light); box-shadow: var(--shadow-sm); }
+    [data-theme="dark"] .navbar { background: rgba(17,17,17,0.85); border-color: var(--border); }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 1.1rem; }
+    .nav-logo img { width: 32px; height: 32px; border-radius: 8px; }
+    .nav-links { display: flex; gap: 24px; }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
+    .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--text); }
+    .nav-right { display: flex; align-items: center; gap: 14px; }
+    .theme-toggle { cursor: pointer; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--bg-muted); }
+    .theme-toggle svg { width: 18px; height: 18px; fill: none; stroke: var(--text); }
+    .theme-toggle .moon { display: none; }
+    [data-theme="dark"] .theme-toggle .sun { display: none; }
+    [data-theme="dark"] .theme-toggle .moon { display: block; }
+    .nav-cta { background: var(--text); color: var(--bg); padding: 9px 18px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    @media (max-width: 640px) { .nav-links { display: none; } }
+
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 32px; }
+    .wrap h1 { font-size: clamp(1.7rem, 4.5vw, 2.4rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .lede { color: var(--text-secondary); font-size: 1.05rem; line-height: 1.65; margin-bottom: 32px; }
+
+    .calc { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px; box-shadow: var(--shadow-sm); }
+    .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    @media (max-width: 560px) { .calc-grid { grid-template-columns: 1fr; } }
+    .field label { display: block; font-size: 0.83rem; font-weight: 700; margin-bottom: 7px; color: var(--text); }
+    .field input[type="number"], .field select {
+      width: 100%; padding: 11px 13px; border: 1px solid var(--border); border-radius: var(--radius-sm);
+      background: var(--bg); color: var(--text); font-family: inherit; font-size: 1rem; font-weight: 500;
+    }
+    .field input:focus, .field select:focus { outline: 2px solid var(--green); outline-offset: 1px; border-color: transparent; }
+    .seg { display: flex; background: var(--bg-muted); border-radius: 999px; padding: 4px; gap: 4px; }
+    .seg button { flex: 1; border: none; background: transparent; color: var(--text-secondary); font-family: inherit; font-size: 0.9rem; font-weight: 600; padding: 8px 10px; border-radius: 999px; cursor: pointer; }
+    .seg button.active { background: var(--bg); color: var(--text); box-shadow: var(--shadow-sm); }
+    .dual { display: flex; gap: 10px; }
+    .dual .sub { flex: 1; }
+    .dual .sub span { display: block; font-size: 0.72rem; color: var(--text-muted); margin-top: 4px; }
+    .full { grid-column: 1 / -1; }
+    .hidden { display: none !important; }
+
+    .results { margin-top: 24px; display: none; }
+    .results.show { display: block; }
+    .res-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 560px) { .res-grid { grid-template-columns: 1fr; } }
+    .res-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 16px; text-align: center; }
+    .res-card .num { font-size: 1.55rem; font-weight: 900; letter-spacing: -0.02em; }
+    .res-card .lbl { font-size: 0.8rem; color: var(--text-secondary); margin-top: 3px; }
+    .res-card.hero { border-color: var(--green); box-shadow: 0 0 0 1px var(--green); }
+    .res-card.hero .num { color: var(--green); }
+    .macros { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 16px 18px; }
+    .macros h3 { font-size: 0.95rem; font-weight: 800; margin-bottom: 12px; }
+    .macro-row { display: flex; align-items: center; gap: 10px; margin-bottom: 9px; font-size: 0.9rem; }
+    .macro-row:last-child { margin-bottom: 0; }
+    .macro-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+    .macro-row .g { margin-left: auto; font-weight: 800; }
+    .res-note { font-size: 0.85rem; color: var(--text-secondary); margin-top: 14px; line-height: 1.55; }
+    .warn { color: var(--orange); font-weight: 600; }
+
+    .content { margin-top: 48px; }
+    .content h2 { font-size: 1.45rem; font-weight: 800; margin: 40px 0 14px; letter-spacing: -0.01em; }
+    .content h3 { font-size: 1.12rem; font-weight: 700; margin: 26px 0 10px; }
+    .content p, .content li { font-size: 1.01rem; line-height: 1.75; }
+    .content p { margin-bottom: 16px; }
+    .content ul, .content ol { margin: 0 0 16px 22px; }
+    .content li { margin-bottom: 6px; }
+    .content a { color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+    .table-wrap { overflow-x: auto; margin: 20px 0; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+    .content table { border-collapse: collapse; width: 100%; font-size: 0.92rem; min-width: 480px; }
+    .content th { background: var(--bg-soft); text-align: left; font-weight: 700; }
+    .content th, .content td { padding: 11px 14px; border-bottom: 1px solid var(--border); }
+    .content tr:last-child td { border-bottom: none; }
+    .formula { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 18px; font-size: 0.95rem; margin: 14px 0; line-height: 1.7; }
+    .disclaimer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--border); margin-top: 40px; padding-top: 16px; line-height: 1.6; }
+
+    .cta-box { background: linear-gradient(180deg, var(--bg-soft), var(--bg)); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 36px 28px; margin: 44px 0 8px; text-align: center; box-shadow: var(--shadow-md); }
+    .cta-box img { width: 60px; height: 60px; border-radius: 16px; margin-bottom: 14px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); }
+    .cta-box h2 { font-size: 1.35rem; font-weight: 800; margin: 0 0 8px; }
+    .cta-box p { color: var(--text-secondary); font-size: 0.98rem; margin: 0 auto 24px; max-width: 420px; }
+    .cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .store-btn { display: inline-flex; align-items: center; gap: 11px; background: var(--text); color: var(--bg); padding: 11px 20px 11px 16px; border-radius: 14px; text-decoration: none; box-shadow: 0 3px 10px rgba(0,0,0,0.14); transition: transform 0.18s ease, box-shadow 0.18s ease; }
+    .post a.store-btn { color: var(--bg); }
+    .store-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(0,0,0,0.2); }
+    .store-btn:active { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(0,0,0,0.16); }
+    .store-btn svg { width: 26px; height: 26px; flex-shrink: 0; fill: currentColor; }
+    .store-btn small { display: block; font-size: 0.62rem; font-weight: 500; opacity: 0.75; text-align: left; letter-spacing: 0.02em; }
+    .store-btn strong { display: block; font-size: 0.98rem; font-weight: 700; line-height: 1.15; text-align: left; }
+
+    footer { border-top: 1px solid var(--border); margin-top: 56px; padding: 40px 24px 24px; }
+    .footer-content { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; }
+    .footer-logo { display: flex; align-items: center; gap: 10px; font-weight: 800; margin-bottom: 10px; }
+    .footer-logo img { width: 28px; height: 28px; border-radius: 7px; }
+    .footer-brand p { color: var(--text-secondary); font-size: 0.9rem; max-width: 280px; }
+    .footer-links h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 12px; }
+    .footer-links a { display: block; color: var(--text-secondary); text-decoration: none; font-size: 0.92rem; margin-bottom: 8px; }
+    .footer-links a:hover { color: var(--text); }
+    .footer-bottom { max-width: 1000px; margin: 28px auto 0; padding-top: 18px; border-top: 1px solid var(--border-light); color: var(--text-muted); font-size: 0.85rem; }
+
+    .cc-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999; background: var(--bg-soft); border-top: 1px solid var(--border);
+      box-shadow: 0 -8px 30px rgba(0,0,0,0.12); padding: 16px 20px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+    .cc-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
+    .cc-text { font-size: 0.85rem; line-height: 1.5; margin: 0; flex: 1 1 320px; color: var(--text-secondary); }
+    .cc-text a { color: var(--text); text-decoration: underline; }
+    .cc-actions { display: flex; gap: 10px; flex-shrink: 0; }
+    .cc-btn { font-family: inherit; font-size: 0.85rem; font-weight: 600; padding: 10px 20px; border-radius: 10px; cursor: pointer; border: 1px solid var(--border); transition: opacity 0.2s; }
+    .cc-btn:hover { opacity: 0.85; }
+    .cc-decline { background: transparent; color: var(--text-secondary); }
+    .cc-accept { background: var(--text); color: var(--bg-soft); border-color: var(--text); }
+    @media (max-width: 640px) { .cc-text { flex: none; } .cc-inner { flex-direction: column; align-items: stretch; } .cc-actions { justify-content: stretch; } .cc-btn { flex: 1; } }
+
+    /* Ergänzungen für die Seiten aus scripts/site */
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .nav-right .lang-link { margin-left: 8px; }
+    @media (max-width: 400px) { .nav-right { gap: 10px; } .nav-cta { padding: 9px 14px; font-size: 0.85rem; } }
+    .lang-link:hover { color: var(--text); }
+    .crumbs { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 18px; }
+    .crumbs a { color: var(--text-secondary); text-decoration: none; font-weight: 500; }
+    .crumbs a:hover { color: var(--text); }
+    .more { margin-top: 44px; }
+    .more h2 { font-size: 1.15rem; font-weight: 800; margin: 0 0 12px; }
+    .more-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 560px) { .more-grid { grid-template-columns: 1fr; } }
+    .more-grid a { display: block; padding: 13px 16px; border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.94rem; line-height: 1.4; }
+    .more-grid a:hover { border-color: var(--text-muted); }
+    .sources { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
+    .sources li { font-size: 0.88rem !important; }
+    #results table { border-collapse: collapse; width: 100%; font-size: 0.92rem; background: var(--bg); }
+    #results th, #results td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+    #results tr:last-child td { border-bottom: none; }
+    #results th { font-weight: 700; font-size: 0.82rem; color: var(--text-secondary); }
+    #results tr.on td { font-weight: 800; }
+    .panel { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 14px; }
+    .panel h3 { font-size: 0.95rem; font-weight: 800; margin-bottom: 10px; }
+    .panel svg { display: block; width: 100%; height: auto; }
+    .hint { font-size: 0.8rem; color: var(--text-secondary); margin-top: 6px; line-height: 1.45; }
+    .stack { display: flex; height: 14px; border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+    .drinks { display: grid; gap: 8px; }
+    .drink { display: grid; grid-template-columns: 1fr 104px 38px; gap: 8px; }
+    .drink select, .drink input { width: 100%; padding: 10px 11px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: inherit; font-size: 0.95rem; }
+    .drink button, .add-btn { border: 1px solid var(--border); background: var(--bg); color: var(--text); border-radius: var(--radius-sm); font-family: inherit; font-weight: 600; font-size: 0.92rem; cursor: pointer; }
+    .add-btn { padding: 10px 14px; margin-top: 8px; }
+    .field input[type="time"], .field input[type="date"] { width: 100%; padding: 10px 13px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: inherit; font-size: 1rem; }
+    [data-theme="dark"] input, [data-theme="dark"] select { color-scheme: dark; }
+</style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="/de/" class="nav-logo"><img src="/img/icon-96.webp" alt="CalTracker" width="36" height="36"><span>CalTracker</span></a>
+    <div class="nav-links">
+      <a href="/de/#features">Funktionen</a>
+      <a href="/de/blog/">Blog</a>
+      <a href="/de/tools/" aria-current="page">Gratis-Rechner</a>
+    </div>
+    <div class="nav-right">
+      <a class="lang-link" href="/tools/protein-calculator/" hreflang="en" title="English version">EN</a>
+      <div class="theme-toggle" onclick="toggleTheme()" role="button" aria-label="Hell oder dunkel">
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2"/></svg>
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <a href="/de/#download" class="nav-cta">App holen</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <p class="crumbs"><a href="/de/tools/">Gratis-Rechner</a> / Eiweißbedarf-Rechner</p>
+    <h1>Eiweißbedarf-Rechner</h1>
+    <p class="lede">Gib Gewicht und Ziel ein und sieh, wie viel Eiweiß du pro Tag und pro Mahlzeit brauchst und wie das auf dem Teller aussieht.</p>
+
+    <div class="calc" id="calc">
+      <div class="calc-grid">
+        <div class="field"><label for="weight">Gewicht <span data-wu>(kg)</span></label><input type="number" id="weight" min="0" step="0.1" placeholder="z. B. 78" value="" inputmode="decimal"></div>
+        <div class="field full"><label for="goal">Ziel</label><select id="goal"><option value="0.8-0.8">Gesund bleiben, wenig Sport</option><option value="1.2-1.6" selected>Regelmäßig Sport, fit bleiben</option><option value="1.6-2.2">Muskeln aufbauen</option><option value="1.6-2.4">Abnehmen und Muskeln behalten</option><option value="1.0-1.2">Gesund älter werden (ab 65)</option></select></div>
+        <div class="field"><label>Mahlzeiten pro Tag</label><div class="seg" id="meals"><button type="button" data-v="2" aria-pressed="false">2</button><button type="button" data-v="3" class="active" aria-pressed="true">3</button><button type="button" data-v="4" aria-pressed="false">4</button><button type="button" data-v="5" aria-pressed="false">5</button></div></div>
+      </div>
+      <div class="results" id="results" aria-live="polite"></div>
+    </div>
+
+    <section class="content">
+      <h2>Wie viel Eiweiß brauchst du am Tag?</h2>
+      <p>Die Deutsche Gesellschaft für Ernährung empfiehlt Erwachsenen 0,8 g pro Kilo Körpergewicht und ab 65 Jahren 1,0 g. Damit ist versorgt, wer gesund ist und wenig trainiert. Für den Aufbau und Erhalt von Muskeln sprechen Studien für mehr.</p>
+      <div class="table-wrap"><table>
+        <tr><th>Ziel</th><th>Pro kg Körpergewicht</th><th>Warum</th></tr>
+        <tr><td>Gesund bleiben</td><td>0,8 g</td><td>Deckt den Grundbedarf</td></tr>
+        <tr><td>Regelmäßig Sport</td><td>1,2–1,6 g</td><td>Reparatur und Anpassung</td></tr>
+        <tr><td>Muskelaufbau</td><td>1,6–2,2 g</td><td>Ab etwa 1,6 g bringt mehr im Schnitt kaum noch etwas</td></tr>
+        <tr><td>Abnehmen</td><td>1,6–2,4 g</td><td>Macht satt und schützt die Muskeln</td></tr>
+        <tr><td>Ab 65 Jahren</td><td>1,0–1,2 g</td><td>Bremst den Muskelabbau im Alter</td></tr>
+      </table></div>
+      <h2>Eiweißbedarf nach Körpergewicht</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Gewicht</th><th>Gesund bleiben</th><th>Sport</th><th>Muskelaufbau</th></tr>
+        <tr><td>50 kg</td><td>40 g</td><td>60–80 g</td><td>80–110 g</td></tr>
+        <tr><td>60 kg</td><td>48 g</td><td>72–96 g</td><td>96–132 g</td></tr>
+        <tr><td>70 kg</td><td>56 g</td><td>84–112 g</td><td>112–154 g</td></tr>
+        <tr><td>80 kg</td><td>64 g</td><td>96–128 g</td><td>128–176 g</td></tr>
+        <tr><td>90 kg</td><td>72 g</td><td>108–144 g</td><td>144–198 g</td></tr>
+        <tr><td>100 kg</td><td>80 g</td><td>120–160 g</td><td>160–220 g</td></tr>
+      </table></div>
+      <h2>Bringt mehr Eiweiß mehr Muskeln?</h2>
+      <p>Nur bis zu einem Punkt. Eine Auswertung von 49 Studien mit 1.863 Personen aus dem Jahr 2018 zeigt: Zusätzliches Eiweiß hilft beim Krafttraining, aber für die Muskelmasse war im Schnitt bei etwa 1,6 g pro Kilo Schluss. Der Bereich bis 2,2 g ist ein Puffer, weil manche mehr brauchen als der Durchschnitt.</p>
+      <h2>So verteilst du es über den Tag</h2>
+      <p>Am wichtigsten ist die Summe. Drei bis fünf Mahlzeiten mit je 20 bis 40 g sind ein praktischer Weg dorthin. Meistens hakt es beim Frühstück: Kaffee und eine Marmeladesemmel liefern rund 6 g, und das Abendessen muss alles nachholen. Mit Topfen (Quark), Skyr oder Eiern am Morgen löst sich das.</p>
+      <h2>Ist viel Eiweiß schädlich?</h2>
+      <p>Für gesunde Menschen gelten die Mengen auf dieser Seite als unbedenklich. Bei einer Nierenerkrankung zählt der Wert deiner Ärztin oder deines Arztes und nicht der eines Rechners.</p>
+      <p>Wie Eiweiß zu Kohlenhydraten und Fett passt, zeigt dir der <a href="/de/tools/makro-rechner/">Makro-Rechner</a>.</p>
+
+      <h2 id="faq">Häufige Fragen</h2>
+      <h3>Wie viel Eiweiß brauche ich für den Muskelaufbau?</h3>
+      <p>Etwa 1,6 bis 2,2 g pro Kilo Körpergewicht am Tag, zusammen mit Krafttraining. Bei 80 kg sind das 128 bis 176 g.</p>
+      <h3>Zählt mein aktuelles Gewicht oder mein Zielgewicht?</h3>
+      <p>Bei normalem Gewicht das aktuelle. Mit viel Körperfett liefert das Zielgewicht einen realistischeren Wert.</p>
+      <h3>Kann der Körper nur 30 g Eiweiß auf einmal aufnehmen?</h3>
+      <p>Nein. Auch größere Mengen werden verwertet, es dauert nur länger. 20 bis 40 g pro Mahlzeit sind eine praktische Richtschnur und keine Grenze.</p>
+      <h3>Brauche ich Eiweißpulver?</h3>
+      <p>Nein. Es ist bequem, wenn eine Mahlzeit zu wenig liefert. Mit normalem Essen klappt es genauso.</p>
+
+      <h2>Quellen</h2>
+      <ul class="sources">
+        <li><a href="https://www.dge.de/wissenschaft/referenzwerte/protein/" target="_blank" rel="noopener">DGE: Referenzwerte für Protein</a></li>
+        <li><a href="https://doi.org/10.1136/bjsports-2017-097608" target="_blank" rel="noopener">Morton RW et al. (2018): Protein supplementation and resistance training, meta-analysis. Br J Sports Med</a></li>
+        <li><a href="https://doi.org/10.1186/s12970-017-0177-8" target="_blank" rel="noopener">Jäger R et al. (2017): ISSN position stand on protein and exercise. J Int Soc Sports Nutr</a></li>
+        <li><a href="https://doi.org/10.1016/j.clnu.2014.04.007" target="_blank" rel="noopener">Deutz NEP et al. (2014): Protein intake and exercise in older adults, ESPEN expert group. Clin Nutr</a></li>
+      </ul>
+      <p class="disclaimer">Dieser Rechner liefert allgemeine Schätzwerte für gesunde Erwachsene und ersetzt keine medizinische Beratung. Sprich vor einer Ernährungsumstellung mit einer Ärztin, einem Arzt oder einer Ernährungsfachkraft, wenn du schwanger bist oder stillst, unter 18 bist, eine Erkrankung hast oder eine Essstörung hattest.</p>
+    </section>
+
+    <div class="cta-box">
+      <img src="/img/icon-192.png" alt="App-Icon von CalTracker" width="60" height="60" loading="lazy">
+      <h2>Sieh, wie dein Eiweiß zusammenkommt</h2>
+      <p>CalTracker zählt das Eiweiß bei jeder Mahlzeit mit und zeigt, was heute noch fehlt. Gratis für iPhone und Android.</p>
+      <div class="cta-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.trackerapp.caltracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dtool%26utm_campaign%3Deiweissbedarf-rechner" target="_blank" rel="noopener noreferrer" class="store-btn">
+          <svg viewBox="0 0 24 24"><path d="M4 3.5c0-.83.94-1.31 1.6-.82l13 9.5c.53.39.53 1.17 0 1.56l-13 9.5c-.66.49-1.6.01-1.6-.82V3.5z"/></svg>
+          <span><small>Jetzt bei</small><strong>Google Play</strong></span>
+        </a>
+        <a href="https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203" target="_blank" rel="noopener noreferrer" class="store-btn">
+          <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          <span><small>Laden im</small><strong>App Store</strong></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="more">
+      <h2>Weitere Gratis-Rechner</h2>
+      <div class="more-grid">
+        <a href="/de/tools/kalorienrechner/">Kalorienrechner</a>
+        <a href="/de/tools/kaloriendefizit-rechner/">Kaloriendefizit-Rechner</a>
+        <a href="/de/tools/abnehm-rechner/">Abnehm-Rechner mit Zieldatum</a>
+        <a href="/de/tools/makro-rechner/">Makro-Rechner</a>
+        <a href="/de/tools/schritte-kalorien-rechner/">Schritte-Kalorien-Rechner</a>
+        <a href="/de/tools/koffein-rechner/">Koffein-Rechner</a>
+        <a href="/de/tools/intervallfasten-rechner/">Intervallfasten-Rechner</a>
+        <a href="/de/tools/roh-gekocht-rechner/">Roh-gekocht-Rechner</a>
+      </div>
+    </div>
+    <div class="more">
+      <h2>Weiterlesen</h2>
+      <div class="more-grid">
+        <a href="/de/blog/kalorien-oesterreichisches-essen/">Kalorien in österreichischem Essen</a>
+        <a href="/de/blog/kalorienzaehler-mit-foto-ki/">Kalorien zählen per Foto: Was die KI kann</a>
+        <a href="/de/blog/kalorienzaehler-app-kostenlos-ohne-abo/">Kalorienzähler-App kostenlos und ohne Abo</a>
+        <a href="/de/blog/yazio-alternative/">YAZIO-Alternativen im Vergleich</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo"><img src="/img/icon-96.webp" alt="CalTracker" width="32" height="32"><span>CalTracker</span></div>
+        <p>Kalorien und Nährwerte mit KI tracken. Für Gewohnheiten, die bleiben.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Produkt</h4>
+        <a href="/de/#features">Funktionen</a>
+        <a href="/de/blog/">Blog</a>
+        <a href="/de/tools/">Gratis-Rechner</a>
+      </div>
+      <div class="footer-links">
+        <h4>Beliebte Rechner</h4>
+        <a href="/de/tools/kalorienrechner/">Kalorienrechner</a>
+        <a href="/de/tools/kaloriendefizit-rechner/">Kaloriendefizit-Rechner</a>
+        <a href="/de/tools/abnehm-rechner/">Abnehm-Rechner mit Zieldatum</a>
+        <a href="/de/tools/makro-rechner/">Makro-Rechner</a>
+        <a href="/de/tools/eiweissbedarf-rechner/">Eiweißbedarf-Rechner</a>
+      </div>
+      <div class="footer-links">
+        <h4>Rechtliches</h4>
+        <a href="/privacy-policy.html">Datenschutz (Englisch)</a>
+        <a href="/terms-of-service.html">Nutzungsbedingungen (Englisch)</a>
+        <a href="/delete-account.html">Konto löschen</a>
+        <a href="/data-deletion.html">Datenlöschung</a>
+        <a href="/impressum.html">Impressum</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2027 CalTracker. Alle Rechte vorbehalten.</p></div>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      if (html.getAttribute('data-theme') === 'dark') { html.removeAttribute('data-theme'); localStorage.setItem('theme', 'light'); }
+      else { html.setAttribute('data-theme', 'dark'); localStorage.setItem('theme', 'dark'); }
+    }
+    if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+
+
+  (function () {
+  var h = (function core(LANG, TOOL) {
+  const $ = (id) => document.getElementById(id);
+  const h = { $, state: { units: 'metric' }, LB: 0.45359237 };
+  let run = () => {};
+  h.num = (id) => { const el = $(id); if (!el) return null; const v = parseFloat(el.value); return isFinite(v) ? v : null; };
+  h.fmt = (n, d) => n.toLocaleString(LANG === 'de' ? 'de-DE' : 'en-US', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 });
+  h.pc = (v) => h.fmt(v) + (LANG === 'de' ? ' %' : '%');
+  h.imp = () => h.state.units === 'imperial';
+  h.kg = (id) => { const v = h.num(id || 'weight'); return v === null ? null : h.imp() ? v * h.LB : v; };
+  h.cm = () => { if (!h.imp()) return h.num('height'); const ft = h.num('h-ft'); return ft === null ? null : (ft * 12 + (h.num('h-in') || 0)) * 2.54; };
+  h.w = (kg, d) => h.imp() ? h.fmt(kg / h.LB, d === undefined ? 1 : d) + ' lb' : h.fmt(kg, d === undefined ? 1 : d) + ' kg';
+  h.bmr = (kg, cm, age, sex) => 10 * kg + 6.25 * cm - 5 * age + (sex === 'm' ? 5 : -161);
+  h.person = () => {
+    const kg = h.kg(), cm = h.cm(), age = h.num('age');
+    if (kg === null || cm === null || age === null || kg < 30 || kg > 300 || cm < 120 || cm > 230 || age < 15 || age > 100) return null;
+    const act = parseFloat($('activity').value), sex = h.state.sex;
+    return { kg, cm, age, sex, act, bmr: h.bmr(kg, cm, age, sex), tdee: h.bmr(kg, cm, age, sex) * act, floor: sex === 'm' ? 1500 : 1200 };
+  };
+  h.mins = (v) => { const p = v.split(':'); return p[0] * 60 + +p[1]; };
+  const ampm = LANG === 'en' && /^en-(US|CA|AU|PH|IN)/i.test(navigator.language || '');
+  h.clock = (m) => {
+    m = ((Math.round(m) % 1440) + 1440) % 1440; const H = Math.floor(m / 60), M = String(m % 60).padStart(2, '0');
+    return ampm ? (H % 12 || 12) + ':' + M + (H < 12 ? ' AM' : ' PM') : String(H).padStart(2, '0') + ':' + M;
+  };
+  h.cards = (items) => '<div class="res-grid">' + items.map((i) => '<div class="res-card' + (i[2] ? ' hero' : '') + '"><div class="num">' + i[0] + '</div><div class="lbl">' + i[1] + '</div></div>').join('') + '</div>';
+  h.table = (head, rows, on) => '<div class="table-wrap"><table><tr>' + head.map((x) => '<th>' + x + '</th>').join('') + '</tr>' + rows.map((r, i) => '<tr' + (i === on ? ' class="on"' : '') + '>' + r.map((x) => '<td>' + x + '</td>').join('') + '</tr>').join('') + '</table></div>';
+  h.note = (t, warn) => '<p class="res-note">' + (warn ? '<span class="warn">' + t + '</span>' : t) + '</p>';
+  h.show = (html) => {
+    const r = $('results'); r.innerHTML = html || ''; r.classList.toggle('show', !!html);
+    if (html && !window.__toolUsed && typeof gtag === 'function') { window.__toolUsed = true; gtag('event', 'tool_used', { tool_name: TOOL, tool_language: LANG }); }
+  };
+  h.curve = (pts, o) => { // pts: [x, y]; o: {x0,x1,y1,line,mark,labels:[[x,text]],fy}
+    const W = window.innerWidth < 600 ? 340 : 640, H = 210, // schmal: Schrift bleibt lesbar
+       L = 46, B = 28, T = 12, R = 10;
+    const X = (x) => L + (x - o.x0) / (o.x1 - o.x0) * (W - L - R), Y = (y) => T + (1 - (y - (o.y0 || 0)) / (o.y1 - (o.y0 || 0))) * (H - T - B);
+    let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + (o.label || '') + '" font-family="Inter, system-ui, sans-serif" font-size="12">';
+    for (let i = 0; i <= 3; i++) { const v = (o.y0 || 0) + (o.y1 - (o.y0 || 0)) * i / 3; s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(v) + '" y2="' + Y(v) + '" stroke="var(--border)"/><text x="' + (L - 8) + '" y="' + (Y(v) + 4) + '" text-anchor="end" fill="var(--text-secondary)">' + o.fy(v) + '</text>'; }
+    if (o.line !== undefined) s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(o.line) + '" y2="' + Y(o.line) + '" stroke="var(--green)" stroke-width="1.5" stroke-dasharray="5 5"/>';
+    if (o.mark !== undefined) s += '<line x1="' + X(o.mark) + '" x2="' + X(o.mark) + '" y1="' + T + '" y2="' + (H - B) + '" stroke="var(--text-secondary)" stroke-dasharray="3 4"/>';
+    if (o.ghost) s += '<polyline fill="none" stroke="var(--text-muted)" stroke-width="1.8" stroke-dasharray="4 5" points="' + o.ghost.map((p) => X(p[0]).toFixed(1) + ',' + Y(p[1]).toFixed(1)).join(' ') + '"/>';
+    s += '<polyline fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linejoin="round" points="' + pts.map((p) => X(p[0]).toFixed(1) + ',' + Y(p[1]).toFixed(1)).join(' ') + '"/>';
+    o.labels.forEach((l, i) => { s += '<text x="' + X(l[0]) + '" y="' + (H - 8) + '" text-anchor="' + (i === 0 ? 'start' : i === o.labels.length - 1 ? 'end' : 'middle') + '" fill="var(--text-secondary)">' + l[1] + '</text>'; });
+    return s + '</svg>';
+  };
+  h.start = (fn, after) => {
+    run = fn;
+    document.querySelectorAll('#calc .seg').forEach((seg) => {
+      const on = seg.querySelector('.active'); if (on) h.state[seg.id] = on.dataset.v;
+      seg.addEventListener('click', (e) => {
+        const b = e.target.closest('button'); if (!b || b.dataset.v === h.state[seg.id]) return;
+        seg.querySelectorAll('button').forEach((x) => { x.classList.toggle('active', x === b); x.setAttribute('aria-pressed', x === b); });
+        h.state[seg.id] = b.dataset.v;
+        if (seg.id === 'units') h.applyUnits(true);
+        if (after) after(seg.id);
+        run();
+      });
+    });
+    $('calc').addEventListener('input', () => run());
+    $('calc').addEventListener('change', () => run());
+    // US-Besucher starten mit Pfund und Fuß.
+    if ($('units') && /^en-US/i.test(navigator.language || '')) $('units').querySelector('[data-v="imperial"]').click();
+    if (after) after();
+    run();
+  };
+  h.applyUnits = (convert) => {
+    const imp = h.imp();
+    document.querySelectorAll('#calc [data-wu]').forEach((s) => {
+      s.textContent = imp ? '(lb)' : '(kg)';
+      const input = s.closest('.field').querySelector('input');
+      if (!input.dataset.ph) input.dataset.ph = input.placeholder.match(/[\d.]+$/)[0];
+      const ph = parseFloat(input.dataset.ph); input.placeholder = 'e.g. ' + (imp ? Math.round(ph / h.LB) : ph);
+      const v = parseFloat(input.value);
+      if (convert && isFinite(v)) input.value = Math.round((imp ? v / h.LB : v * h.LB) * 10) / 10;
+    });
+    if ($('h-metric')) {
+      if (convert) {
+        const cm = h.num('height'), ft = h.num('h-ft');
+        if (imp && cm !== null) { const t = Math.round(cm / 2.54); $('h-ft').value = Math.floor(t / 12); $('h-in').value = t % 12; }
+        if (!imp && ft !== null) $('height').value = Math.round((ft * 12 + (h.num('h-in') || 0)) * 2.54);
+      }
+      $('h-metric').classList.toggle('hidden', imp);
+      if ($('h-imperial')) $('h-imperial').classList.toggle('hidden', !imp);
+    }
+  };
+  return h;
+})('de', 'protein');
+  ({ client(h, T) {
+    h.start(() => {
+      const kg = h.kg(); if (kg === null || kg < 30 || kg > 300) return h.show('');
+      const r = h.$('goal').value.split('-').map(Number), a = r[0] * kg, b = r[1] * kg, n = parseInt(h.state.meals, 10), mid = (a + b) / 2;
+      const rng = (x, y, u) => (h.fmt(x) === h.fmt(y) ? h.fmt(x) : h.fmt(x) + '–' + h.fmt(y)) + (u || ' g');
+      let s = h.cards([[rng(a, b), T.day, 1], [rng(a / n, b / n), T.meal.replace('{n}', n)], [h.fmt(mid * 4) + ' kcal', T.kcal]]);
+      s += h.table([T.food, T.amount.replace('{g}', h.fmt(mid / n))], T.foods.map((x) => [x[0], x[2] ? h.fmt(Math.max(1, mid / n / x[1])) + ' ' + x[2] : h.fmt(Math.round(mid / n / x[1] / 10) * 10) + ' g']));
+      s += h.note(T.note);
+      if (kg / 1 > 100) s += h.note(T.heavy);
+      h.show(s);
+    });
+  } }).client(h, {"day":"Eiweiß pro Tag","meal":"Pro Mahlzeit (bei {n})","kcal":"Kalorien aus Eiweiß","food":"Eine Mahlzeit, zum Beispiel","amount":"Menge für {g} g Eiweiß","foods":[["Hühnerbrust, gegart",0.307,""],["Lachs, gegart",0.236,""],["Eier, gekocht",7,"Eier"],["Magertopfen / Magerquark",0.119,""],["Tofu",0.155,""],["Linsen, gekocht",0.091,""]],"note":"Nimm an ruhigen Tagen eher den unteren Wert und den oberen, wenn du hart trainierst oder im Defizit isst.","heavy":"Bei hohem Körperfett ist dein Zielgewicht die bessere Grundlage, weil Fettgewebe kaum Eiweiß braucht."});
+  })();
+
+    // Download / Conversion Tracking (TikTok Pixel + GA4)
+    (function () {
+      var storeLinks = document.querySelectorAll('a[href*="play.google.com"], a[href*="apps.apple.com"]');
+      storeLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          var isIOS = link.href.indexOf('apps.apple.com') !== -1;
+          var platform = isIOS ? 'ios_app_store' : 'android_google_play';
+          if (window.ttq) {
+            ttq.track('ClickButton', {
+              contents: [{ content_id: 'caltracker_app', content_name: 'CalTracker App Download' }],
+              content_type: 'product',
+              description: platform
+            });
+          }
+          if (typeof gtag === 'function') {
+            gtag('event', 'download_click', { app_platform: platform, link_url: link.href });
+            // Google Ads Conversion-Label aus Google Ads > Conversions eintragen; leer = keine Conversion
+            var awLabel = 'B8t2COyun6McEPuI9bZD';
+            if (awLabel) gtag('event', 'conversion', { send_to: 'AW-18100339835/' + awLabel });
+          }
+        });
+      });
+    })();
+  </script>
+
+  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie-Zustimmung" hidden>
+    <div class="cc-inner">
+      <p class="cc-text">
+        Wir nutzen Cookies für Statistik (Google Analytics) und Marketing (TikTok, Google Ads), um unsere Werbung zu verbessern. Details in der <a href="/privacy-policy.html">Datenschutzerklärung</a>.
+      </p>
+      <div class="cc-actions">
+        <button type="button" class="cc-btn cc-decline" id="cc-decline">Ablehnen</button>
+        <button type="button" class="cc-btn cc-accept" id="cc-accept">Akzeptieren</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var KEY = 'cc_consent';
+      var banner = document.getElementById('cc-banner');
+      var choice = null;
+      try { choice = localStorage.getItem(KEY); } catch (e) {}
+      if (choice === 'granted') { grantTrackingConsent(); }
+      else if (choice === 'denied') { revokeTrackingConsent(); }
+      else { banner.hidden = false; }
+      document.getElementById('cc-accept').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'granted'); } catch (e) {}
+        banner.hidden = true; grantTrackingConsent();
+      });
+      document.getElementById('cc-decline').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'denied'); } catch (e) {}
+        banner.hidden = true; revokeTrackingConsent();
+      });
+    })();
+  </script>
+
+</body>
+</html>

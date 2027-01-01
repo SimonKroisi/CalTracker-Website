@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<!-- Erzeugt von scripts/site/build.mjs. Nicht hier bearbeiten, sondern in scripts/site/, dann neu bauen. -->
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- Analytics & Marketing – TikTok mit Consent-Hold, GA4 erst nach Zustimmung (DSGVO) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+      ttq.holdConsent();
+      ttq.load('D99I9VBC77U7PB56OJI0');
+      ttq.page();
+    }(window, document, 'ttq');
+    function loadGoogleAnalytics() {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-7SY51HPJCG';
+      document.head.appendChild(ga);
+      gtag('js', new Date());
+      gtag('config', 'G-7SY51HPJCG');
+      gtag('config', 'AW-18100339835');
+      // Google Tag Manager (Container GTM-MSJ3876W), wie GA4 erst nach Zustimmung
+      window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+      var gtmScript = document.createElement('script');
+      gtmScript.async = true;
+      gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MSJ3876W';
+      document.head.appendChild(gtmScript);
+    }
+    function grantTrackingConsent() {
+      if (window.ttq) ttq.grantConsent();
+      loadGoogleAnalytics();
+    }
+    function revokeTrackingConsent() {
+      if (window.ttq) ttq.revokeConsent();
+    }
+  </script>
+
+  <title>Kostenlose Rechner für Kalorien, Makros und mehr</title>
+  <meta name="description" content="Neun kostenlose Rechner: Kalorienbedarf, Kaloriendefizit, Zieldatum, Makros, Eiweiß, Schritte, Koffein, Intervallfasten und roh zu gekocht. Ohne Anmeldung.">
+  <meta name="author" content="CalTracker">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="apple-itunes-app" content="app-id=6760666203">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+
+  <link rel="canonical" href="https://caltracker.eu/de/tools/">
+  <link rel="alternate" hreflang="de" href="https://caltracker.eu/de/tools/">
+  <link rel="alternate" hreflang="en" href="https://caltracker.eu/tools/">
+  <link rel="alternate" hreflang="x-default" href="https://caltracker.eu/tools/">
+
+  <meta property="og:title" content="Kostenlose Rechner für Kalorien, Makros und mehr">
+  <meta property="og:description" content="Neun kostenlose Rechner: Kalorienbedarf, Kaloriendefizit, Zieldatum, Makros, Eiweiß, Schritte, Koffein, Intervallfasten und roh zu gekocht. Ohne Anmeldung.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://caltracker.eu/de/tools/">
+  <meta property="og:site_name" content="CalTracker">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:image" content="https://caltracker.eu/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CalTracker – Foto machen, Kalorien kennen. KI-Kalorienzähler und Makro-Tracker.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kostenlose Rechner für Kalorien, Makros und mehr">
+  <meta name="twitter:description" content="Neun kostenlose Rechner: Kalorienbedarf, Kaloriendefizit, Zieldatum, Makros, Eiweiß, Schritte, Koffein, Intervallfasten und roh zu gekocht. Ohne Anmeldung.">
+  <meta name="twitter:image" content="https://caltracker.eu/img/og-card.png">
+
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/img/icon-180.png">
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Gratis-Rechner",
+  "url": "https://caltracker.eu/de/tools/",
+  "inLanguage": "de",
+  "description": "Neun kostenlose Rechner: Kalorienbedarf, Kaloriendefizit, Zieldatum, Makros, Eiweiß, Schritte, Koffein, Intervallfasten und roh zu gekocht. Ohne Anmeldung.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "CalTracker",
+    "url": "https://caltracker.eu/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://caltracker.eu/caltracker_icon.png"
+    }
+  }
+}
+  </script>
+
+  <style>
+    /* Inter, self-hosted (SIL OFL, see fonts/OFL.txt). Variable font, latin subset: covers German/English incl. umlauts and the euro sign. */
+    @font-face {
+      font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: swap;
+      src: url(/fonts/inter-latin-wght-normal.woff2) format('woff2');
+      unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #ffffff; --bg-soft: #f7f8fa; --bg-muted: #f0f1f3;
+      --text: #1a1a1a; --text-secondary: #6b7280; --text-muted: #9ca3af;
+      --border: #e5e7eb; --border-light: #f3f4f6;
+      --green: #4CAF50;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.04); --shadow-md: 0 4px 16px rgba(0,0,0,0.06);
+      --radius-sm: 12px; --radius-md: 16px; --radius-lg: 24px;
+    }
+    [data-theme="dark"] {
+      --bg: #111111; --bg-soft: #1a1a1a; --bg-muted: #222222;
+      --text: #f5f5f5; --text-secondary: #a0a0a0; --text-muted: #666666;
+      --border: #2a2a2a; --border-light: #1f1f1f;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.2); --shadow-md: 0 4px 16px rgba(0,0,0,0.25);
+    }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
+
+    .navbar { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 24px; background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-light); box-shadow: var(--shadow-sm); }
+    [data-theme="dark"] .navbar { background: rgba(17,17,17,0.85); border-color: var(--border); }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 1.1rem; }
+    .nav-logo img { width: 32px; height: 32px; border-radius: 8px; }
+    .nav-links { display: flex; gap: 24px; }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
+    .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--text); }
+    .nav-right { display: flex; align-items: center; gap: 14px; }
+    .theme-toggle { cursor: pointer; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--bg-muted); }
+    .theme-toggle svg { width: 18px; height: 18px; fill: none; stroke: var(--text); }
+    .theme-toggle .moon { display: none; }
+    [data-theme="dark"] .theme-toggle .sun { display: none; }
+    [data-theme="dark"] .theme-toggle .moon { display: block; }
+    .nav-cta { background: var(--text); color: var(--bg); padding: 9px 18px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    @media (max-width: 640px) { .nav-links { display: none; } }
+
+    .wrap { max-width: 860px; margin: 0 auto; padding: 56px 20px 40px; }
+    .page-head h1 { font-size: clamp(1.8rem, 4.5vw, 2.6rem); font-weight: 900; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .page-head p { color: var(--text-secondary); font-size: 1.05rem; line-height: 1.6; max-width: 620px; margin-bottom: 40px; }
+
+    .tool-card { display: block; border: 1px solid var(--border); border-radius: var(--radius-md); padding: 24px 26px; margin-bottom: 18px;
+      text-decoration: none; color: var(--text); background: var(--bg); box-shadow: var(--shadow-sm); transition: box-shadow 0.2s, transform 0.2s; }
+    .tool-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .tool-card .emoji { font-size: 1.6rem; margin-bottom: 10px; display: block; }
+    .tool-card h2 { font-size: 1.25rem; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.01em; }
+    .tool-card p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; }
+    .coming { border-style: dashed; opacity: 0.75; }
+    .coming h2 { color: var(--text-secondary); }
+
+    footer { border-top: 1px solid var(--border); margin-top: 56px; padding: 40px 24px 24px; }
+    .footer-content { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; }
+    .footer-logo { display: flex; align-items: center; gap: 10px; font-weight: 800; margin-bottom: 10px; }
+    .footer-logo img { width: 28px; height: 28px; border-radius: 7px; }
+    .footer-brand p { color: var(--text-secondary); font-size: 0.9rem; max-width: 280px; }
+    .footer-links h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 12px; }
+    .footer-links a { display: block; color: var(--text-secondary); text-decoration: none; font-size: 0.92rem; margin-bottom: 8px; }
+    .footer-links a:hover { color: var(--text); }
+    .footer-bottom { max-width: 1000px; margin: 28px auto 0; padding-top: 18px; border-top: 1px solid var(--border-light); color: var(--text-muted); font-size: 0.85rem; }
+
+    .cc-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999; background: var(--bg-soft); border-top: 1px solid var(--border);
+      box-shadow: 0 -8px 30px rgba(0,0,0,0.12); padding: 16px 20px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+    .cc-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
+    .cc-text { font-size: 0.85rem; line-height: 1.5; margin: 0; flex: 1 1 320px; color: var(--text-secondary); }
+    .cc-text a { color: var(--text); text-decoration: underline; }
+    .cc-actions { display: flex; gap: 10px; flex-shrink: 0; }
+    .cc-btn { font-family: inherit; font-size: 0.85rem; font-weight: 600; padding: 10px 20px; border-radius: 10px; cursor: pointer; border: 1px solid var(--border); transition: opacity 0.2s; }
+    .cc-btn:hover { opacity: 0.85; }
+    .cc-decline { background: transparent; color: var(--text-secondary); }
+    .cc-accept { background: var(--text); color: var(--bg-soft); border-color: var(--text); }
+    @media (max-width: 640px) { .cc-text { flex: none; } .cc-inner { flex-direction: column; align-items: stretch; } .cc-actions { justify-content: stretch; } .cc-btn { flex: 1; } }
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .lang-link:hover { color: var(--text); }
+
+    /* Ergänzungen für die Seiten aus scripts/site */
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .nav-right .lang-link { margin-left: 8px; }
+    @media (max-width: 400px) { .nav-right { gap: 10px; } .nav-cta { padding: 9px 14px; font-size: 0.85rem; } }
+    .lang-link:hover { color: var(--text); }
+    .crumbs { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 18px; }
+    .crumbs a { color: var(--text-secondary); text-decoration: none; font-weight: 500; }
+    .crumbs a:hover { color: var(--text); }
+    .more { margin-top: 44px; }
+    .more h2 { font-size: 1.15rem; font-weight: 800; margin: 0 0 12px; }
+    .more-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 560px) { .more-grid { grid-template-columns: 1fr; } }
+    .more-grid a { display: block; padding: 13px 16px; border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.94rem; line-height: 1.4; }
+    .more-grid a:hover { border-color: var(--text-muted); }
+    .sources { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
+    .sources li { font-size: 0.88rem !important; }
+    #results table { border-collapse: collapse; width: 100%; font-size: 0.92rem; background: var(--bg); }
+    #results th, #results td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+    #results tr:last-child td { border-bottom: none; }
+    #results th { font-weight: 700; font-size: 0.82rem; color: var(--text-secondary); }
+    #results tr.on td { font-weight: 800; }
+    .panel { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 14px; }
+    .panel h3 { font-size: 0.95rem; font-weight: 800; margin-bottom: 10px; }
+    .panel svg { display: block; width: 100%; height: auto; }
+    .hint { font-size: 0.8rem; color: var(--text-secondary); margin-top: 6px; line-height: 1.45; }
+    .stack { display: flex; height: 14px; border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+    .drinks { display: grid; gap: 8px; }
+    .drink { display: grid; grid-template-columns: 1fr 104px 38px; gap: 8px; }
+    .drink select, .drink input { width: 100%; padding: 10px 11px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: inherit; font-size: 0.95rem; }
+    .drink button, .add-btn { border: 1px solid var(--border); background: var(--bg); color: var(--text); border-radius: var(--radius-sm); font-family: inherit; font-weight: 600; font-size: 0.92rem; cursor: pointer; }
+    .add-btn { padding: 10px 14px; margin-top: 8px; }
+    .field input[type="time"], .field input[type="date"] { width: 100%; padding: 10px 13px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: inherit; font-size: 1rem; }
+    [data-theme="dark"] input, [data-theme="dark"] select { color-scheme: dark; }
+</style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="/de/" class="nav-logo"><img src="/img/icon-96.webp" alt="CalTracker" width="36" height="36"><span>CalTracker</span></a>
+    <div class="nav-links">
+      <a href="/de/#features">Funktionen</a>
+      <a href="/de/blog/">Blog</a>
+      <a href="/de/tools/" aria-current="page">Gratis-Rechner</a>
+    </div>
+    <div class="nav-right">
+      <a class="lang-link" href="/tools/" hreflang="en" title="English version">EN</a>
+      <div class="theme-toggle" onclick="toggleTheme()" role="button" aria-label="Hell oder dunkel">
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2"/></svg>
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <a href="/de/#download" class="nav-cta">App holen</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Gratis-Rechner</h1>
+      <p>Dieselben Formeln, mit denen auch die CalTracker-App rechnet. Ohne Anmeldung, ohne Bezahlschranke, mit sofortigem Ergebnis.</p>
+    </div>
+    <a class="tool-card" href="/de/tools/kalorienrechner/">
+      <span class="emoji">🔥</span>
+      <h2>Kalorienrechner</h2>
+      <p>Grundumsatz, Gesamtumsatz, dein Tagesziel und passende Makros auf einen Blick.</p>
+    </a>
+    <a class="tool-card" href="/de/tools/kaloriendefizit-rechner/">
+      <span class="emoji">📉</span>
+      <h2>Kaloriendefizit-Rechner</h2>
+      <p>Vier Defizite im Vergleich: Kalorien pro Tag, Abnahme pro Woche und ab wann es zu wenig wird.</p>
+    </a>
+    <a class="tool-card" href="/de/tools/abnehm-rechner/">
+      <span class="emoji">🗓️</span>
+      <h2>Abnehm-Rechner mit Zieldatum</h2>
+      <p>Wann du dein Wunschgewicht erreichst oder wie viel du bis zu einem festen Datum essen kannst.</p>
+    </a>
+    <a class="tool-card" href="/de/tools/makro-rechner/">
+      <span class="emoji">🥗</span>
+      <h2>Makro-Rechner</h2>
+      <p>Aus Kalorien werden Gramm Eiweiß, Kohlenhydrate und Fett, pro Tag und pro Mahlzeit.</p>
+    </a>
+    <a class="tool-card" href="/de/tools/eiweissbedarf-rechner/">
+      <span class="emoji">🥩</span>
+      <h2>Eiweißbedarf-Rechner</h2>
+      <p>Dein Eiweiß pro Tag nach Gewicht und Ziel, pro Mahlzeit und als echte Portionen.</p>
+    </a>
+    <a class="tool-card" href="/de/tools/schritte-kalorien-rechner/">
+      <span class="emoji">👟</span>
+      <h2>Schritte-Kalorien-Rechner</h2>
+      <p>Kalorien, Strecke und Dauer für deine Schritte, passend zu Körper und Tempo.</p>
+    </a>
+    <a class="tool-card" href="/de/tools/koffein-rechner/">
+      <span class="emoji">☕</span>
+      <h2>Koffein-Rechner</h2>
+      <p>Wie viel Koffein zur Schlafenszeit noch in dir steckt und wann der letzte Kaffee sein sollte.</p>
+    </a>
+    <a class="tool-card" href="/de/tools/intervallfasten-rechner/">
+      <span class="emoji">⏱️</span>
+      <h2>Intervallfasten-Rechner</h2>
+      <p>Dein Essensfenster und deine Fastenzeit für 16:8, 14:10, 18:6 und mehr.</p>
+    </a>
+    <a class="tool-card" href="/de/tools/roh-gekocht-rechner/">
+      <span class="emoji">⚖️</span>
+      <h2>Roh-gekocht-Rechner</h2>
+      <p>Rohgewicht und Kochgewicht umrechnen, für Reis, Nudeln, Fleisch und Fisch, samt Kalorien.</p>
+    </a>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo"><img src="/img/icon-96.webp" alt="CalTracker" width="32" height="32"><span>CalTracker</span></div>
+        <p>Kalorien und Nährwerte mit KI tracken. Für Gewohnheiten, die bleiben.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Produkt</h4>
+        <a href="/de/#features">Funktionen</a>
+        <a href="/de/blog/">Blog</a>
+        <a href="/de/tools/">Gratis-Rechner</a>
+      </div>
+      <div class="footer-links">
+        <h4>Beliebte Rechner</h4>
+        <a href="/de/tools/kalorienrechner/">Kalorienrechner</a>
+        <a href="/de/tools/kaloriendefizit-rechner/">Kaloriendefizit-Rechner</a>
+        <a href="/de/tools/abnehm-rechner/">Abnehm-Rechner mit Zieldatum</a>
+        <a href="/de/tools/makro-rechner/">Makro-Rechner</a>
+        <a href="/de/tools/eiweissbedarf-rechner/">Eiweißbedarf-Rechner</a>
+      </div>
+      <div class="footer-links">
+        <h4>Rechtliches</h4>
+        <a href="/privacy-policy.html">Datenschutz (Englisch)</a>
+        <a href="/terms-of-service.html">Nutzungsbedingungen (Englisch)</a>
+        <a href="/delete-account.html">Konto löschen</a>
+        <a href="/data-deletion.html">Datenlöschung</a>
+        <a href="/impressum.html">Impressum</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2027 CalTracker. Alle Rechte vorbehalten.</p></div>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      if (html.getAttribute('data-theme') === 'dark') { html.removeAttribute('data-theme'); localStorage.setItem('theme', 'light'); }
+      else { html.setAttribute('data-theme', 'dark'); localStorage.setItem('theme', 'dark'); }
+    }
+    if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+
+
+    // Download / Conversion Tracking (TikTok Pixel + GA4)
+    (function () {
+      var storeLinks = document.querySelectorAll('a[href*="play.google.com"], a[href*="apps.apple.com"]');
+      storeLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          var isIOS = link.href.indexOf('apps.apple.com') !== -1;
+          var platform = isIOS ? 'ios_app_store' : 'android_google_play';
+          if (window.ttq) {
+            ttq.track('ClickButton', {
+              contents: [{ content_id: 'caltracker_app', content_name: 'CalTracker App Download' }],
+              content_type: 'product',
+              description: platform
+            });
+          }
+          if (typeof gtag === 'function') {
+            gtag('event', 'download_click', { app_platform: platform, link_url: link.href });
+            // Google Ads Conversion-Label aus Google Ads > Conversions eintragen; leer = keine Conversion
+            var awLabel = 'B8t2COyun6McEPuI9bZD';
+            if (awLabel) gtag('event', 'conversion', { send_to: 'AW-18100339835/' + awLabel });
+          }
+        });
+      });
+    })();
+  </script>
+
+  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie-Zustimmung" hidden>
+    <div class="cc-inner">
+      <p class="cc-text">
+        Wir nutzen Cookies für Statistik (Google Analytics) und Marketing (TikTok, Google Ads), um unsere Werbung zu verbessern. Details in der <a href="/privacy-policy.html">Datenschutzerklärung</a>.
+      </p>
+      <div class="cc-actions">
+        <button type="button" class="cc-btn cc-decline" id="cc-decline">Ablehnen</button>
+        <button type="button" class="cc-btn cc-accept" id="cc-accept">Akzeptieren</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var KEY = 'cc_consent';
+      var banner = document.getElementById('cc-banner');
+      var choice = null;
+      try { choice = localStorage.getItem(KEY); } catch (e) {}
+      if (choice === 'granted') { grantTrackingConsent(); }
+      else if (choice === 'denied') { revokeTrackingConsent(); }
+      else { banner.hidden = false; }
+      document.getElementById('cc-accept').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'granted'); } catch (e) {}
+        banner.hidden = true; grantTrackingConsent();
+      });
+      document.getElementById('cc-decline').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'denied'); } catch (e) {}
+        banner.hidden = true; revokeTrackingConsent();
+      });
+    })();
+  </script>
+
+</body>
+</html>

@@ -13,7 +13,7 @@
 4. **No programmatic SEO.** No generated page factories, no /compare/ URL matrices. Every page is written and edited individually. (Google eventually torches factories, and our name is on this.)
 5. **Priority order: tools > roundups > comparisons > informational.** Tools rank fastest and earn backlinks. Roundups and comparisons get clicks (reader is shopping). Informational posts feed topic clusters but get eaten by AI overviews — write them for structure, not traffic.
 6. **Product truth only from [product-context.md](product-context.md).** Generators never invent CalTracker features. Competitor claims need a live check (WebFetch their pricing page) and an "as of <month year>" qualifier. [/llms.txt](../llms.txt) mirrors this file for AI answer engines (ChatGPT, Perplexity, etc.) — update both together whenever pricing or features change; don't let them drift apart.
-7. **Honesty is the conversion strategy.** Concede real competitor strengths (MFP's database, Cronometer's micros, MacroFactor's adaptive TDEE). Recommend CalTracker only where it genuinely wins: price, partial offline logging, AI-model choice, daily AI evaluation.
+7. **Honesty is the conversion strategy.** Concede real competitor strengths (MFP's database, Cronometer's micros, MacroFactor's adaptive TDEE). Recommend CalTracker only where it genuinely wins: price, partial offline logging, free barcode scanner, daily AI evaluation.
 
 ## Page mechanics (every new page)
 
@@ -30,4 +30,10 @@
 
 ## Language
 
-18. English only for now (`en_US` OG locale). German (`kalorienzähler…`) is a deliberate later expansion, not something a generator decides on its own.
+18. English at the root, German under `/de/` (since 2027-01-01). Every translated pair links to each other with `hreflang`; a page without a counterpart carries none. German texts are written for Austria and Germany, not translated word for word. Other languages only with Simon's OK.
+
+## Building pages
+
+19. Pages from 2027 on live in `scripts/site/pages/*.mjs`, calculators in `scripts/site/tools/*.mjs`. Never edit their generated `index.html` by hand.
+20. After every change run `node scripts/site/build.mjs`, then `node scripts/site/check.mjs`. The build also writes the cards in `tools/index.html` and `blog/index.html`, the footer lists on the homepage, all of `/de/` and `sitemap.xml`. Set `TODAY` in `build.mjs` first.
+21. The seven older pages (calorie calculator, six posts) and the English homepage are still edited by hand; only the parts between `site:` markers are generated. If an English homepage text changes, `scripts/site/home-de.mjs` needs the new pair, otherwise the build stops.

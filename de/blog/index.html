@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<!-- Erzeugt von scripts/site/build.mjs. Nicht hier bearbeiten, sondern in scripts/site/, dann neu bauen. -->
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- Analytics & Marketing – TikTok mit Consent-Hold, GA4 erst nach Zustimmung (DSGVO) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+      ttq.holdConsent();
+      ttq.load('D99I9VBC77U7PB56OJI0');
+      ttq.page();
+    }(window, document, 'ttq');
+    function loadGoogleAnalytics() {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-7SY51HPJCG';
+      document.head.appendChild(ga);
+      gtag('js', new Date());
+      gtag('config', 'G-7SY51HPJCG');
+      gtag('config', 'AW-18100339835');
+      // Google Tag Manager (Container GTM-MSJ3876W), wie GA4 erst nach Zustimmung
+      window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+      var gtmScript = document.createElement('script');
+      gtmScript.async = true;
+      gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MSJ3876W';
+      document.head.appendChild(gtmScript);
+    }
+    function grantTrackingConsent() {
+      if (window.ttq) ttq.grantConsent();
+      loadGoogleAnalytics();
+    }
+    function revokeTrackingConsent() {
+      if (window.ttq) ttq.revokeConsent();
+    }
+  </script>
+
+  <title>CalTracker Blog: Kalorien zählen ohne Stress</title>
+  <meta name="description" content="Ehrliche Ratgeber und App-Vergleiche rund ums Kalorienzählen: gratis Apps, Fotoerkennung, österreichisches Essen und Alternativen zu YAZIO.">
+  <meta name="author" content="CalTracker">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="apple-itunes-app" content="app-id=6760666203">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+
+  <link rel="canonical" href="https://caltracker.eu/de/blog/">
+  <link rel="alternate" hreflang="de" href="https://caltracker.eu/de/blog/">
+  <link rel="alternate" hreflang="en" href="https://caltracker.eu/blog/">
+  <link rel="alternate" hreflang="x-default" href="https://caltracker.eu/blog/">
+
+  <meta property="og:title" content="CalTracker Blog: Kalorien zählen ohne Stress">
+  <meta property="og:description" content="Ehrliche Ratgeber und App-Vergleiche rund ums Kalorienzählen: gratis Apps, Fotoerkennung, österreichisches Essen und Alternativen zu YAZIO.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://caltracker.eu/de/blog/">
+  <meta property="og:site_name" content="CalTracker">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:image" content="https://caltracker.eu/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CalTracker – Foto machen, Kalorien kennen. KI-Kalorienzähler und Makro-Tracker.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CalTracker Blog: Kalorien zählen ohne Stress">
+  <meta name="twitter:description" content="Ehrliche Ratgeber und App-Vergleiche rund ums Kalorienzählen: gratis Apps, Fotoerkennung, österreichisches Essen und Alternativen zu YAZIO.">
+  <meta name="twitter:image" content="https://caltracker.eu/img/og-card.png">
+
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/img/icon-180.png">
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Der CalTracker Blog",
+  "url": "https://caltracker.eu/de/blog/",
+  "inLanguage": "de",
+  "description": "Ehrliche Ratgeber und App-Vergleiche rund ums Kalorienzählen: gratis Apps, Fotoerkennung, österreichisches Essen und Alternativen zu YAZIO.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "CalTracker",
+    "url": "https://caltracker.eu/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://caltracker.eu/caltracker_icon.png"
+    }
+  }
+}
+  </script>
+
+  <style>
+    /* Inter, self-hosted (SIL OFL, see fonts/OFL.txt). Variable font, latin subset: covers German/English incl. umlauts and the euro sign. */
+    @font-face {
+      font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: swap;
+      src: url(/fonts/inter-latin-wght-normal.woff2) format('woff2');
+      unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #ffffff; --bg-soft: #f7f8fa; --bg-muted: #f0f1f3;
+      --text: #1a1a1a; --text-secondary: #6b7280; --text-muted: #9ca3af;
+      --border: #e5e7eb; --border-light: #f3f4f6;
+      --green: #4CAF50;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.04); --shadow-md: 0 4px 16px rgba(0,0,0,0.06);
+      --radius-sm: 12px; --radius-md: 16px; --radius-lg: 24px;
+    }
+    [data-theme="dark"] {
+      --bg: #111111; --bg-soft: #1a1a1a; --bg-muted: #222222;
+      --text: #f5f5f5; --text-secondary: #a0a0a0; --text-muted: #666666;
+      --border: #2a2a2a; --border-light: #1f1f1f;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.2); --shadow-md: 0 4px 16px rgba(0,0,0,0.25);
+    }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: var(--bg-soft); color: var(--text); -webkit-font-smoothing: antialiased; }
+
+    .navbar { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 24px; background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-light); box-shadow: var(--shadow-sm); }
+    [data-theme="dark"] .navbar { background: rgba(17,17,17,0.85); border-color: var(--border); }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 1.1rem; }
+    .nav-logo img { width: 32px; height: 32px; border-radius: 8px; }
+    .nav-links { display: flex; gap: 24px; }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
+    .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--text); }
+    .nav-right { display: flex; align-items: center; gap: 14px; }
+    .theme-toggle { cursor: pointer; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--bg-muted); }
+    .theme-toggle svg { width: 18px; height: 18px; fill: none; stroke: var(--text); }
+    .theme-toggle .moon { display: none; }
+    [data-theme="dark"] .theme-toggle .sun { display: none; }
+    [data-theme="dark"] .theme-toggle .moon { display: block; }
+    .nav-cta { background: var(--text); color: var(--bg); padding: 9px 18px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    @media (max-width: 640px) { .nav-links { display: none; } }
+
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 56px 20px 40px; }
+    .page-head h1 { font-size: clamp(1.8rem, 4.5vw, 2.6rem); font-weight: 900; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .page-head p { color: var(--text-secondary); font-size: 1.05rem; line-height: 1.6; max-width: 620px; margin-bottom: 40px; }
+
+    .posts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 22px; margin-bottom: 40px; }
+
+    .post-card { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden;
+      text-decoration: none; color: var(--text); background: var(--bg); box-shadow: var(--shadow-sm); transition: box-shadow 0.2s ease, transform 0.2s ease; }
+    .post-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
+
+    .post-cover { height: 130px; flex-shrink: 0; overflow: hidden; }
+    .post-cover svg { width: 100%; height: 100%; display: block; }
+    .cover-guide { background: linear-gradient(135deg, #66BB6A, #2E7D32); }
+    .cover-comparison { background: linear-gradient(135deg, #64B5F6, #1565C0); }
+    .cover-roundup { background: linear-gradient(135deg, #FFB74D, #E65100); }
+
+    .post-card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+    .post-tag { display: inline-flex; align-self: flex-start; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; }
+    .tag-guide { background: rgba(76,175,80,0.14); color: #2E7D32; }
+    .tag-comparison { background: rgba(66,165,245,0.14); color: #1565C0; }
+    .tag-roundup { background: rgba(255,152,0,0.16); color: #E65100; }
+    [data-theme="dark"] .tag-guide { background: rgba(76,175,80,0.2); color: #81C784; }
+    [data-theme="dark"] .tag-comparison { background: rgba(66,165,245,0.2); color: #64B5F6; }
+    [data-theme="dark"] .tag-roundup { background: rgba(255,152,0,0.22); color: #FFB74D; }
+    .post-card h2 { font-size: 1.05rem; font-weight: 800; line-height: 1.35; margin-bottom: 8px; letter-spacing: -0.01em; }
+    .post-card p { color: var(--text-secondary); font-size: 0.88rem; line-height: 1.55; margin-bottom: 14px;
+      display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .post-card .meta { color: var(--text-muted); font-size: 0.78rem; margin-top: auto; }
+
+    .tools-teaser { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 22px 26px; margin-top: 36px; }
+    .tools-teaser h2 { font-size: 1.1rem; font-weight: 800; margin-bottom: 6px; }
+    .tools-teaser p { color: var(--text-secondary); font-size: 0.95rem; }
+    .tools-teaser a { color: var(--green); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+
+    footer { border-top: 1px solid var(--border); margin-top: 56px; padding: 40px 24px 24px; }
+    .footer-content { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; }
+    .footer-logo { display: flex; align-items: center; gap: 10px; font-weight: 800; margin-bottom: 10px; }
+    .footer-logo img { width: 28px; height: 28px; border-radius: 7px; }
+    .footer-brand p { color: var(--text-secondary); font-size: 0.9rem; max-width: 280px; }
+    .footer-links h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 12px; }
+    .footer-links a { display: block; color: var(--text-secondary); text-decoration: none; font-size: 0.92rem; margin-bottom: 8px; }
+    .footer-links a:hover { color: var(--text); }
+    .footer-bottom { max-width: 1000px; margin: 28px auto 0; padding-top: 18px; border-top: 1px solid var(--border-light); color: var(--text-muted); font-size: 0.85rem; }
+
+    .cc-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999; background: var(--bg-soft); border-top: 1px solid var(--border);
+      box-shadow: 0 -8px 30px rgba(0,0,0,0.12); padding: 16px 20px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+    .cc-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
+    .cc-text { font-size: 0.85rem; line-height: 1.5; margin: 0; flex: 1 1 320px; color: var(--text-secondary); }
+    .cc-text a { color: var(--text); text-decoration: underline; }
+    .cc-actions { display: flex; gap: 10px; flex-shrink: 0; }
+    .cc-btn { font-family: inherit; font-size: 0.85rem; font-weight: 600; padding: 10px 20px; border-radius: 10px; cursor: pointer; border: 1px solid var(--border); transition: opacity 0.2s; }
+    .cc-btn:hover { opacity: 0.85; }
+    .cc-decline { background: transparent; color: var(--text-secondary); }
+    .cc-accept { background: var(--text); color: var(--bg-soft); border-color: var(--text); }
+    @media (max-width: 640px) { .cc-text { flex: none; } .cc-inner { flex-direction: column; align-items: stretch; } .cc-actions { justify-content: stretch; } .cc-btn { flex: 1; } }
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .lang-link:hover { color: var(--text); }
+
+    /* Ergänzungen für die Seiten aus scripts/site */
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .nav-right .lang-link { margin-left: 8px; }
+    @media (max-width: 400px) { .nav-right { gap: 10px; } .nav-cta { padding: 9px 14px; font-size: 0.85rem; } }
+    .lang-link:hover { color: var(--text); }
+    .crumbs { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 18px; }
+    .crumbs a { color: var(--text-secondary); text-decoration: none; font-weight: 500; }
+    .crumbs a:hover { color: var(--text); }
+    .more { margin-top: 44px; }
+    .more h2 { font-size: 1.15rem; font-weight: 800; margin: 0 0 12px; }
+    .more-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 560px) { .more-grid { grid-template-columns: 1fr; } }
+    .more-grid a { display: block; padding: 13px 16px; border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.94rem; line-height: 1.4; }
+    .more-grid a:hover { border-color: var(--text-muted); }
+    .sources { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
+    .sources li { font-size: 0.88rem !important; }
+    #results table { border-collapse: collapse; width: 100%; font-size: 0.92rem; background: var(--bg); }
+    #results th, #results td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+    #results tr:last-child td { border-bottom: none; }
+    #results th { font-weight: 700; font-size: 0.82rem; color: var(--text-secondary); }
+    #results tr.on td { font-weight: 800; }
+    .panel { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 14px; }
+    .panel h3 { font-size: 0.95rem; font-weight: 800; margin-bottom: 10px; }
+    .panel svg { display: block; width: 100%; height: auto; }
+    .hint { font-size: 0.8rem; color: var(--text-secondary); margin-top: 6px; line-height: 1.45; }
+    .stack { display: flex; height: 14px; border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+    .drinks { display: grid; gap: 8px; }
+    .drink { display: grid; grid-template-columns: 1fr 104px 38px; gap: 8px; }
+    .drink select, .drink input { width: 100%; padding: 10px 11px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: inherit; font-size: 0.95rem; }
+    .drink button, .add-btn { border: 1px solid var(--border); background: var(--bg); color: var(--text); border-radius: var(--radius-sm); font-family: inherit; font-weight: 600; font-size: 0.92rem; cursor: pointer; }
+    .add-btn { padding: 10px 14px; margin-top: 8px; }
+    .field input[type="time"], .field input[type="date"] { width: 100%; padding: 10px 13px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: inherit; font-size: 1rem; }
+    [data-theme="dark"] input, [data-theme="dark"] select { color-scheme: dark; }
+</style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="/de/" class="nav-logo"><img src="/img/icon-96.webp" alt="CalTracker" width="36" height="36"><span>CalTracker</span></a>
+    <div class="nav-links">
+      <a href="/de/#features">Funktionen</a>
+      <a href="/de/blog/" aria-current="page">Blog</a>
+      <a href="/de/tools/">Gratis-Rechner</a>
+    </div>
+    <div class="nav-right">
+      <a class="lang-link" href="/blog/" hreflang="en" title="English version">EN</a>
+      <div class="theme-toggle" onclick="toggleTheme()" role="button" aria-label="Hell oder dunkel">
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2"/></svg>
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <a href="/de/#download" class="nav-cta">App holen</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Der CalTracker Blog</h1>
+      <p>Ehrliche Ratgeber und Vergleiche rund ums Kalorienzählen, geschrieben von den Leuten, die CalTracker bauen.</p>
+    </div>
+    <div class="posts-grid">
+      <a class="post-card" href="/de/blog/kalorien-oesterreichisches-essen/">
+        <div class="post-cover cover-guide"><svg viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="24" cy="116" r="54" fill="rgba(255,255,255,0.08)"/><circle cx="300" cy="12" r="46" fill="rgba(255,255,255,0.08)"/><ellipse cx="160" cy="94" rx="76" ry="14" fill="rgba(255,255,255,0.28)"/><path d="M104 82c-6-22 18-38 42-34 16-12 52-8 62 12 10 18-4 32-24 32h-58c-12 0-20-2-22-10z" fill="#FFCC80"/><path d="M188 52a16 16 0 0 1 26 18z" fill="#FFF176"/><g fill="#fff" opacity=".7"><circle cx="132" cy="68" r="3"/><circle cx="152" cy="62" r="3"/><circle cx="160" cy="80" r="3"/><circle cx="178" cy="70" r="3"/></g></svg></div>
+        <div class="post-card-body">
+          <span class="post-tag tag-guide">Ratgeber</span>
+          <h2>Kalorien in österreichischem Essen: Tabelle mit 33 Klassikern</h2>
+          <p>Schnitzel, Leberkäsesemmel, Knödel, Kaiserschmarrn und Krügerl: echte Portionen mit Kalorien und Makros.</p>
+          <span class="meta">1. Jänner 2027 · 4 Min. Lesezeit</span>
+        </div>
+      </a>
+      <a class="post-card" href="/de/blog/kalorienzaehler-mit-foto-ki/">
+        <div class="post-cover cover-guide"><svg viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="24" cy="116" r="54" fill="rgba(255,255,255,0.08)"/><circle cx="300" cy="12" r="46" fill="rgba(255,255,255,0.08)"/><g stroke="rgba(255,255,255,0.9)" stroke-width="3" stroke-linecap="round" fill="none"><path d="M112 32H96v16M208 32h16v16M112 104H96V88M208 104h16V88"/></g><circle cx="160" cy="68" r="30" fill="#fff"/><circle cx="150" cy="62" r="8" fill="#81C784"/><circle cx="169" cy="60" r="6" fill="#FFB74D"/><ellipse cx="161" cy="78" rx="12" ry="6" fill="#A1887F"/></svg></div>
+        <div class="post-card-body">
+          <span class="post-tag tag-guide">Ratgeber</span>
+          <h2>Kalorien zählen per Foto: Was die KI kann und was nicht</h2>
+          <p>Foto machen, Kalorien sehen. Wie genau das ist, welche Zutaten die KI nie sieht und wie du mit drei Handgriffen bessere Werte bekommst.</p>
+          <span class="meta">1. Jänner 2027 · 3 Min. Lesezeit</span>
+        </div>
+      </a>
+      <a class="post-card" href="/de/blog/kalorienzaehler-app-kostenlos-ohne-abo/">
+        <div class="post-cover cover-guide"><svg viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="24" cy="116" r="54" fill="rgba(255,255,255,0.08)"/><circle cx="300" cy="12" r="46" fill="rgba(255,255,255,0.08)"/><rect x="98" y="30" width="124" height="74" rx="14" fill="rgba(255,255,255,0.22)"/><rect x="98" y="46" width="124" height="14" fill="rgba(255,255,255,0.4)"/><circle cx="160" cy="72" r="27" fill="#fff"/><text x="160" y="80" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800" fill="#2E7D32">0 €</text></svg></div>
+        <div class="post-card-body">
+          <span class="post-tag tag-guide">Ratgeber</span>
+          <h2>Kalorienzähler-App kostenlos und ohne Abo: Was du wirklich gratis bekommst</h2>
+          <p>Zum Kalorienzählen brauchst du kein Abo. Was gratis sein sollte, was meist kostet und fünf Wege, die dauerhaft funktionieren.</p>
+          <span class="meta">1. Jänner 2027 · 3 Min. Lesezeit</span>
+        </div>
+      </a>
+      <a class="post-card" href="/de/blog/yazio-alternative/">
+        <div class="post-cover cover-comparison"><svg viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="24" cy="116" r="54" fill="rgba(255,255,255,0.08)"/><circle cx="300" cy="12" r="46" fill="rgba(255,255,255,0.08)"/><g fill="rgba(255,255,255,0.24)"><rect x="70" y="38" width="38" height="62" rx="9"/><rect x="118" y="38" width="38" height="62" rx="9"/><rect x="166" y="38" width="38" height="62" rx="9"/><rect x="214" y="38" width="38" height="62" rx="9"/></g><rect x="114" y="28" width="46" height="78" rx="11" fill="#fff"/><path d="M137 48l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="#1565C0"/></svg></div>
+        <div class="post-card-body">
+          <span class="post-tag tag-comparison">Vergleich</span>
+          <h2>YAZIO-Alternative gesucht? Sechs Kalorienzähler im Vergleich</h2>
+          <p>Zu viel Werbung, zu viel hinter Pro oder einfach Lust auf etwas Neues: sechs Alternativen mit Preisen und ehrlichen Schwächen.</p>
+          <span class="meta">1. Jänner 2027 · 3 Min. Lesezeit</span>
+        </div>
+      </a>
+    </div>
+    <div class="tools-teaser">
+      <h2>Gratis-Rechner</h2>
+      <p>Ohne Anmeldung: <a href="/de/tools/kalorienrechner/">Kalorienbedarf berechnen</a>, <a href="/de/tools/kaloriendefizit-rechner/">Kaloriendefizit vergleichen</a> oder alle Rechner auf der <a href="/de/tools/">Übersicht</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo"><img src="/img/icon-96.webp" alt="CalTracker" width="32" height="32"><span>CalTracker</span></div>
+        <p>Kalorien und Nährwerte mit KI tracken. Für Gewohnheiten, die bleiben.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Produkt</h4>
+        <a href="/de/#features">Funktionen</a>
+        <a href="/de/blog/">Blog</a>
+        <a href="/de/tools/">Gratis-Rechner</a>
+      </div>
+      <div class="footer-links">
+        <h4>Beliebte Rechner</h4>
+        <a href="/de/tools/kalorienrechner/">Kalorienrechner</a>
+        <a href="/de/tools/kaloriendefizit-rechner/">Kaloriendefizit-Rechner</a>
+        <a href="/de/tools/abnehm-rechner/">Abnehm-Rechner mit Zieldatum</a>
+        <a href="/de/tools/makro-rechner/">Makro-Rechner</a>
+        <a href="/de/tools/eiweissbedarf-rechner/">Eiweißbedarf-Rechner</a>
+      </div>
+      <div class="footer-links">
+        <h4>Rechtliches</h4>
+        <a href="/privacy-policy.html">Datenschutz (Englisch)</a>
+        <a href="/terms-of-service.html">Nutzungsbedingungen (Englisch)</a>
+        <a href="/delete-account.html">Konto löschen</a>
+        <a href="/data-deletion.html">Datenlöschung</a>
+        <a href="/impressum.html">Impressum</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2027 CalTracker. Alle Rechte vorbehalten.</p></div>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      if (html.getAttribute('data-theme') === 'dark') { html.removeAttribute('data-theme'); localStorage.setItem('theme', 'light'); }
+      else { html.setAttribute('data-theme', 'dark'); localStorage.setItem('theme', 'dark'); }
+    }
+    if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+
+
+    // Download / Conversion Tracking (TikTok Pixel + GA4)
+    (function () {
+      var storeLinks = document.querySelectorAll('a[href*="play.google.com"], a[href*="apps.apple.com"]');
+      storeLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          var isIOS = link.href.indexOf('apps.apple.com') !== -1;
+          var platform = isIOS ? 'ios_app_store' : 'android_google_play';
+          if (window.ttq) {
+            ttq.track('ClickButton', {
+              contents: [{ content_id: 'caltracker_app', content_name: 'CalTracker App Download' }],
+              content_type: 'product',
+              description: platform
+            });
+          }
+          if (typeof gtag === 'function') {
+            gtag('event', 'download_click', { app_platform: platform, link_url: link.href });
+            // Google Ads Conversion-Label aus Google Ads > Conversions eintragen; leer = keine Conversion
+            var awLabel = 'B8t2COyun6McEPuI9bZD';
+            if (awLabel) gtag('event', 'conversion', { send_to: 'AW-18100339835/' + awLabel });
+          }
+        });
+      });
+    })();
+  </script>
+
+  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie-Zustimmung" hidden>
+    <div class="cc-inner">
+      <p class="cc-text">
+        Wir nutzen Cookies für Statistik (Google Analytics) und Marketing (TikTok, Google Ads), um unsere Werbung zu verbessern. Details in der <a href="/privacy-policy.html">Datenschutzerklärung</a>.
+      </p>
+      <div class="cc-actions">
+        <button type="button" class="cc-btn cc-decline" id="cc-decline">Ablehnen</button>
+        <button type="button" class="cc-btn cc-accept" id="cc-accept">Akzeptieren</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var KEY = 'cc_consent';
+      var banner = document.getElementById('cc-banner');
+      var choice = null;
+      try { choice = localStorage.getItem(KEY); } catch (e) {}
+      if (choice === 'granted') { grantTrackingConsent(); }
+      else if (choice === 'denied') { revokeTrackingConsent(); }
+      else { banner.hidden = false; }
+      document.getElementById('cc-accept').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'granted'); } catch (e) {}
+        banner.hidden = true; grantTrackingConsent();
+      });
+      document.getElementById('cc-decline').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'denied'); } catch (e) {}
+        banner.hidden = true; revokeTrackingConsent();
+      });
+    })();
+  </script>
+
+</body>
+</html>

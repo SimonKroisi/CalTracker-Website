@@ -41,16 +41,20 @@
   </script>
 
   <title>Free Nutrition Tools & Calculators | CalTracker</title>
-  <meta name="description" content="Free calorie, TDEE, and macro calculators from the makers of CalTracker. No sign-up, no paywall — instant results based on evidence-based formulas.">
+  <meta name="description" content="Nine free calculators from the makers of CalTracker: TDEE, calorie deficit, goal date, macros, protein, steps, caffeine, fasting, raw to cooked.">
   <meta name="author" content="CalTracker">
+  <meta name="apple-itunes-app" content="app-id=6760666203">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
 
   <link rel="canonical" href="https://caltracker.eu/tools/">
+  <link rel="alternate" hreflang="en" href="https://caltracker.eu/tools/">
+  <link rel="alternate" hreflang="de" href="https://caltracker.eu/de/tools/">
+  <link rel="alternate" hreflang="x-default" href="https://caltracker.eu/tools/">
 
   <meta property="og:title" content="Free Nutrition Tools & Calculators | CalTracker">
-  <meta property="og:description" content="Free calorie, TDEE, and macro calculators. No sign-up, no paywall — instant results based on evidence-based formulas.">
+  <meta property="og:description" content="Free calculators for calories, deficit, macros, protein, steps, caffeine and fasting. No sign-up, instant results.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://caltracker.eu/tools/">
   <meta property="og:site_name" content="CalTracker">
@@ -62,7 +66,7 @@
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Free Nutrition Tools & Calculators | CalTracker">
-  <meta name="twitter:description" content="Free calorie, TDEE, and macro calculators. No sign-up, no paywall.">
+  <meta name="twitter:description" content="Free calculators for calories, deficit, macros, protein, steps, caffeine and fasting. No sign-up.">
 
   <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
   <link rel="apple-touch-icon" href="/img/icon-180.png">
@@ -143,7 +147,9 @@
     .cc-btn:hover { opacity: 0.85; }
     .cc-decline { background: transparent; color: var(--text-secondary); }
     .cc-accept { background: var(--text); color: var(--bg-soft); border-color: var(--text); }
-    @media (max-width: 640px) { .cc-inner { flex-direction: column; align-items: stretch; } .cc-actions { justify-content: stretch; } .cc-btn { flex: 1; } }
+    @media (max-width: 640px) { .cc-text { flex: none; } .cc-inner { flex-direction: column; align-items: stretch; } .cc-actions { justify-content: stretch; } .cc-btn { flex: 1; } }
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .lang-link:hover { color: var(--text); }
   </style>
 </head>
 <body>
@@ -156,6 +162,7 @@
       <a href="/tools/" aria-current="page">Free Tools</a>
     </div>
     <div class="nav-right">
+      <a class="lang-link" href="/de/tools/" hreflang="de" title="Deutsche Version">DE</a>
       <div class="theme-toggle" onclick="toggleTheme()" role="button" aria-label="Toggle theme">
         <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2"/></svg>
         <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2"/></svg>
@@ -170,18 +177,53 @@
       <p>Calculators built on the same evidence-based formulas the CalTracker app uses. No sign-up, no paywall, instant results.</p>
     </div>
 
-    <!-- TOOL LIST — new tools get a card here -->
+    <!-- site:tools -->
     <a class="tool-card" href="/tools/calorie-calculator/">
       <span class="emoji">🔥</span>
-      <h2>Calorie Calculator — TDEE, Deficit &amp; Macros</h2>
-      <p>Your maintenance calories, a safe deficit or surplus target, and a suggested macro split — via the Mifflin-St Jeor equation, in metric or imperial.</p>
+      <h2>Calorie &amp; TDEE Calculator</h2>
+      <p>Your maintenance calories, a safe deficit or surplus target, and a suggested macro split, in metric or imperial.</p>
     </a>
-
-    <div class="tool-card coming">
+    <a class="tool-card" href="/tools/calorie-deficit-calculator/">
+      <span class="emoji">📉</span>
+      <h2>Calorie Deficit Calculator</h2>
+      <p>Four deficit sizes side by side: daily calories, weekly loss, and where it gets too low.</p>
+    </a>
+    <a class="tool-card" href="/tools/weight-loss-date-calculator/">
+      <span class="emoji">🗓️</span>
+      <h2>Weight Loss Date Calculator</h2>
+      <p>The date you reach your goal weight, or the calories you need to make a fixed date.</p>
+    </a>
+    <a class="tool-card" href="/tools/macro-calculator/">
+      <span class="emoji">🥗</span>
+      <h2>Macro Calculator</h2>
+      <p>Your calories as grams of protein, carbs and fat, per day and per meal, in five styles.</p>
+    </a>
+    <a class="tool-card" href="/tools/protein-calculator/">
       <span class="emoji">🥩</span>
-      <h2>More calculators coming</h2>
-      <p>Macro calculator, calorie deficit planner, and a goal-date estimator are in the works. Meanwhile, the <a href="/blog/" style="color:var(--green)">blog</a> covers how to use the numbers.</p>
-    </div>
+      <h2>Protein Calculator</h2>
+      <p>Daily protein for your weight and goal, per meal and as real food portions.</p>
+    </a>
+    <a class="tool-card" href="/tools/steps-to-calories-calculator/">
+      <span class="emoji">👟</span>
+      <h2>Steps to Calories Calculator</h2>
+      <p>Calories, distance and time for any number of steps, based on your body and pace.</p>
+    </a>
+    <a class="tool-card" href="/tools/caffeine-calculator/">
+      <span class="emoji">☕</span>
+      <h2>Caffeine Calculator</h2>
+      <p>How much caffeine is still in your body at bedtime, and when your last coffee should be.</p>
+    </a>
+    <a class="tool-card" href="/tools/intermittent-fasting-calculator/">
+      <span class="emoji">⏱️</span>
+      <h2>Intermittent Fasting Calculator</h2>
+      <p>Your eating window and fasting hours for 16:8, 14:10, 18:6 and more.</p>
+    </a>
+    <a class="tool-card" href="/tools/raw-to-cooked-calculator/">
+      <span class="emoji">⚖️</span>
+      <h2>Raw to Cooked Calculator</h2>
+      <p>Convert raw and cooked weight for rice, pasta, meat and fish, with the right calories.</p>
+    </a>
+    <!-- /site:tools -->
   </main>
 
   <footer>
@@ -205,7 +247,7 @@
         <a href="/impressum.html">Impressum</a>
       </div>
     </div>
-    <div class="footer-bottom"><p>&copy; 2026 CalTracker. All rights reserved.</p></div>
+    <div class="footer-bottom"><p>&copy; 2027 CalTracker. All rights reserved.</p></div>
   </footer>
 
   <script>
@@ -217,14 +259,14 @@
     if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
   </script>
 
-  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie-Zustimmung" hidden>
+  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie consent" hidden>
     <div class="cc-inner">
       <p class="cc-text">
-        Wir nutzen Cookies für Statistik (Google Analytics) und Marketing (TikTok, Google Ads), um unsere Werbung zu verbessern. Details in der <a href="/privacy-policy.html">Datenschutzerklärung</a>.
+        We use cookies for statistics (Google Analytics) and marketing (TikTok, Google Ads) to improve our advertising. Details in the <a href="/privacy-policy.html">privacy policy</a>.
       </p>
       <div class="cc-actions">
-        <button type="button" class="cc-btn cc-decline" id="cc-decline">Ablehnen</button>
-        <button type="button" class="cc-btn cc-accept" id="cc-accept">Akzeptieren</button>
+        <button type="button" class="cc-btn cc-decline" id="cc-decline">Decline</button>
+        <button type="button" class="cc-btn cc-accept" id="cc-accept">Accept</button>
       </div>
     </div>
   </div>

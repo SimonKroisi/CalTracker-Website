@@ -53,11 +53,15 @@
   <meta name="description" content="Count calories instantly with AI. Snap a photo to track macros, weight & water and get your meals rated. Free AI calorie counter app for Android & iOS.">
   <meta name="keywords" content="AI calorie counter, calorie tracker, macro tracker, food scanner app, calorie counting app, nutrition tracker, calorie calculator, weight loss app">
   <meta name="author" content="CalTracker">
+  <meta name="apple-itunes-app" content="app-id=6760666203">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
 
   <link rel="canonical" href="https://caltracker.eu/">
+  <link rel="alternate" hreflang="en" href="https://caltracker.eu/">
+  <link rel="alternate" hreflang="de" href="https://caltracker.eu/de/">
+  <link rel="alternate" hreflang="x-default" href="https://caltracker.eu/">
 
   <!-- Open Graph -->
   <meta property="og:title" content="CalTracker – AI Calorie Counter & Macro Tracker App">
@@ -808,7 +812,7 @@
 
     /* ==================== FOOTER ==================== */
     footer { background: var(--bg-soft); padding: 60px 40px 30px; border-top: 1px solid var(--border-light); }
-    .footer-content { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+    .footer-content { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr 0.8fr 1.3fr 1.7fr 0.9fr; gap: 32px; margin-bottom: 40px; }
     .footer-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
     .footer-logo img { width: 32px; height: 32px; border-radius: 8px; }
     .footer-logo span { font-size: 1rem; font-weight: 700; }
@@ -876,6 +880,8 @@
       .steps-demo { flex-direction: column; }
       .water-demo { flex-direction: column; align-items: stretch; }
     }
+    .lang-link { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.85rem; }
+    .lang-link:hover { color: var(--text); }
   </style>
   <link rel="stylesheet" href="hero-fan.css">
 
@@ -887,7 +893,7 @@
       {
         "@type": "MobileApplication",
         "name": "CalTracker: AI Calorie Counter",
-        "alternateName": "CalTracker",
+        "alternateName": ["CalTracker", "Cal Tracker"],
         "operatingSystem": "ANDROID, iOS",
         "applicationCategory": "HealthApplication",
         "applicationSubCategory": "Calorie Counter",
@@ -904,7 +910,7 @@
         ],
         "downloadUrl": [
           "https://play.google.com/store/apps/details?id=com.trackerapp.caltracker",
-          "https://apps.apple.com/us/app/caltracker-ai-calorie-counter/id6760666203"
+          "https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203"
         ],
         "offers": {
           "@type": "Offer",
@@ -918,12 +924,17 @@
         "@id": "https://caltracker.eu/#organization",
         "name": "CalTracker",
         "url": "https://caltracker.eu/",
-        "logo": "https://caltracker.eu/caltracker_icon.png"
+        "logo": "https://caltracker.eu/caltracker_icon.png",
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.trackerapp.caltracker",
+          "https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203"
+        ]
       },
       {
         "@type": "WebSite",
         "@id": "https://caltracker.eu/#website",
         "name": "CalTracker",
+        "alternateName": ["Cal Tracker", "caltracker.eu"],
         "url": "https://caltracker.eu/",
         "publisher": { "@id": "https://caltracker.eu/#organization" }
       },
@@ -993,6 +1004,7 @@
       <a href="tools/">Free Tools</a>
     </div>
     <div class="nav-right">
+      <a class="lang-link" href="/de/" hreflang="de" title="Deutsche Version">DE</a>
       <div class="theme-toggle" onclick="toggleTheme()" role="button" aria-label="Toggle theme">
         <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2"/></svg>
         <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2"/></svg>
@@ -1013,7 +1025,7 @@
             <svg viewBox="0 0 24 24"><path fill="#00A0FF" d="M3.2 1.6v20.8L13.6 12z"/><path fill="#00D26A" d="M3.2 1.6 13.6 12l3.2-2.63z"/><path fill="#FF3A44" d="M3.2 22.4l13.6-7.77L13.6 12z"/><path fill="#FFC700" d="M16.8 9.37 21.4 12l-4.6 2.63L13.6 12z"/></svg>
             <span class="hero-store-text"><small>Get it on</small><strong>Google Play</strong></span>
           </a>
-          <a href="https://apps.apple.com/us/app/caltracker-ai-calorie-counter/id6760666203" target="_blank" rel="noopener noreferrer" class="hero-store-btn">
+          <a href="https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203" target="_blank" rel="noopener noreferrer" class="hero-store-btn">
             <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" fill="currentColor"/></svg>
             <span class="hero-store-text"><small>Download on</small><strong>App Store</strong></span>
           </a>
@@ -1039,7 +1051,7 @@
       <div class="stat-item"><div class="stat-number">5</div><div class="stat-label">Ways to log food</div></div>
       <div class="stat-item"><div class="stat-number">AI</div><div class="stat-label">Photo scanning</div></div>
       <div class="stat-item"><div class="stat-number">Offline</div><div class="stat-label">Search, quick add &amp; history</div></div>
-      <div class="stat-item"><div class="stat-number">Free</div><div class="stat-label">Daily AI usage</div></div>
+      <div class="stat-item"><div class="stat-number">Free</div><div class="stat-label">Search &amp; barcode scanner</div></div>
     </div>
   </div>
 
@@ -1362,11 +1374,11 @@
   </section>
   -->
 
-  <!-- NEW IN 1.4 -->
+  <!-- FEATURES -->
   <section class="new-section" id="features">
     <div class="section-header animate-on-scroll">
-      <div class="section-tag">New in 1.4</div>
-      <h2 class="section-title">Fresh in the latest update</h2>
+      <div class="section-tag">Features</div>
+      <h2 class="section-title">Made for everyday logging</h2>
       <p class="section-subtitle">Faster logging, smarter scans and more ways to keep an eye on your progress.</p>
     </div>
     <div class="new-grid animate-on-scroll">
@@ -1673,7 +1685,7 @@
         <svg viewBox="0 0 24 24"><path fill="#00A0FF" d="M3.2 1.6v20.8L13.6 12z"/><path fill="#00D26A" d="M3.2 1.6 13.6 12l3.2-2.63z"/><path fill="#FF3A44" d="M3.2 22.4l13.6-7.77L13.6 12z"/><path fill="#FFC700" d="M16.8 9.37 21.4 12l-4.6 2.63L13.6 12z"/></svg>
         <div class="platform-btn-text"><small>Download on</small><strong>Google Play</strong></div>
       </a>
-      <a href="https://apps.apple.com/us/app/caltracker-ai-calorie-counter/id6760666203" target="_blank" rel="noopener noreferrer" class="platform-btn">
+      <a href="https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203" target="_blank" rel="noopener noreferrer" class="platform-btn">
         <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" fill="currentColor"/></svg>
         <div class="platform-btn-text"><small>Download on</small><strong>App Store</strong></div>
       </a>
@@ -1694,7 +1706,35 @@
         <!-- <a href="#pricing">Pricing</a> -->
         <a href="blog/">Blog</a>
         <a href="tools/">Free Tools</a>
-        <a href="tools/calorie-calculator/">Calorie Calculator</a>
+      </div>
+      <div class="footer-links">
+        <h4>Free Tools</h4>
+        <!-- site:footer-tools -->
+        <a href="/tools/calorie-calculator/">Calorie &amp; TDEE Calculator</a>
+        <a href="/tools/calorie-deficit-calculator/">Calorie Deficit Calculator</a>
+        <a href="/tools/weight-loss-date-calculator/">Weight Loss Date Calculator</a>
+        <a href="/tools/macro-calculator/">Macro Calculator</a>
+        <a href="/tools/protein-calculator/">Protein Calculator</a>
+        <a href="/tools/steps-to-calories-calculator/">Steps to Calories Calculator</a>
+        <a href="/tools/caffeine-calculator/">Caffeine Calculator</a>
+        <a href="/tools/intermittent-fasting-calculator/">Intermittent Fasting Calculator</a>
+        <a href="/tools/raw-to-cooked-calculator/">Raw to Cooked Calculator</a>
+        <!-- /site:footer-tools -->
+      </div>
+      <div class="footer-links">
+        <h4>Guides</h4>
+        <!-- site:footer-posts -->
+        <a href="/blog/myfitnesspal-alternatives/">MyFitnessPal alternatives, compared</a>
+        <a href="/blog/how-to-count-calories-without-a-scale/">How to count calories without a scale</a>
+        <a href="/blog/calorie-tracker-without-subscription/">Calorie trackers without a subscription</a>
+        <a href="/blog/weigh-food-raw-or-cooked/">Should you weigh food raw or cooked?</a>
+        <a href="/blog/how-accurate-are-ai-calorie-counters/">How accurate are AI calorie counters, really?</a>
+        <a href="/blog/how-to-track-calories-eating-out/">How to track calories when eating out</a>
+        <a href="/blog/mifflin-st-jeor-equation-explained/">The Mifflin-St Jeor equation, explained</a>
+        <a href="/blog/best-ai-calorie-counter-apps/">The best AI calorie counter apps, compared</a>
+        <a href="/blog/cal-ai-vs-myfitnesspal/">Cal AI vs MyFitnessPal</a>
+        <a href="/blog/myfitnesspal-vs-yazio/">MyFitnessPal vs YAZIO</a>
+        <!-- /site:footer-posts -->
       </div>
       <div class="footer-links">
         <h4>Legal</h4>
@@ -1705,7 +1745,7 @@
         <a href="impressum.html">Impressum</a>
       </div>
     </div>
-    <div class="footer-bottom"><p>&copy; 2026 CalTracker. All rights reserved.</p></div>
+    <div class="footer-bottom"><p>&copy; 2027 CalTracker. All rights reserved.</p></div>
   </footer>
 
   <script>
@@ -1884,19 +1924,19 @@
       border-color: var(--text, #111827);
     }
     @media (max-width: 640px) {
-      .cc-inner { flex-direction: column; align-items: stretch; }
+      .cc-inner { flex-direction: column; align-items: stretch; } .cc-text { flex: none; }
       .cc-actions { justify-content: stretch; }
       .cc-btn { flex: 1; }
     }
   </style>
-  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie-Zustimmung" hidden>
+  <div id="cc-banner" class="cc-banner" role="dialog" aria-label="Cookie consent" hidden>
     <div class="cc-inner">
       <p class="cc-text">
-        Wir nutzen Cookies für Statistik (Google Analytics) und Marketing (TikTok, Google Ads), um unsere Werbung zu verbessern. Details in der <a href="privacy-policy.html">Datenschutzerklärung</a>.
+        We use cookies for statistics (Google Analytics) and marketing (TikTok, Google Ads) to improve our advertising. Details in the <a href="privacy-policy.html">privacy policy</a>.
       </p>
       <div class="cc-actions">
-        <button type="button" class="cc-btn cc-decline" id="cc-decline">Ablehnen</button>
-        <button type="button" class="cc-btn cc-accept" id="cc-accept">Akzeptieren</button>
+        <button type="button" class="cc-btn cc-decline" id="cc-decline">Decline</button>
+        <button type="button" class="cc-btn cc-accept" id="cc-accept">Accept</button>
       </div>
     </div>
   </div>

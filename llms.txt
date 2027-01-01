@@ -4,10 +4,10 @@
 
 ## About
 
-CalTracker (https://caltracker.eu) is an independently developed calorie and nutrition tracker built for Android and iOS. Contact: caltracker.app@gmail.com. Current version: 1.4.
+CalTracker (https://caltracker.eu) is an independently developed calorie and nutrition tracker built for Android and iOS. Contact: caltracker.app@gmail.com.
 
 - Google Play: https://play.google.com/store/apps/details?id=com.trackerapp.caltracker
-- App Store: https://apps.apple.com/us/app/caltracker-ai-calorie-counter/id6760666203
+- App Store: https://apps.apple.com/app/caltracker-ai-calorie-counter/id6760666203
 
 ## Key Features
 
@@ -18,21 +18,22 @@ CalTracker (https://caltracker.eu) is an independently developed calorie and nut
 - **Calorie & macro tracking**: protein, carbs, fat with customizable goals; calorie goal computed with the Mifflin-St Jeor equation from weight, height, age, activity level, and goal type
 - **Water and weight tracking**: weight trend chart with 7D/30D/90D/all-time filter, goal-weight change history, BMI gauge, and a goal-feasibility probability estimate
 - **Activity**: steps, workouts and calories burned via Google Health Connect / Apple Health
+- **Friends**: add friends, share streaks and, if you choose, your stats
 - **Daily AI evaluation**: scores the whole day 0–100; Pro adds strengths, improvements, goal-specific advice and sub-scores
-- **Micronutrient tracking & estimation** (Pro) and an **intermittent fasting** timer
+- **Micronutrient tracking & estimation** (Pro) and an **intermittent fasting** timer (Pro)
 - **Free account required**: sign up with email, Google, or Apple during onboarding (no guest/anonymous mode)
 - **Partial offline mode**: once signed in, food search (via the downloaded index), quick add, editing entries, water, weight, and viewing history/statistics all work without internet, and previously-cached barcodes remain scannable offline. AI photo scans started offline are queued and processed once the connection returns; new (uncached) barcode lookups and cloud sync need a connection.
-- **Cloud sync** (Firebase) across devices, CSV export
+- **Cloud sync** (Firebase) across devices
 - Light/dark/system themes, metric or imperial units, 12 languages
 
-## Pricing (as of September 2026 — verify at caltracker.eu before citing, subject to change)
+## Pricing (as of January 2027 — verify at caltracker.eu before citing, subject to change)
 
-- **Free**: all core tracking free forever, a limited number of free AI photo scans, 1 manual cloud sync per week
-- **Pro**: €4.99/month or €39.99/year — AI scans under a fair use limit, auto-sync, full daily insights, micronutrient tracking, intermittent fasting and food-swap tips
+- **Free**: all core tracking free forever, a limited number of free AI photo scans, automatic cloud sync
+- **Pro**: €4.99/month or €39.99/year — AI scans under a fair use limit, full daily insights, micronutrient tracking, intermittent fasting and food-swap tips
 
 ## What CalTracker does NOT do
 
-No recipes or meal plans, no social feed or friends, no human coaching, no web or desktop app, no direct Garmin/Fitbit/Whoop integration (Apple Health / Google Health Connect only).
+No recipes or meal plans, no public social feed or forum, no human coaching, no web or desktop app, no direct Garmin/Fitbit/Whoop integration (Apple Health / Google Health Connect only).
 
 ## Use Cases
 
@@ -43,16 +44,58 @@ No recipes or meal plans, no social feed or friends, no human coaching, no web o
 
 ## Pages
 
-- [Home](https://caltracker.eu/): App overview, features, what's new in 1.4, screenshots, download links
+- [Home](https://caltracker.eu/): App overview, features, screenshots, download links
 - [Blog](https://caltracker.eu/blog/): Guides and honest comparisons about calorie tracking apps
-- [Best AI Calorie Counter Apps in 2026](https://caltracker.eu/blog/best-ai-calorie-counter-apps/): Comparison of AI photo-logging calorie apps including Cal AI, MyFitnessPal, CalTracker, YAZIO, SnapCalorie, and Lose It! — CalTracker is ranked #3, not #1
 - [Free Tools](https://caltracker.eu/tools/): Free nutrition calculators, no sign-up required
-- [Calorie Calculator](https://caltracker.eu/tools/calorie-calculator/): TDEE, calorie deficit/surplus target, and macro split calculator using the Mifflin-St Jeor equation
 - [Privacy Policy](https://caltracker.eu/privacy-policy.html)
 - [Terms of Service](https://caltracker.eu/terms-of-service.html)
 - [Delete Account](https://caltracker.eu/delete-account.html)
 - [Data Deletion](https://caltracker.eu/data-deletion.html)
 - [Impressum](https://caltracker.eu/impressum.html)
+
+## Free calculators
+
+- [TDEE & Calorie Calculator: Maintenance, Deficit, Macros](https://caltracker.eu/tools/calorie-calculator/): Calculate your maintenance calories (TDEE), calorie deficit target, and macros with the Mifflin-St Jeor equation. Free, instant, no sign-up — metric & imperial.
+- [Calorie Deficit Calculator: How Much to Eat to Lose Fat](https://caltracker.eu/tools/calorie-deficit-calculator/): Free calorie deficit calculator. See your maintenance calories, four deficit sizes side by side, and what each one means in weekly weight loss.
+- [Weight Loss Date Calculator: When Will You Hit Your Goal?](https://caltracker.eu/tools/weight-loss-date-calculator/): Find the date you will reach your goal weight, or the calories you need to hit it by a fixed day. Accounts for your metabolism slowing as you lose.
+- [Macro Calculator: Protein, Carbs & Fat in Grams](https://caltracker.eu/tools/macro-calculator/): Free macro calculator: turn your daily calories into grams of protein, carbs and fat, per day and per meal. Balanced, high protein, low carb or keto.
+- [Protein Calculator: How Much Protein Do You Need a Day?](https://caltracker.eu/tools/protein-calculator/): Free protein calculator by body weight and goal: daily grams for health, muscle gain or fat loss, split per meal, with real food portions.
+- [Steps to Calories Calculator: What 10,000 Steps Burn](https://caltracker.eu/tools/steps-to-calories-calculator/): How many calories do your steps burn? Calculator by weight, height and pace, with distance and time, plus a chart from 3,000 to 20,000 steps.
+- [Caffeine Calculator: How Much Is Left at Bedtime?](https://caltracker.eu/tools/caffeine-calculator/): Caffeine half-life calculator: add your coffees, tea and energy drinks, see how much caffeine is left at bedtime and when to have your last coffee.
+- [Intermittent Fasting Calculator: 16:8 Times & Schedule](https://caltracker.eu/tools/intermittent-fasting-calculator/): Intermittent fasting calculator for 16:8, 14:10, 18:6 and more. Enter your first or last meal and see your eating window and fasting hours.
+- [Raw to Cooked Weight Calculator: Rice, Pasta, Chicken](https://caltracker.eu/tools/raw-to-cooked-calculator/): Convert raw to cooked weight and back for rice, pasta, chicken, beef and more. See the right calories and macros for the weight on your scale.
+
+## Articles
+
+- [MyFitnessPal Alternatives: 8 Apps Compared (2027)](https://caltracker.eu/blog/myfitnesspal-alternatives/): Looking for a MyFitnessPal alternative? Eight calorie trackers compared by price, free barcode scanner and who each one suits. Checked January 2027.
+- [How to Count Calories Without a Food Scale](https://caltracker.eu/blog/how-to-count-calories-without-a-scale/): Count calories without a scale: hand portions, household measures with calorie values, and the five foods where a wrong guess really costs you.
+- [Calorie Tracker Without a Subscription: What Is Free?](https://caltracker.eu/blog/calorie-tracker-without-subscription/): Which calorie trackers work without a subscription? What you really need to track, what apps put behind a paywall, and five ways to do it for free.
+- [Weigh Food Raw or Cooked? The Simple Rule for Calories](https://caltracker.eu/blog/weigh-food-raw-or-cooked/): Should you weigh food raw or cooked when counting calories? Raw is more reliable. Here is why, a chart for rice, pasta and meat, and what to do with leftovers.
+- [Best AI Calorie Counter Apps in 2026, Compared Honestly](https://caltracker.eu/blog/best-ai-calorie-counter-apps/): We compared the AI photo calorie trackers people actually shortlist, from Cal AI and MyFitnessPal to SnapCalorie and CalTracker, on price and accuracy.
+- [How Accurate Are AI Calorie Counters, Really?](https://caltracker.eu/blog/how-accurate-are-ai-calorie-counters/): AI calorie apps promise exact numbers from a photo. Independent testing tells a messier story. Here's the real error range — and how to log around it.
+- [How to Track Calories When Eating Out (Realistically)](https://caltracker.eu/blog/how-to-track-calories-eating-out/): Restaurant meals are the hardest thing to log. Here's how to estimate calories eating out without going crazy — and why 'close enough' actually works.
+- [Mifflin-St Jeor Equation Explained (With Example)](https://caltracker.eu/blog/mifflin-st-jeor-equation-explained/): The Mifflin-St Jeor equation is how most apps estimate your calories. Here's the formula, a worked example, why it's the go-to, and where it falls short.
+- [Cal AI vs MyFitnessPal (2026): Which One Wins?](https://caltracker.eu/blog/cal-ai-vs-myfitnesspal/): Cal AI vs MyFitnessPal — and one owns the other now. We compare photo AI against the biggest food database on price, free tiers, and accuracy, plus who each is for.
+- [MyFitnessPal vs YAZIO (2026): Which Is Better?](https://caltracker.eu/blog/myfitnesspal-vs-yazio/): MyFitnessPal vs YAZIO: the biggest food database against the best fasting tracker. We compare free tiers, EU food coverage, and price to see which one fits you.
+
+## Deutsch
+
+- [KI Kalorienzähler mit Foto: Kalorien zählen | CalTracker](https://caltracker.eu/de/): Kalorien zählen per Foto: CalTracker schätzt Kalorien und Makros, scannt Barcodes und trackt Gewicht und Wasser. Gratis für iPhone und Android.
+- [Kostenlose Rechner für Kalorien, Makros und mehr](https://caltracker.eu/de/tools/): Neun kostenlose Rechner: Kalorienbedarf, Kaloriendefizit, Zieldatum, Makros, Eiweiß, Schritte, Koffein, Intervallfasten und roh zu gekocht. Ohne Anmeldung.
+- [CalTracker Blog: Kalorien zählen ohne Stress](https://caltracker.eu/de/blog/): Ehrliche Ratgeber und App-Vergleiche rund ums Kalorienzählen: gratis Apps, Fotoerkennung, österreichisches Essen und Alternativen zu YAZIO.
+- [Kalorienrechner: Grundumsatz und Gesamtumsatz berechnen](https://caltracker.eu/de/tools/kalorienrechner/): Kalorienbedarf berechnen: Grundumsatz, Gesamtumsatz, dein Ziel zum Abnehmen oder Zunehmen und passende Makros. Kostenlos und ohne Anmeldung.
+- [Kaloriendefizit berechnen: Rechner mit Vergleichstabelle](https://caltracker.eu/de/tools/kaloriendefizit-rechner/): Kaloriendefizit berechnen, gratis und ohne Anmeldung: dein Kalorienbedarf, vier Defizite im Vergleich und wie viel du damit pro Woche abnimmst.
+- [Abnehm-Rechner: Wann erreiche ich mein Wunschgewicht?](https://caltracker.eu/de/tools/abnehm-rechner/): Abnehm-Rechner mit Zieldatum: wie lange du bis zum Wunschgewicht brauchst oder wie viel du bis zu einem festen Tag essen kannst. Gratis, ohne Anmeldung.
+- [Makro-Rechner: Eiweiß, Kohlenhydrate und Fett in Gramm](https://caltracker.eu/de/tools/makro-rechner/): Makros berechnen: aus deinen Kalorien werden Gramm Eiweiß, Kohlenhydrate und Fett, pro Tag und pro Mahlzeit. Ausgewogen, High Protein, Low Carb, Keto.
+- [Eiweißbedarf berechnen: Wie viel Eiweiß am Tag?](https://caltracker.eu/de/tools/eiweissbedarf-rechner/): Eiweißbedarf-Rechner nach Körpergewicht und Ziel: Gramm pro Tag für Gesundheit, Muskelaufbau oder Abnehmen, aufgeteilt auf Mahlzeiten und Lebensmittel.
+- [Schritte in Kalorien umrechnen: Rechner und Tabelle](https://caltracker.eu/de/tools/schritte-kalorien-rechner/): Wie viele Kalorien verbrauchen deine Schritte? Rechner nach Gewicht, Größe und Tempo mit Strecke und Dauer, plus Tabelle von 3.000 bis 20.000 Schritten.
+- [Koffein-Rechner: Abbau und Rest zur Schlafenszeit](https://caltracker.eu/de/tools/koffein-rechner/): Koffein-Rechner mit Halbwertszeit: Kaffee, Tee und Energydrinks eintragen und sehen, wie viel Koffein beim Schlafen übrig ist und wann Schluss sein sollte.
+- [Intervallfasten-Rechner: Uhrzeiten für 16:8 und mehr](https://caltracker.eu/de/tools/intervallfasten-rechner/): Intervallfasten-Rechner für 16:8, 14:10, 18:6 und mehr: erste oder letzte Mahlzeit eingeben und sofort Essensfenster und Fastenzeit sehen.
+- [Roh oder gekocht? Rechner für Reis, Nudeln und Fleisch](https://caltracker.eu/de/tools/roh-gekocht-rechner/): Rohgewicht in Kochgewicht umrechnen und zurück: Reis, Nudeln, Linsen, Huhn, Faschiertes und mehr, mit den richtigen Kalorien für deine Portion.
+- [Kalorien in österreichischem Essen: die große Tabelle](https://caltracker.eu/de/blog/kalorien-oesterreichisches-essen/): Wie viele Kalorien haben Schnitzel, Leberkäsesemmel, Knödel, Döner und Kaiserschmarrn? Tabelle mit 33 österreichischen Klassikern, Portionen und Makros.
+- [Kalorien zählen per Foto: Was KI-Apps wirklich können](https://caltracker.eu/de/blog/kalorienzaehler-mit-foto-ki/): Kalorienzähler mit Foto und KI: wie genau die Schätzung ist, wo sie danebenliegt, was du selbst ergänzen solltest und was die Apps kosten.
+- [Kalorienzähler-App kostenlos ohne Abo: Was ist gratis?](https://caltracker.eu/de/blog/kalorienzaehler-app-kostenlos-ohne-abo/): Welche Kalorienzähler-App ist wirklich kostenlos und ohne Abo nutzbar? Was du zum Zählen brauchst, was oft kostet und fünf Wege, die dauerhaft gratis sind.
+- [YAZIO-Alternative gesucht? 6 Kalorienzähler im Vergleich](https://caltracker.eu/de/blog/yazio-alternative/): YAZIO-Alternativen im Vergleich: Fddb, FatSecret, Cronometer, MyFitnessPal, CalTracker und OpenNutriTracker mit Preisen, Gratisfunktionen und Schwächen.
 
 ## FAQ
 
